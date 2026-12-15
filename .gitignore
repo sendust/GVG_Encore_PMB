@@ -1,0 +1,19 @@
+# python venv in this folder
+bin/
+lib/
+lib64
+include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+# runtime / site data: never commit
+backend/logs/
+backend/config.json
+backend/state.json
+backend/sources.json
+backend/dests.json
+captures/
+*.pcap
+*.m4a
+# disassembly / decoded vendor data (GVG binaries, site config): not published
+tools/pmb/*.txt

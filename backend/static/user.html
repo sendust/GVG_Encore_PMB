@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Encore Panel</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<!-- login -->
+<div id="login" class="login hidden">
+  <h1 id="lname">…</h1>
+  <div class="muted">Encore virtual PMB panel</div>
+  <form id="lform"><input id="pw" type="password" placeholder="비밀번호" autocomplete="current-password" autofocus>
+  <button type="submit">접속</button></form>
+  <div id="lerr" class="err"></div>
+  <div class="muted" style="margin-top:14px;font-size:13px">Client IP <span id="lcip" class="mono"></span></div>
+</div>
+
+<!-- panel -->
+<div id="app" class="app hidden">
+  <header>
+    <div>
+      <div class="pname" id="pname"></div>
+      <div class="pstate"><span class="dot" id="pdot"></span><span id="pstate"></span></div>
+    </div>
+    <div class="info">
+      <span class="k">Client IP</span><span class="mono" id="cip"></span>
+      <span class="k">Backend server</span><span class="mono" id="sip"></span>
+      <span class="k">Encore 주 (Primary)</span><span class="mono"><span class="dot" id="d1"></span><span id="e1"></span></span>
+      <span class="k">Encore 예비 (Backup)</span><span class="mono"><span class="dot" id="d2"></span><span id="e2"></span></span>
+    </div>
+  </header>
+  <main>
+    <div class="sources">
+      <div class="filter"><span class="zone">Source list</span><input id="filter" placeholder="소스 검색 (이름 / alias)"></div>
+      <div class="sel" id="selinfo"><span class="muted">소스를 선택하세요</span></div>
+      <div class="pager"><button id="pgprev">◀ Prev 50</button><span id="pginfo"></span><button id="pgnext">Next 50 ▶</button></div>
+      <div class="srclist" id="srclist"></div>
+    </div>
+    <div class="dsts" id="dsts"></div>
+  </main>
+  <footer>
+    <div class="bar" id="logbar"><span>로그</span><span id="logtoggle">▼ 접기</span></div>
+    <div class="logbox mono" id="logbox"></div>
+  </footer>
+</div>
+
+<script>
+const route = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g,''));
+const api = (p, opt) => fetch(`/api/p/${encodeURIComponent(route)}/${p}`, opt);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sources = [], aliasOf = {}, selected = null, view = null, busy = {}, es = null;
+
+async function boot(){
+  const info = await (await api('info')).json();
+  document.title = info.name ? `${info.name} — Encore` : 'Encore panel';
+  document.getElementById('lname').textContent = info.route || route;
+  document.getElementById('lcip').textContent = info.client_ip || '';
+  const r = await api('state');
+  if (r.status === 401) return showLogin();
+  if (!r.ok) { document.body.textContent = 'error ' + r.status; return; }
+  start(await r.json());
+}
+function showLogin(){
+  document.getElementById('login').classList.remove('hidden');
+  document.getElementById('app').classList.add('hidden');
+}
+document.getElementById('lform').onsubmit = async e => {
+  e.preventDefault();
+  const r = await api('login', {method:'POST', body: JSON.stringify({password: document.getElementById('pw').value})});
+  if (r.ok) { document.getElementById('login').classList.add('hidden'); boot(); }
+  else document.getElementById('lerr').textContent = (await r.json()).error || 'login failed';
+};
+
+async function start(v){
+  view = v;
+  document.getElementById('app').classList.remove('hidden');
+  document.getElementById('pname').textContent = v.route;
+  document.getElementById('cip').textContent = v.client_ip;
+  document.getElementById('sip').textContent = v.server_ip;
+  document.getElementById('e1').textContent = v.encore.primary || '-';
+  document.getElementById('e2').textContent = v.encore.backup || '-';
+  const s = await (await api('sources')).json();
+  sources = s.sources; aliasOf = Object.fromEntries(sources.map(x => [x.name, x.alias]));
+  renderSources(); renderPanel(v.panel);
+  document.getElementById('logbox').innerHTML = '';
+  (v.log || []).forEach(addLog);
+  connectEvents();
+}
+
+const JUMP = 50;
+function filtered(){
+  const f = document.getElementById('filter').value.trim().toLowerCase();
+  return sources.filter(s => !f || s.name.toLowerCase().includes(f) || (s.alias||'').toLowerCase().includes(f));
+}
+function renderSources(){
+  const el = document.getElementById('srclist');
+  const keep = el.scrollTop;
+  el.innerHTML = filtered()
+    .map((s, i) => `<div class="src${s.name===selected?' selected':''}" data-n="${esc(s.name)}" data-i="${i}"><span class="n">${esc(s.name)}</span><span class="a">${s.alias?'&lt;'+esc(s.alias)+'&gt;':''}</span></div>`).join('')
+    || '<div class="muted" style="padding:12px">소스 목록이 없습니다 (관리자: 소스 스캔)</div>';
+  el.scrollTop = keep;
+  updatePager();
+}
+// index of the first row visible at the top of the list
+function topIndex(){
+  const el = document.getElementById('srclist'), rows = el.querySelectorAll('.src');
+  for (const r of rows) if (r.offsetTop + r.offsetHeight > el.scrollTop + 1) return +r.dataset.i;
+  return 0;
+}
+function goto(i){
+  const el = document.getElementById('srclist'), rows = el.querySelectorAll('.src');
+  if (!rows.length) return;
+  i = Math.min(Math.max(i, 0), rows.length - 1);
+  el.scrollTop = rows[i].offsetTop;
+  updatePager();
+}
+function updatePager(){
+  const n = document.querySelectorAll('#srclist .src').length, t = topIndex();
+  document.getElementById('pginfo').textContent = n ? `${t + 1} / ${n}` : '0';
+  const el = document.getElementById('srclist');
+  document.getElementById('pgprev').disabled = !n || el.scrollTop <= 0;
+  document.getElementById('pgnext').disabled = !n || el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+}
+document.getElementById('filter').oninput = () => { renderSources(); document.getElementById('srclist').scrollTop = 0; updatePager(); };
+// Prev/Next = quick goto: jump 50 sources up/down (to the start of the 50-block: 1, 51, 101, ...)
+document.getElementById('pgprev').onclick = () => { const t = topIndex(); goto(t % JUMP ? t - t % JUMP : t - JUMP); };
+document.getElementById('pgnext').onclick = () => { const t = topIndex(); goto(t - t % JUMP + JUMP); };
+document.getElementById('srclist').addEventListener('scroll', updatePager);
+window.addEventListener('resize', updatePager);
+function setSelected(name){
+  selected = name;
+  document.getElementById('selinfo').innerHTML = selected
+    ? `선택: <b>${esc(selected)}</b> <span class="a" style="color:#9fdc9f">${aliasOf[selected]?'&lt;'+esc(aliasOf[selected])+'&gt;':''}</span>`
+    : '<span class="muted">소스를 선택하세요</span>';
+  renderSources(); renderPanel(view.panel);
+}
+document.getElementById('srclist').onclick = e => {
+  const row = e.target.closest('.src'); if (!row) return;
+  setSelected(row.dataset.n === selected ? null : row.dataset.n);
+};
+// clicking anywhere except the source list area or a card's Take/Protect button clears the selection,
+// which disables every Take button (guards against a stale selection being taken later)
+document.addEventListener('click', e => {
+  if (!selected || document.getElementById('app').classList.contains('hidden')) return;
+  // composedPath() is fixed at dispatch time: the clicked row may already have been re-rendered (detached)
+  const keep = e.composedPath().some(n => n.classList &&
+    (n.classList.contains('sources') || n.classList.contains('take') || n.classList.contains('prot')));
+  if (!keep) setSelected(null);
+});
+
+function renderPanel(p){
+  view.panel = p;
+  const ready = p.state === 'ready';
+  document.getElementById('pdot').className = 'dot' + (ready ? ' on' : '');
+  document.getElementById('pstate').textContent = ready ? 'online' : (p.state + (p.detail ? ' — ' + p.detail : ''));
+  const sv = p.servers || {};
+  document.getElementById('d1').className = 'dot' + (sv[view.encore.primary] ? ' on' : '');
+  document.getElementById('d2').className = 'dot' + (sv[view.encore.backup] ? ' on' : '');
+  const el = document.getElementById('dsts');
+  el.innerHTML = (p.buses || []).map(b => {
+    const st = busy[b.dst] || {};
+    const pr = b.protect || 'none';
+    const until = b.prot_until ? new Date(b.prot_until * 1000) : null;
+    const untilTxt = until ? ` · 자동 해제 ${until.toLocaleString('ko-KR', {month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false})}` : '';
+    const prLabel = pr === 'mine' ? 'PROTECTED (이 패널)' + untilTxt : pr === 'other' ? 'PROTECTED (다른 패널)' : '';
+    const noBus = !ready || st.cls==='busy';
+    const off = b.bus === null;
+    const seenTxt = off ? '버스 밖 · ' + (b.seen ? '확인 ' + new Date(b.seen * 1000).toLocaleTimeString('ko-KR', {hour12:false}) : '미확인') : '';
+    return `<div class="card ${st.cls||''} ${pr !== 'none' ? 'prot-' + pr : ''} ${off ? 'offbus' : ''}" data-dst="${esc(b.dst)}">
+      <div class="top"><div><div class="zone">Source</div><div class="cur">${esc(b.src || '—')}</div><div class="cura">${aliasOf[b.src]?'&lt;'+esc(aliasOf[b.src])+'&gt;':''}</div>
+        <div class="plabel">${prLabel}</div>${off ? `<div class="seen">${seenTxt}</div>` : ''}</div>
+      <div class="btns"><button class="take" ${(noBus || !selected || pr === 'other') ? 'disabled' : ''}>Take</button>
+      <button class="prot ${pr !== 'none' ? 'on' : ''}" data-on="${pr === 'none' ? 1 : 0}" ${(noBus || pr === 'other') ? 'disabled' : ''}>${pr === 'none' ? 'Protect' : 'Unprotect'}</button></div></div>
+      <div class="prev">${b.prev ? `이전 SRC: <b>${esc(b.prev)}</b> ${aliasOf[b.prev] ? '&lt;' + esc(aliasOf[b.prev]) + '&gt;' : ''}` : ''}</div>
+      <div class="msg ${st.err?'err':'okc'}">${esc(st.msg||'')}</div>
+      <div class="dst"><div class="zone">Destination</div>${esc(b.dst)}${(view.dst_aliases||{})[b.dst] ? ` <span class="dsta">&lt;${esc(view.dst_aliases[b.dst])}&gt;</span>` : ''}</div></div>`;
+  }).join('') || '<div class="muted">할당된 Destination 이 없습니다 (관리자 설정)</div>';
+}
+document.getElementById('dsts').onclick = async e => {
+  if (e.target.classList.contains('prot')) return doProtect(e.target);
+  if (!e.target.classList.contains('take')) return;
+  const dst = e.target.closest('.card').dataset.dst, src = selected;
+  if (!src) return;
+  busy[dst] = {cls:'busy', msg:`${src} → ${dst} 처리 중…`}; renderPanel(view.panel);
+  let res;
+  try { res = await (await api('take', {method:'POST', body: JSON.stringify({dst, src})})).json(); }
+  catch(err){ res = {ok:false, error:String(err)}; }
+  busy[dst] = res.ok ? {cls:'flash-ok', msg:'OK'} : {cls:'flash-err', msg: res.error || 'failed', err:true};
+  renderPanel(view.panel);
+  setTimeout(() => { delete busy[dst]; renderPanel(view.panel); }, res.ok ? 3000 : 8000);
+};
+
+async function doProtect(btn){
+  const dst = btn.closest('.card').dataset.dst, on = btn.dataset.on === '1';
+  busy[dst] = {cls:'busy', msg:`${on ? 'Protect' : 'Unprotect'} ${dst} 처리 중…`}; renderPanel(view.panel);
+  let res;
+  try { res = await (await api('protect', {method:'POST', body: JSON.stringify({dst, on})})).json(); }
+  catch(err){ res = {ok:false, error:String(err)}; }
+  busy[dst] = res.ok ? {cls:'flash-ok', msg: res.note || (on ? 'Protected' : 'Unprotected')} : {cls:'flash-err', msg: res.error || 'failed', err:true};
+  renderPanel(view.panel);
+  setTimeout(() => { delete busy[dst]; renderPanel(view.panel); }, res.ok ? 3000 : 8000);
+}
+
+function addLog(rec){
+  const box = document.getElementById('logbox');
+  const t = new Date(rec.t * 1000).toLocaleTimeString('ko-KR', {hour12:false});
+  const div = document.createElement('div');
+  div.className = 'l-' + rec.level;
+  div.textContent = `${t}  ${rec.text}`;
+  box.appendChild(div);
+  while (box.children.length > 500) box.firstChild.remove();
+  box.scrollTop = box.scrollHeight;
+}
+document.getElementById('logbar').onclick = () => {
+  const box = document.getElementById('logbox'); box.classList.toggle('hidden');
+  document.getElementById('logtoggle').textContent = box.classList.contains('hidden') ? '▲ 펼치기' : '▼ 접기';
+};
+
+function connectEvents(){
+  if (es) es.close();
+  es = new EventSource(`/api/p/${encodeURIComponent(route)}/events`);
+  es.onmessage = ev => {
+    const m = JSON.parse(ev.data);
+    if (m.type === 'state') renderPanel(m.data);
+    else if (m.type === 'log') addLog(m.data);
+    else if (m.type === 'status') { view.panel.state = m.data.state; view.panel.detail = m.data.detail; view.panel.servers = m.data.servers; renderPanel(view.panel); }
+  };
+  es.onerror = () => { es.close(); setTimeout(async () => { const r = await api('state'); if (r.status === 401) showLogin(); else if (r.ok) { view = await r.json(); renderPanel(view.panel); connectEvents(); } else setTimeout(connectEvents, 3000); }, 2000); };
+}
+boot();
+</script>
+</body></html>

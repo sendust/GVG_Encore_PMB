@@ -1,0 +1,55 @@
+{
+  "http": {
+    "host": "0.0.0.0",
+    "port": 8080
+  },
+  "encore": {
+    "primary": "192.168.21.2",
+    "backup": "192.168.21.3",
+    "port": 6000
+  },
+  "local_ip": "192.168.21.240",
+  "admin_password": "",
+  "session_secret": "",
+  "session_hours": 12,
+  "sources_file": "sources.json",
+  "dests_file": "dests.json",
+  "log_dir": "logs",
+  "keypad": {
+    "enabled": false,
+    "prefix_key": 17,
+    "prefix": "SRC-",
+    "digits": {
+      "1": 17,
+      "2": 18,
+      "3": 19,
+      "4": 21,
+      "5": 22,
+      "6": 23,
+      "7": 25,
+      "8": 26,
+      "9": 27,
+      "0": 30
+    }
+  },
+  "aliases": {},
+  "panels": [
+    {
+      "route": "VideoTP2",
+      "name": "VTEST1",
+      "port": 6000,
+      "local_ip": "192.168.21.240",
+      "password": "",
+      "dsts": [
+        "DST-202",
+        "DST-203",
+        "DST-204",
+        "DST-205",
+        "DST-206",
+        "DST-207"
+      ],
+      "enabled": true,
+      "load_buses": true
+    }
+  ]
+}

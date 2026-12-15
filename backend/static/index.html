@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Encore Virtual Panels</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="admin">
+<h1>Encore Virtual Panels</h1>
+<section><h2>Panels</h2><div id="list" class="muted">loading…</div></section>
+<p><a href="/admin">관리자 페이지</a></p>
+</div>
+<script>
+fetch('/api/routes').then(r=>r.json()).then(d=>{
+  const el=document.getElementById('list');
+  if(!d.routes.length){el.textContent='등록된 패널이 없습니다.';return}
+  el.innerHTML=d.routes.map(r=>`<div style="padding:6px 0"><a href="/${encodeURIComponent(r.route)}" style="font-size:20px">/${r.route.replace(/[<&>]/g,'')}</a></div>`).join('');
+});
+</script></body></html>

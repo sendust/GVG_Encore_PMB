@@ -1,0 +1,14 @@
+[Unit]
+Description=Encore virtual PMB panel backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=sendust
+WorkingDirectory=/home/sendust/encore_re/backend
+ExecStart=/usr/bin/python3 /home/sendust/encore_re/backend/server.py --config /home/sendust/encore_re/backend/config.json
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Encore Virtual Panels — Admin</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<div id="login" class="login hidden">
+  <h1>Admin</h1>
+  <div class="muted" id="linit"></div>
+  <form id="lform"><input id="pw" type="password" placeholder="관리자 비밀번호" autofocus><button>로그인</button></form>
+  <div id="lerr" class="err"></div>
+</div>
+
+<div id="app" class="admin hidden">
+  <h1>Encore Virtual Panels — 관리자</h1>
+  <div class="muted">Client <span class="mono" id="cip"></span> · Backend <span class="mono" id="sip"></span></div>
+
+  <section>
+    <h2>Virtual PMB panels</h2>
+    <table><thead><tr><th>Route</th><th>Panel name</th><th>UDP</th><th>상태</th><th>Destinations (bus 0..7)</th><th></th></tr></thead>
+    <tbody id="ptable"></tbody></table>
+    <div class="row" style="margin-top:10px"><button id="newbtn">+ 새 패널</button></div>
+  </section>
+
+  <section id="editor" class="hidden">
+    <h2 id="edtitle">패널 편집</h2>
+    <div class="row">
+      <label>Route (URL 경로)<input id="f_route" placeholder="VideoTP2" size="16"></label>
+      <label>Encore panel name (최대 8자, 기존 패널과 다른 이름)<input id="f_name" maxlength="8" size="10"></label>
+      <label>Local IP (패널마다 다른 IP, 이 서버 NIC 에 있어야 함)<input id="f_lip" size="16"></label>
+      <label>UDP port (6000)<input id="f_port" type="number" style="width:90px"></label>
+      <label>사용자 비밀번호 (변경 시에만 입력)<input id="f_pw" type="password" size="16"></label>
+      <label>사용<select id="f_en"><option value="1">enabled</option><option value="0">disabled</option></select></label>
+    </div>
+    <div class="row"><label>Destination 추가 (최대 <span id="maxd">32</span>개 · 처음 8개가 PMB 버스에 올라가고, 나머지는 사용할 때 버스에 올림)
+      <span><input id="f_dst" list="dstlist" placeholder="DST-202" size="14"> <button id="adddst">추가</button></span></label></div>
+    <datalist id="dstlist"></datalist>
+    <div class="chips" id="dstchips"></div>
+    <div class="row" style="margin-top:12px"><button id="save">저장</button><button id="cancel">취소</button><span id="ederr" class="err"></span></div>
+  </section>
+
+  <section>
+    <h2>Alias</h2>
+    <div class="row"><label style="flex-direction:row;gap:12px;font-size:14px;color:var(--text)">
+      <span><input type="radio" name="akind" value="src" checked> Source</span>
+      <span><input type="radio" name="akind" value="dst"> Destination</span></label></div>
+    <div class="row">
+      <input id="afilter" placeholder="검색"> <button id="saveal">alias 저장</button>
+      <a href="/api/admin/aliases/export?fmt=csv"><button type="button">Export CSV</button></a>
+      <a href="/api/admin/aliases/export?fmt=json"><button type="button">Export JSON</button></a>
+      <button id="impbtn">Import (CSV/JSON)</button><input id="impfile" type="file" accept=".csv,.json,.txt" class="hidden">
+      <button id="scansrc">소스 목록 스캔</button><button id="scandst">Destination 목록 스캔</button><button id="scancancel" class="hidden">스캔 중지</button>
+      <span id="scanmsg" class="muted"></span>
+    </div>
+    <div class="scroll"><table><thead><tr><th id="akhead">Source</th><th>Alias</th></tr></thead><tbody id="atable"></tbody></table></div>
+  </section>
+
+  <section>
+    <h2>Encore / 서버 설정</h2>
+    <div class="row">
+      <label>Encore 주 (primary)<input id="s_p" size="16"></label>
+      <label>Encore 예비 (backup)<input id="s_b" size="16"></label>
+      <label>Backend local IP (Encore 망)<input id="s_l" size="16"></label>
+      <label>관리자 비밀번호 변경<input id="s_pw" type="password" size="16"></label>
+      <button id="saveset">저장</button><span id="setmsg" class="muted"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Take 기록 (최근 300)</h2>
+    <div class="scroll"><table><thead><tr><th>시간</th><th>Client IP</th><th>Route</th><th>동작</th><th>Source</th><th>Destination</th><th>이전</th><th>결과</th></tr></thead>
+    <tbody id="ttable"></tbody></table></div>
+  </section>
+</div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const call = async (path, method='GET', body) => {
+  const r = await fetch('/api/admin/' + path, {method, body: body ? JSON.stringify(body) : undefined});
+  const d = await r.json().catch(() => ({}));
+  if (r.status === 401) { showLogin(); throw new Error('login'); }
+  if (!r.ok) throw new Error(d.error || r.status);
+  return d;
+};
+let C = null, editing = null, dsts = [];
+
+async function boot(){
+  const st = await (await fetch('/api/admin/status')).json();
+  if (!st.logged_in) return showLogin(st.initialised);
+  $('login').classList.add('hidden'); $('app').classList.remove('hidden');
+  await load(); loadTakes();
+}
+function showLogin(init){
+  $('app').classList.add('hidden'); $('login').classList.remove('hidden');
+  if (init === false) $('linit').textContent = '처음 로그인: 입력한 비밀번호(6자 이상)가 관리자 비밀번호로 설정됩니다.';
+}
+$('lform').onsubmit = async e => {
+  e.preventDefault();
+  const r = await fetch('/api/admin/login', {method:'POST', body: JSON.stringify({password: $('pw').value})});
+  if (r.ok) boot(); else $('lerr').textContent = (await r.json()).error;
+};
+
+async function load(full = true){
+  const fresh = await call('config');
+  if (!full && C) { C.panels = fresh.panels; C.next_ip = fresh.next_ip; renderPanels(); return; }
+  C = fresh;
+  $('cip').textContent = C.client_ip; $('sip').textContent = C.server_ip;
+  $('s_p').value = C.encore.primary || ''; $('s_b').value = C.encore.backup || ''; $('s_l').value = C.local_ip || '';
+  renderPanels(); renderAliases();
+}
+function renderPanels(){
+  $('dstlist').innerHTML = C.dests.map(d => `<option value="${esc(d)}">`).join('');
+  $('ptable').innerHTML = C.panels.map(p => `<tr>
+    <td><a href="/${encodeURIComponent(p.route)}" target="_blank">/${esc(p.route)}</a>${p.has_password ? '' : ' <span class="err">(비밀번호 없음)</span>'}</td>
+    <td class="mono">${esc(p.name)}</td><td class="mono">${esc(p.local_ip || C.local_ip)}:${p.port}</td>
+    <td><span class="dot ${p.status.state === 'ready' ? 'on' : ''}"></span>${esc(p.enabled ? p.status.state : 'disabled')}</td>
+    <td>${p.dsts.map(esc).join(', ')}</td>
+    <td><button data-e="${esc(p.route)}">편집</button> <button data-r="${esc(p.route)}">재시작</button> <button data-d="${esc(p.route)}">삭제</button></td></tr>`).join('')
+    || '<tr><td colspan="6" class="muted">패널 없음</td></tr>';
+}
+$('ptable').onclick = async e => {
+  const b = e.target;
+  if (b.dataset.e) openEditor(C.panels.find(p => p.route === b.dataset.e));
+  if (b.dataset.r) { await call(`panel/${encodeURIComponent(b.dataset.r)}/restart`, 'POST'); setTimeout(() => load(false), 1500); }
+  if (b.dataset.d && confirm(`패널 /${b.dataset.d} 를 삭제할까요?`)) { await call(`panel/${encodeURIComponent(b.dataset.d)}`, 'DELETE'); load(false); }
+};
+$('newbtn').onclick = () => openEditor(null);
+function openEditor(p){
+  editing = p; dsts = p ? [...p.dsts] : [];
+  $('edtitle').textContent = p ? `패널 편집: /${p.route}` : '새 패널';
+  $('f_route').value = p ? p.route : ''; $('f_name').value = p ? p.name : '';
+  $('f_port').value = p ? p.port : 6000; $('f_lip').value = p ? (p.local_ip || C.local_ip) : (C.next_ip || '');
+  $('f_pw').value = ''; $('f_en').value = (!p || p.enabled) ? '1' : '0'; $('ederr').textContent = '';
+  renderChips(); $('editor').classList.remove('hidden'); $('editor').scrollIntoView({behavior:'smooth'});
+}
+function renderChips(){
+  $('maxd').textContent = C.max_dsts;
+  $('dstchips').innerHTML = dsts.map((d, i) => `<span class="chip${i >= 8 ? ' off' : ''}">${i + 1}. ${esc(d)} <button data-i="${i}">×</button></span>`).join('') || '<span class="muted">Destination 없음</span>';
+}
+$('dstchips').onclick = e => { if (e.target.dataset.i !== undefined) { dsts.splice(+e.target.dataset.i, 1); renderChips(); } };
+$('adddst').onclick = () => {
+  const v = $('f_dst').value.trim().toUpperCase();
+  if (!v) return; if (dsts.length >= C.max_dsts) return alert(`패널당 최대 ${C.max_dsts}개 Destination`);
+  if (!dsts.includes(v)) dsts.push(v); $('f_dst').value = ''; renderChips();
+};
+$('cancel').onclick = () => $('editor').classList.add('hidden');
+$('save').onclick = async () => {
+  const body = {route: $('f_route').value.trim(), name: $('f_name').value.trim(), port: +$('f_port').value,
+    local_ip: $('f_lip').value.trim(), enabled: $('f_en').value === '1', dsts};
+  if ($('f_pw').value) body.password = $('f_pw').value;
+  if (editing) body.old_route = editing.route;
+  if (!editing && !body.password) { $('ederr').textContent = '새 패널은 사용자 비밀번호가 필요합니다'; return; }
+  try { await call('panel', 'POST', body); $('editor').classList.add('hidden'); load(false); }
+  catch (err) { $('ederr').textContent = err.message; }
+};
+
+let akind = 'src';
+const alist = () => akind === 'src' ? C.sources : C.dst_list;
+document.querySelectorAll('input[name=akind]').forEach(r => r.onchange = () => { akind = r.value; renderAliases(); });
+function renderAliases(){
+  const f = $('afilter').value.trim().toLowerCase();
+  $('akhead').textContent = akind === 'src' ? 'Source' : 'Destination';
+  $('atable').innerHTML = alist().filter(s => !f || s.name.toLowerCase().includes(f) || (s.alias||'').toLowerCase().includes(f))
+    .map(s => `<tr><td class="mono">${esc(s.name)}</td><td><input data-a="${esc(s.name)}" value="${esc(s.alias)}" maxlength="40" size="30"></td></tr>`).join('')
+    || `<tr><td colspan="2" class="muted">${akind === 'src' ? '소스 목록 없음 — "소스 목록 스캔"을 실행하세요' : 'Destination 목록 없음 — "Destination 목록 스캔"을 실행하세요'}</td></tr>`;
+}
+$('afilter').oninput = renderAliases;
+$('atable').oninput = e => { const s = alist().find(x => x.name === e.target.dataset.a); if (s) s.alias = e.target.value; };
+$('saveal').onclick = async () => {
+  const pick = l => Object.fromEntries(l.filter(s => s.alias).map(s => [s.name, s.alias]));
+  const d = await call('aliases', 'POST', {aliases: pick(C.sources), dst_aliases: pick(C.dst_list)});
+  $('scanmsg').textContent = `alias 저장됨: Source ${d.src}개, Destination ${d.dst}개`;
+};
+$('impbtn').onclick = () => $('impfile').click();
+$('impfile').onchange = async () => {
+  const f = $('impfile').files[0]; if (!f) return;
+  const data = await f.text(); $('impfile').value = '';
+  try {
+    const d = await call('aliases/import', 'POST', {data});
+    let msg = `import: Source ${d.src_updated}개 갱신/${d.src_cleared}개 삭제, Destination ${d.dst_updated}개 갱신/${d.dst_cleared}개 삭제, ${d.skipped.length}개 건너뜀 (일치하는 이름 없음)`;
+    if (d.skipped.length) msg += ': ' + d.skipped.slice(0, 20).join(', ') + (d.skipped.length > 20 ? ' …' : '');
+    $('scanmsg').textContent = msg; load();
+  } catch (err) { $('scanmsg').textContent = 'import 실패: ' + err.message; }
+};
+async function scan(kind){
+  if (!confirm('패널 하나가 목록을 끝까지 넘기며 스캔합니다. 그동안 그 패널의 Take 는 대기합니다. 진행할까요?')) return;
+  $('scanmsg').textContent = '스캔 시작…'; $('scancancel').classList.remove('hidden');
+  const label = kind === 'src' ? '소스' : 'Destination';
+  const timer = setInterval(async () => {
+    try {
+      const st = await call('scan/status');
+      const r = Object.values(st.scans).find(x => x.running);
+      if (r) $('scanmsg').textContent = `${label} 스캔 중… ${r.count}개, ${Math.round(r.elapsed)}초` + (r.slow ? ` (느린 스텝 ${r.slow})` : '');
+    } catch (e) {}
+  }, 1000);
+  try { const d = await call(`scan/${kind}`, 'POST', {}); $('scanmsg').textContent = `${label} ${d.count}개 스캔 완료`; load(); }
+  catch (err) { $('scanmsg').textContent = '실패: ' + err.message; }
+  finally { clearInterval(timer); $('scancancel').classList.add('hidden'); }
+}
+$('scancancel').onclick = () => call('scan/cancel', 'POST', {});
+$('scansrc').onclick = () => scan('src'); $('scandst').onclick = () => scan('dst');
+$('saveset').onclick = async () => {
+  const body = {primary: $('s_p').value, backup: $('s_b').value, local_ip: $('s_l').value};
+  if ($('s_pw').value) body.admin_password = $('s_pw').value;
+  try { const d = await call('settings', 'POST', body); $('setmsg').textContent = d.note; $('s_pw').value = ''; }
+  catch (err) { $('setmsg').textContent = err.message; }
+};
+async function loadTakes(){
+  const d = await call('takes');
+  $('ttable').innerHTML = d.takes.reverse().map(t => `<tr><td class="mono">${esc(t.time)}</td><td class="mono">${esc(t.client_ip)}</td><td>${esc(t.route)}</td><td>${esc(t.action || 'take')}</td>
+    <td>${esc(t.src)} ${t.src_alias ? '&lt;' + esc(t.src_alias) + '&gt;' : ''}</td><td>${esc(t.dst)} ${t.dst_alias ? '&lt;' + esc(t.dst_alias) + '&gt;' : ''}</td><td>${esc(t.before || '')}</td>
+    <td class="${t.ok ? 'okc' : 'err'}">${t.ok ? 'OK' : esc(t.error || 'FAIL')}</td></tr>`).join('');
+}
+setInterval(() => { if (!$('app').classList.contains('hidden') && $('editor').classList.contains('hidden')) { load(false); loadTakes(); } }, 5000);
+boot();
+</script>
+</body></html>
