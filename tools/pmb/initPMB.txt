@@ -1,0 +1,590 @@
+004ab670 <initDisplayAndButtonNumberingPMB__25CapRPMBControlPanel_Actor>:
+  4ab670:	push   ebp
+  4ab671:	mov    ebp,esp
+  4ab673:	sub    esp,0x14
+  4ab676:	push   ebx
+  4ab677:	mov    ebx,DWORD PTR [ebp+0x8]
+  4ab67a:	sub    esp,0x8
+  4ab67d:	push   0x3
+  4ab67f:	lea    eax,[ebx+0x2080]
+  4ab685:	push   eax
+  4ab686:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4ab68b:	add    esp,0x10
+  4ab68e:	sub    esp,0x8
+  4ab691:	push   0x4
+  4ab693:	lea    eax,[ebx+0x2080]
+  4ab699:	push   eax
+  4ab69a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4ab69f:	add    esp,0x10
+  4ab6a2:	sub    esp,0x8
+  4ab6a5:	push   0x21
+  4ab6a7:	lea    eax,[ebx+0x2080]
+  4ab6ad:	push   eax
+  4ab6ae:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4ab6b3:	add    esp,0x10
+  4ab6b6:	sub    esp,0x8
+  4ab6b9:	push   0x22
+  4ab6bb:	lea    eax,[ebx+0x2080]
+  4ab6c1:	push   eax
+  4ab6c2:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4ab6c7:	add    esp,0x10
+  4ab6ca:	sub    esp,0x4
+  4ab6cd:	push   0x0
+  4ab6cf:	push   0x21
+  4ab6d1:	push   ebx
+  4ab6d2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab6d7:	add    esp,0x10
+  4ab6da:	sub    esp,0x4
+  4ab6dd:	push   0x0
+  4ab6df:	push   0x21
+  4ab6e1:	push   ebx
+  4ab6e2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab6e7:	add    esp,0x10
+  4ab6ea:	sub    esp,0x4
+  4ab6ed:	push   0x0
+  4ab6ef:	push   0x21
+  4ab6f1:	push   ebx
+  4ab6f2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab6f7:	add    esp,0x10
+  4ab6fa:	sub    esp,0x4
+  4ab6fd:	push   0x0
+  4ab6ff:	push   0x21
+  4ab701:	push   ebx
+  4ab702:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab707:	add    esp,0x10
+  4ab70a:	sub    esp,0x4
+  4ab70d:	push   0x0
+  4ab70f:	push   0x22
+  4ab711:	push   ebx
+  4ab712:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab717:	add    esp,0x10
+  4ab71a:	sub    esp,0x4
+  4ab71d:	push   0x0
+  4ab71f:	push   0x22
+  4ab721:	push   ebx
+  4ab722:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab727:	add    esp,0x10
+  4ab72a:	sub    esp,0x4
+  4ab72d:	push   0x0
+  4ab72f:	push   0x22
+  4ab731:	push   ebx
+  4ab732:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab737:	add    esp,0x10
+  4ab73a:	sub    esp,0x4
+  4ab73d:	push   0x0
+  4ab73f:	push   0x22
+  4ab741:	push   ebx
+  4ab742:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab747:	add    esp,0x10
+  4ab74a:	sub    esp,0x8
+  4ab74d:	push   0x7
+  4ab74f:	lea    eax,[ebx+0x2dc0]
+  4ab755:	push   eax
+  4ab756:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4ab75b:	add    esp,0x10
+  4ab75e:	sub    esp,0x8
+  4ab761:	push   0x8
+  4ab763:	lea    eax,[ebx+0x2dc0]
+  4ab769:	push   eax
+  4ab76a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4ab76f:	add    esp,0x10
+  4ab772:	sub    esp,0x8
+  4ab775:	push   0x25
+  4ab777:	lea    eax,[ebx+0x2dc0]
+  4ab77d:	push   eax
+  4ab77e:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4ab783:	add    esp,0x10
+  4ab786:	sub    esp,0x8
+  4ab789:	push   0x26
+  4ab78b:	lea    eax,[ebx+0x2dc0]
+  4ab791:	push   eax
+  4ab792:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4ab797:	add    esp,0x10
+  4ab79a:	sub    esp,0x4
+  4ab79d:	push   0x1
+  4ab79f:	push   0x25
+  4ab7a1:	push   ebx
+  4ab7a2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab7a7:	add    esp,0x10
+  4ab7aa:	sub    esp,0x4
+  4ab7ad:	push   0x1
+  4ab7af:	push   0x25
+  4ab7b1:	push   ebx
+  4ab7b2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab7b7:	add    esp,0x10
+  4ab7ba:	sub    esp,0x4
+  4ab7bd:	push   0x1
+  4ab7bf:	push   0x25
+  4ab7c1:	push   ebx
+  4ab7c2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab7c7:	add    esp,0x10
+  4ab7ca:	sub    esp,0x4
+  4ab7cd:	push   0x1
+  4ab7cf:	push   0x25
+  4ab7d1:	push   ebx
+  4ab7d2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab7d7:	add    esp,0x10
+  4ab7da:	sub    esp,0x4
+  4ab7dd:	push   0x1
+  4ab7df:	push   0x26
+  4ab7e1:	push   ebx
+  4ab7e2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab7e7:	add    esp,0x10
+  4ab7ea:	sub    esp,0x4
+  4ab7ed:	push   0x1
+  4ab7ef:	push   0x26
+  4ab7f1:	push   ebx
+  4ab7f2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab7f7:	add    esp,0x10
+  4ab7fa:	sub    esp,0x4
+  4ab7fd:	push   0x1
+  4ab7ff:	push   0x26
+  4ab801:	push   ebx
+  4ab802:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab807:	add    esp,0x10
+  4ab80a:	sub    esp,0x4
+  4ab80d:	push   0x1
+  4ab80f:	push   0x26
+  4ab811:	push   ebx
+  4ab812:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab817:	add    esp,0x10
+  4ab81a:	sub    esp,0x8
+  4ab81d:	push   0xb
+  4ab81f:	lea    eax,[ebx+0x3b00]
+  4ab825:	push   eax
+  4ab826:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4ab82b:	add    esp,0x10
+  4ab82e:	sub    esp,0x8
+  4ab831:	push   0xc
+  4ab833:	lea    eax,[ebx+0x3b00]
+  4ab839:	push   eax
+  4ab83a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4ab83f:	add    esp,0x10
+  4ab842:	sub    esp,0x8
+  4ab845:	push   0x29
+  4ab847:	lea    eax,[ebx+0x3b00]
+  4ab84d:	push   eax
+  4ab84e:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4ab853:	add    esp,0x10
+  4ab856:	sub    esp,0x8
+  4ab859:	push   0x2a
+  4ab85b:	lea    eax,[ebx+0x3b00]
+  4ab861:	push   eax
+  4ab862:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4ab867:	add    esp,0x10
+  4ab86a:	sub    esp,0x4
+  4ab86d:	push   0x2
+  4ab86f:	push   0x29
+  4ab871:	push   ebx
+  4ab872:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab877:	add    esp,0x10
+  4ab87a:	sub    esp,0x4
+  4ab87d:	push   0x2
+  4ab87f:	push   0x29
+  4ab881:	push   ebx
+  4ab882:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab887:	add    esp,0x10
+  4ab88a:	sub    esp,0x4
+  4ab88d:	push   0x2
+  4ab88f:	push   0x29
+  4ab891:	push   ebx
+  4ab892:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab897:	add    esp,0x10
+  4ab89a:	sub    esp,0x4
+  4ab89d:	push   0x2
+  4ab89f:	push   0x29
+  4ab8a1:	push   ebx
+  4ab8a2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab8a7:	add    esp,0x10
+  4ab8aa:	sub    esp,0x4
+  4ab8ad:	push   0x2
+  4ab8af:	push   0x2a
+  4ab8b1:	push   ebx
+  4ab8b2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab8b7:	add    esp,0x10
+  4ab8ba:	sub    esp,0x4
+  4ab8bd:	push   0x2
+  4ab8bf:	push   0x2a
+  4ab8c1:	push   ebx
+  4ab8c2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab8c7:	add    esp,0x10
+  4ab8ca:	sub    esp,0x4
+  4ab8cd:	push   0x2
+  4ab8cf:	push   0x2a
+  4ab8d1:	push   ebx
+  4ab8d2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab8d7:	add    esp,0x10
+  4ab8da:	sub    esp,0x4
+  4ab8dd:	push   0x2
+  4ab8df:	push   0x2a
+  4ab8e1:	push   ebx
+  4ab8e2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab8e7:	add    esp,0x10
+  4ab8ea:	sub    esp,0x8
+  4ab8ed:	push   0xf
+  4ab8ef:	lea    eax,[ebx+0x4840]
+  4ab8f5:	push   eax
+  4ab8f6:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4ab8fb:	add    esp,0x10
+  4ab8fe:	sub    esp,0x8
+  4ab901:	push   0x10
+  4ab903:	lea    eax,[ebx+0x4840]
+  4ab909:	push   eax
+  4ab90a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4ab90f:	add    esp,0x10
+  4ab912:	sub    esp,0x8
+  4ab915:	push   0x2d
+  4ab917:	lea    eax,[ebx+0x4840]
+  4ab91d:	push   eax
+  4ab91e:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4ab923:	add    esp,0x10
+  4ab926:	sub    esp,0x8
+  4ab929:	push   0x2e
+  4ab92b:	lea    eax,[ebx+0x4840]
+  4ab931:	push   eax
+  4ab932:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4ab937:	add    esp,0x10
+  4ab93a:	sub    esp,0x4
+  4ab93d:	push   0x3
+  4ab93f:	push   0x2d
+  4ab941:	push   ebx
+  4ab942:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab947:	add    esp,0x10
+  4ab94a:	sub    esp,0x4
+  4ab94d:	push   0x3
+  4ab94f:	push   0x2d
+  4ab951:	push   ebx
+  4ab952:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab957:	add    esp,0x10
+  4ab95a:	sub    esp,0x4
+  4ab95d:	push   0x3
+  4ab95f:	push   0x2d
+  4ab961:	push   ebx
+  4ab962:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab967:	add    esp,0x10
+  4ab96a:	sub    esp,0x4
+  4ab96d:	push   0x3
+  4ab96f:	push   0x2d
+  4ab971:	push   ebx
+  4ab972:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab977:	add    esp,0x10
+  4ab97a:	sub    esp,0x4
+  4ab97d:	push   0x3
+  4ab97f:	push   0x2e
+  4ab981:	push   ebx
+  4ab982:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab987:	add    esp,0x10
+  4ab98a:	sub    esp,0x4
+  4ab98d:	push   0x3
+  4ab98f:	push   0x2e
+  4ab991:	push   ebx
+  4ab992:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4ab997:	add    esp,0x10
+  4ab99a:	sub    esp,0x4
+  4ab99d:	push   0x3
+  4ab99f:	push   0x2e
+  4ab9a1:	push   ebx
+  4ab9a2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab9a7:	add    esp,0x10
+  4ab9aa:	sub    esp,0x4
+  4ab9ad:	push   0x3
+  4ab9af:	push   0x2e
+  4ab9b1:	push   ebx
+  4ab9b2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4ab9b7:	add    esp,0x10
+  4ab9ba:	sub    esp,0x8
+  4ab9bd:	push   0x5
+  4ab9bf:	lea    eax,[ebx+0x5580]
+  4ab9c5:	push   eax
+  4ab9c6:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4ab9cb:	add    esp,0x10
+  4ab9ce:	sub    esp,0x8
+  4ab9d1:	push   0x6
+  4ab9d3:	lea    eax,[ebx+0x5580]
+  4ab9d9:	push   eax
+  4ab9da:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4ab9df:	add    esp,0x10
+  4ab9e2:	sub    esp,0x8
+  4ab9e5:	push   0x23
+  4ab9e7:	lea    eax,[ebx+0x5580]
+  4ab9ed:	push   eax
+  4ab9ee:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4ab9f3:	add    esp,0x10
+  4ab9f6:	sub    esp,0x8
+  4ab9f9:	push   0x24
+  4ab9fb:	lea    eax,[ebx+0x5580]
+  4aba01:	push   eax
+  4aba02:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4aba07:	add    esp,0x10
+  4aba0a:	sub    esp,0x4
+  4aba0d:	push   0x4
+  4aba0f:	push   0x23
+  4aba11:	push   ebx
+  4aba12:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4aba17:	add    esp,0x10
+  4aba1a:	sub    esp,0x4
+  4aba1d:	push   0x4
+  4aba1f:	push   0x23
+  4aba21:	push   ebx
+  4aba22:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4aba27:	add    esp,0x10
+  4aba2a:	sub    esp,0x4
+  4aba2d:	push   0x4
+  4aba2f:	push   0x23
+  4aba31:	push   ebx
+  4aba32:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4aba37:	add    esp,0x10
+  4aba3a:	sub    esp,0x4
+  4aba3d:	push   0x4
+  4aba3f:	push   0x23
+  4aba41:	push   ebx
+  4aba42:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4aba47:	add    esp,0x10
+  4aba4a:	sub    esp,0x4
+  4aba4d:	push   0x4
+  4aba4f:	push   0x24
+  4aba51:	push   ebx
+  4aba52:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4aba57:	add    esp,0x10
+  4aba5a:	sub    esp,0x4
+  4aba5d:	push   0x4
+  4aba5f:	push   0x24
+  4aba61:	push   ebx
+  4aba62:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4aba67:	add    esp,0x10
+  4aba6a:	sub    esp,0x4
+  4aba6d:	push   0x4
+  4aba6f:	push   0x24
+  4aba71:	push   ebx
+  4aba72:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4aba77:	add    esp,0x10
+  4aba7a:	sub    esp,0x4
+  4aba7d:	push   0x4
+  4aba7f:	push   0x24
+  4aba81:	push   ebx
+  4aba82:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4aba87:	add    esp,0x10
+  4aba8a:	sub    esp,0x8
+  4aba8d:	push   0x9
+  4aba8f:	lea    eax,[ebx+0x62c0]
+  4aba95:	push   eax
+  4aba96:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4aba9b:	add    esp,0x10
+  4aba9e:	sub    esp,0x8
+  4abaa1:	push   0xa
+  4abaa3:	lea    eax,[ebx+0x62c0]
+  4abaa9:	push   eax
+  4abaaa:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4abaaf:	add    esp,0x10
+  4abab2:	sub    esp,0x8
+  4abab5:	push   0x27
+  4abab7:	lea    eax,[ebx+0x62c0]
+  4ababd:	push   eax
+  4ababe:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4abac3:	add    esp,0x10
+  4abac6:	sub    esp,0x8
+  4abac9:	push   0x28
+  4abacb:	lea    eax,[ebx+0x62c0]
+  4abad1:	push   eax
+  4abad2:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4abad7:	add    esp,0x10
+  4abada:	sub    esp,0x4
+  4abadd:	push   0x5
+  4abadf:	push   0x27
+  4abae1:	push   ebx
+  4abae2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abae7:	add    esp,0x10
+  4abaea:	sub    esp,0x4
+  4abaed:	push   0x5
+  4abaef:	push   0x27
+  4abaf1:	push   ebx
+  4abaf2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abaf7:	add    esp,0x10
+  4abafa:	sub    esp,0x4
+  4abafd:	push   0x5
+  4abaff:	push   0x27
+  4abb01:	push   ebx
+  4abb02:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abb07:	add    esp,0x10
+  4abb0a:	sub    esp,0x4
+  4abb0d:	push   0x5
+  4abb0f:	push   0x27
+  4abb11:	push   ebx
+  4abb12:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abb17:	add    esp,0x10
+  4abb1a:	sub    esp,0x4
+  4abb1d:	push   0x5
+  4abb1f:	push   0x28
+  4abb21:	push   ebx
+  4abb22:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abb27:	add    esp,0x10
+  4abb2a:	sub    esp,0x4
+  4abb2d:	push   0x5
+  4abb2f:	push   0x28
+  4abb31:	push   ebx
+  4abb32:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abb37:	add    esp,0x10
+  4abb3a:	sub    esp,0x4
+  4abb3d:	push   0x5
+  4abb3f:	push   0x28
+  4abb41:	push   ebx
+  4abb42:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abb47:	add    esp,0x10
+  4abb4a:	sub    esp,0x4
+  4abb4d:	push   0x5
+  4abb4f:	push   0x28
+  4abb51:	push   ebx
+  4abb52:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abb57:	add    esp,0x10
+  4abb5a:	sub    esp,0x8
+  4abb5d:	push   0xd
+  4abb5f:	lea    eax,[ebx+0x7000]
+  4abb65:	push   eax
+  4abb66:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4abb6b:	add    esp,0x10
+  4abb6e:	sub    esp,0x8
+  4abb71:	push   0xe
+  4abb73:	lea    eax,[ebx+0x7000]
+  4abb79:	push   eax
+  4abb7a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4abb7f:	add    esp,0x10
+  4abb82:	sub    esp,0x8
+  4abb85:	push   0x2b
+  4abb87:	lea    eax,[ebx+0x7000]
+  4abb8d:	push   eax
+  4abb8e:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4abb93:	add    esp,0x10
+  4abb96:	sub    esp,0x8
+  4abb99:	push   0x2c
+  4abb9b:	lea    eax,[ebx+0x7000]
+  4abba1:	push   eax
+  4abba2:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4abba7:	add    esp,0x10
+  4abbaa:	sub    esp,0x4
+  4abbad:	push   0x6
+  4abbaf:	push   0x2b
+  4abbb1:	push   ebx
+  4abbb2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abbb7:	add    esp,0x10
+  4abbba:	sub    esp,0x4
+  4abbbd:	push   0x6
+  4abbbf:	push   0x2b
+  4abbc1:	push   ebx
+  4abbc2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abbc7:	add    esp,0x10
+  4abbca:	sub    esp,0x4
+  4abbcd:	push   0x6
+  4abbcf:	push   0x2b
+  4abbd1:	push   ebx
+  4abbd2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abbd7:	add    esp,0x10
+  4abbda:	sub    esp,0x4
+  4abbdd:	push   0x6
+  4abbdf:	push   0x2b
+  4abbe1:	push   ebx
+  4abbe2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abbe7:	add    esp,0x10
+  4abbea:	sub    esp,0x4
+  4abbed:	push   0x6
+  4abbef:	push   0x2c
+  4abbf1:	push   ebx
+  4abbf2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abbf7:	add    esp,0x10
+  4abbfa:	sub    esp,0x4
+  4abbfd:	push   0x6
+  4abbff:	push   0x2c
+  4abc01:	push   ebx
+  4abc02:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abc07:	add    esp,0x10
+  4abc0a:	sub    esp,0x4
+  4abc0d:	push   0x6
+  4abc0f:	push   0x2c
+  4abc11:	push   ebx
+  4abc12:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abc17:	add    esp,0x10
+  4abc1a:	sub    esp,0x4
+  4abc1d:	push   0x6
+  4abc1f:	push   0x2c
+  4abc21:	push   ebx
+  4abc22:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abc27:	add    esp,0x10
+  4abc2a:	sub    esp,0x8
+  4abc2d:	push   0x11
+  4abc2f:	lea    eax,[ebx+0x7d40]
+  4abc35:	push   eax
+  4abc36:	call   438550 <setStatusDisplayNumber__12CRPMB_DstBusUs>
+  4abc3b:	add    esp,0x10
+  4abc3e:	sub    esp,0x8
+  4abc41:	push   0x12
+  4abc43:	lea    eax,[ebx+0x7d40]
+  4abc49:	push   eax
+  4abc4a:	call   438580 <setDestinationDisplayNumber__12CRPMB_DstBusUs>
+  4abc4f:	add    esp,0x10
+  4abc52:	sub    esp,0x8
+  4abc55:	push   0x2f
+  4abc57:	lea    eax,[ebx+0x7d40]
+  4abc5d:	push   eax
+  4abc5e:	call   4385b0 <setProtect_HoldButtonNumber__12CRPMB_DstBusUs>
+  4abc63:	add    esp,0x10
+  4abc66:	sub    esp,0x8
+  4abc69:	push   0x30
+  4abc6b:	lea    eax,[ebx+0x7d40]
+  4abc71:	push   eax
+  4abc72:	call   4385e0 <setTake_LoadButtonNumber__12CRPMB_DstBusUs>
+  4abc77:	add    esp,0x10
+  4abc7a:	sub    esp,0x4
+  4abc7d:	push   0x7
+  4abc7f:	push   0x2f
+  4abc81:	push   ebx
+  4abc82:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abc87:	add    esp,0x10
+  4abc8a:	sub    esp,0x4
+  4abc8d:	push   0x7
+  4abc8f:	push   0x2f
+  4abc91:	push   ebx
+  4abc92:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abc97:	add    esp,0x10
+  4abc9a:	sub    esp,0x4
+  4abc9d:	push   0x7
+  4abc9f:	push   0x2f
+  4abca1:	push   ebx
+  4abca2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abca7:	add    esp,0x10
+  4abcaa:	sub    esp,0x4
+  4abcad:	push   0x7
+  4abcaf:	push   0x2f
+  4abcb1:	push   ebx
+  4abcb2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abcb7:	add    esp,0x10
+  4abcba:	sub    esp,0x4
+  4abcbd:	push   0x7
+  4abcbf:	push   0x30
+  4abcc1:	push   ebx
+  4abcc2:	call   4ccc60 <setButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abcc7:	add    esp,0x10
+  4abcca:	sub    esp,0x4
+  4abccd:	push   0x7
+  4abccf:	push   0x30
+  4abcd1:	push   ebx
+  4abcd2:	call   4e5220 <setSecondaryButtonIndex__25CapRPMBControlPanel_ActorUsl>
+  4abcd7:	add    esp,0x10
+  4abcda:	sub    esp,0x4
+  4abcdd:	push   0x7
+  4abcdf:	push   0x30
+  4abce1:	push   ebx
+  4abce2:	call   4e7b80 <setButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abce7:	add    esp,0x10
+  4abcea:	sub    esp,0x4
+  4abced:	push   0x7
+  4abcef:	push   0x30
+  4abcf1:	push   ebx
+  4abcf2:	call   4e7be0 <setSecondaryButtonBus__25CapRPMBControlPanel_ActorUsUs>
+  4abcf7:	add    esp,0x10
+  4abcfa:	jmp    4abd00 <initDisplayAndButtonNumberingPMB__25CapRPMBControlPanel_Actor+0x690>
+  4abcfc:	jmp    4abd00 <initDisplayAndButtonNumberingPMB__25CapRPMBControlPanel_Actor+0x690>
+  4abcfe:	mov    esi,esi
+  4abd00:	mov    ebx,DWORD PTR [ebp-0x18]
+  4abd03:	mov    esp,ebp
+  4abd05:	pop    ebp
+  4abd06:	ret
+  4abd07:	mov    esi,esi

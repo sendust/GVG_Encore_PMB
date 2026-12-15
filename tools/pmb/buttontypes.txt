@@ -1,0 +1,70 @@
+6 Audio Stereo
+7 Audio Sum
+8 Audio Swap
+3 Audio Left Only
+5 Audio Right Only
+9 Audio Mute
+2 Audio Invert Left
+4 Audio Invert Right
+19 Destination Select
+45 Source Select
+25 Level Select
+40 Salvo Select
+31 PnlLock
+51 AreaMode
+47 Store
+36 Protect
+41 Shift
+49 Tally Level
+52 AutoTly
+53 Lock-Protect
+0 Not Assigned
+38 Salvo Mode
+82 Destination / Identification
+23 Level Mode
+43 Source Mode
+18 Destination Page Mode
+24 Level Page Mode
+81 CE / Clear
+54 Keypad Local Source
+55 Keypad Filter
+48 Take
+17 Clear
+32 Previous
+68 Previous Area
+27 Next
+67 Next Area
+50 Undo Take
+44 Source Page Mode
+39 Salvo Page Mode
+16 Chop
+56 Panel Enable
+80 All Level - Configuration
+83 Level - Previous
+84 Level - Next
+88 Tally Level - ID
+91 Display Alias Names
+86 Source / Identification
+95 Level / Inverse
+62 Take All
+66 Preset Source
+105 CFG
+94 PreVu
+103 Up
+104 Down
+102 Menu
+17 Clear
+93 Destination Mode
+22 ID
+107 Park
+106 No Change
+89 Keypad Set
+100 Keypad Anywhere
+101 Keypad2
+30 Next Src
+35 Prev Src
+28 Next Dst
+33 Prev Dst
+111 Destination Ganging Opt 2
+108 Src Cat Select
+110 Src Cat Mode

@@ -1,0 +1,471 @@
+00a9afc0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes>:
+  a9afc0:	push   ebp
+  a9afc1:	mov    ebp,esp
+  a9afc3:	sub    esp,0x14
+  a9afc6:	push   ebx
+  a9afc7:	mov    ebx,DWORD PTR [ebp+0x8]
+  a9afca:	mov    eax,DWORD PTR [ebp+0xc]
+  a9afcd:	sub    eax,0x2
+  a9afd0:	cmp    eax,0xe5
+  a9afd5:	ja     a9b670 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6b0>
+  a9afdb:	mov    eax,DWORD PTR [eax*4+0xa9aff0]
+  a9afe2:	jmp    eax
+  a9afe4:	lea    esi,[esi+0x0]
+  a9afea:	lea    edi,[edi+0x0]
+  a9aff0:	xor    BYTE PTR [ecx+ebp*4-0x564b5000],dh
+  a9aff7:	add    al,dl
+  a9aff9:	mov    ah,0xa9
+  a9affb:	add    BYTE PTR [eax-0x4a],dh
+  a9affe:	test   eax,0xa9b67000
+  a9b003:	add    BYTE PTR [eax-0x4a],dh
+  a9b006:	test   eax,0xa9b67000
+  a9b00b:	add    BYTE PTR [eax-0x6fff564b],dl
+  a9b011:	mov    ah,0xa9
+  a9b013:	add    BYTE PTR [eax-0x4a],dh
+  a9b016:	test   eax,0xa9b67000
+  a9b01b:	add    BYTE PTR [eax-0x4a],dh
+  a9b01e:	test   eax,0xa9b67000
+  a9b023:	add    BYTE PTR [eax-0x4a],dh
+  a9b026:	test   eax,0xa9b5f000
+  a9b02b:	add    BYTE PTR [eax],dl
+  a9b02d:	mov    dh,0xa9
+  a9b02f:	add    BYTE PTR [eax],dh
+  a9b031:	mov    dh,0xa9
+  a9b033:	add    al,dh
+  a9b035:	mov    bl,0xa9
+  a9b037:	add    BYTE PTR [eax-0x4a],dh
+  a9b03a:	test   eax,0xa9b67000
+  a9b03f:	add    BYTE PTR [eax-0x4a],dh
+  a9b042:	test   eax,0xa9b67000
+  a9b047:	add    BYTE PTR [eax-0x4a],dh
+  a9b04a:	test   eax,0xa9b67000
+  a9b04f:	add    BYTE PTR [eax-0x4a],dh
+  a9b052:	test   eax,0xa9b67000
+  a9b057:	add    BYTE PTR [eax-0x4a],dh
+  a9b05a:	test   eax,0xa9b67000
+  a9b05f:	add    BYTE PTR [eax-0x4a],dh
+  a9b062:	test   eax,0xa9b67000
+  a9b067:	add    BYTE PTR [eax+0x7000a9b3],dl
+  a9b06d:	mov    dh,0xa9
+  a9b06f:	add    BYTE PTR [eax-0x4a],dh
+  a9b072:	test   eax,0xa9b67000
+  a9b077:	add    BYTE PTR [eax-0x4a],dh
+  a9b07a:	test   eax,0xa9b67000
+  a9b07f:	add    BYTE PTR [eax-0x4a],dh
+  a9b082:	test   eax,0xa9b67000
+  a9b087:	add    BYTE PTR [eax+0x7000a9b3],dh
+  a9b08d:	mov    dh,0xa9
+  a9b08f:	add    BYTE PTR [eax-0x4a],dh
+  a9b092:	test   eax,0xa9b67000
+  a9b097:	add    al,dl
+  a9b099:	mov    bl,0xa9
+  a9b09b:	add    BYTE PTR [eax-0x4a],dh
+  a9b09e:	test   eax,0xa9b67000
+  a9b0a3:	add    BYTE PTR [eax-0x4a],dh
+  a9b0a6:	test   eax,0xa9b67000
+  a9b0ab:	add    BYTE PTR [eax],dl
+  a9b0ad:	mov    ah,0xa9
+  a9b0af:	add    BYTE PTR [eax-0x4a],dh
+  a9b0b2:	test   eax,0xa9b67000
+  a9b0b7:	add    BYTE PTR [eax-0x4a],dh
+  a9b0ba:	test   eax,0xa9b67000
+  a9b0bf:	add    BYTE PTR [eax],dh
+  a9b0c1:	mov    ch,0xa9
+  a9b0c3:	add    BYTE PTR [eax-0x4b],dl
+  a9b0c6:	test   eax,0xa9b67000
+  a9b0cb:	add    BYTE PTR [eax-0x4a],dh
+  a9b0ce:	test   eax,0xa9b67000
+  a9b0d3:	add    BYTE PTR [eax-0x4a],dh
+  a9b0d6:	test   eax,0xa9b67000
+  a9b0db:	add    BYTE PTR [eax-0x4a],dh
+  a9b0de:	test   eax,0xa9b67000
+  a9b0e3:	add    BYTE PTR [eax-0x4a],dh
+  a9b0e6:	test   eax,0xa9b67000
+  a9b0eb:	add    BYTE PTR [eax-0x4a],dh
+  a9b0ee:	test   eax,0xa9b67000
+  a9b0f3:	add    BYTE PTR [eax-0x4a],dh
+  a9b0f6:	test   eax,0xa9b67000
+  a9b0fb:	add    BYTE PTR [eax-0x4a],dh
+  a9b0fe:	test   eax,0xa9b67000
+  a9b103:	add    BYTE PTR [eax-0x4a],dh
+  a9b106:	test   eax,0xa9b67000
+  a9b10b:	add    BYTE PTR [eax-0x4a],dh
+  a9b10e:	test   eax,0xa9b67000
+  a9b113:	add    BYTE PTR [eax-0x4a],dh
+  a9b116:	test   eax,0xa9b67000
+  a9b11b:	add    BYTE PTR [eax-0x4a],dh
+  a9b11e:	test   eax,0xa9b67000
+  a9b123:	add    BYTE PTR [eax-0x4a],dh
+  a9b126:	test   eax,0xa9b67000
+  a9b12b:	add    BYTE PTR [eax-0x4a],dh
+  a9b12e:	test   eax,0xa9b67000
+  a9b133:	add    BYTE PTR [eax-0x4a],dh
+  a9b136:	test   eax,0xa9b67000
+  a9b13b:	add    BYTE PTR [eax-0x4a],dh
+  a9b13e:	test   eax,0xa9b67000
+  a9b143:	add    BYTE PTR [eax-0x4a],dh
+  a9b146:	test   eax,0xa9b67000
+  a9b14b:	add    BYTE PTR [eax-0x4a],dh
+  a9b14e:	test   eax,0xa9b67000
+  a9b153:	add    BYTE PTR [eax-0x4a],dh
+  a9b156:	test   eax,0xa9b67000
+  a9b15b:	add    BYTE PTR [eax-0x4a],dh
+  a9b15e:	test   eax,0xa9b67000
+  a9b163:	add    BYTE PTR [eax-0x4a],dh
+  a9b166:	test   eax,0xa9b67000
+  a9b16b:	add    BYTE PTR [eax-0x4a],dh
+  a9b16e:	test   eax,0xa9b67000
+  a9b173:	add    BYTE PTR [eax-0x4a],dh
+  a9b176:	test   eax,0xa9b67000
+  a9b17b:	add    BYTE PTR [eax-0x4a],dh
+  a9b17e:	test   eax,0xa9b67000
+  a9b183:	add    BYTE PTR [eax-0x4a],dh
+  a9b186:	test   eax,0xa9b67000
+  a9b18b:	add    BYTE PTR [eax-0x4a],dh
+  a9b18e:	test   eax,0xa9b67000
+  a9b193:	add    BYTE PTR [eax-0x4a],dh
+  a9b196:	test   eax,0xa9b67000
+  a9b19b:	add    BYTE PTR [eax-0x4a],dh
+  a9b19e:	test   eax,0xa9b67000
+  a9b1a3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1a6:	test   eax,0xa9b67000
+  a9b1ab:	add    BYTE PTR [eax-0x4a],dh
+  a9b1ae:	test   eax,0xa9b67000
+  a9b1b3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1b6:	test   eax,0xa9b67000
+  a9b1bb:	add    BYTE PTR [eax-0x4a],dh
+  a9b1be:	test   eax,0xa9b67000
+  a9b1c3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1c6:	test   eax,0xa9b67000
+  a9b1cb:	add    BYTE PTR [eax-0x4a],dh
+  a9b1ce:	test   eax,0xa9b67000
+  a9b1d3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1d6:	test   eax,0xa9b67000
+  a9b1db:	add    BYTE PTR [eax-0x4a],dh
+  a9b1de:	test   eax,0xa9b67000
+  a9b1e3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1e6:	test   eax,0xa9b67000
+  a9b1eb:	add    al,dh
+  a9b1ed:	mov    ah,0xa9
+  a9b1ef:	add    BYTE PTR [eax],dl
+  a9b1f1:	mov    ch,0xa9
+  a9b1f3:	add    BYTE PTR [eax-0x4a],dh
+  a9b1f6:	test   eax,0xa9b57000
+  a9b1fb:	add    BYTE PTR [eax-0x4a],dh
+  a9b1fe:	test   eax,0xa9b67000
+  a9b203:	add    BYTE PTR [eax-0x4a],dh
+  a9b206:	test   eax,0xa9b5d000
+  a9b20b:	add    BYTE PTR [eax-0x4a],dl
+  a9b20e:	test   eax,0xa9b67000
+  a9b213:	add    BYTE PTR [eax-0x4a],dh
+  a9b216:	test   eax,0xa9b67000
+  a9b21b:	add    BYTE PTR [eax-0x4a],dh
+  a9b21e:	test   eax,0xa9b67000
+  a9b223:	add    BYTE PTR [eax-0x4a],dh
+  a9b226:	test   eax,0xa9b67000
+  a9b22b:	add    BYTE PTR [eax-0x4a],dh
+  a9b22e:	test   eax,0xa9b67000
+  a9b233:	add    BYTE PTR [eax-0x4a],dh
+  a9b236:	test   eax,0xa9b67000
+  a9b23b:	add    BYTE PTR [eax-0x4a],dh
+  a9b23e:	test   eax,0xa9b67000
+  a9b243:	add    BYTE PTR [eax-0x4a],dh
+  a9b246:	test   eax,0xa9b67000
+  a9b24b:	add    BYTE PTR [eax-0x4a],dh
+  a9b24e:	test   eax,0xa9b67000
+  a9b253:	add    BYTE PTR [eax-0x4a],dh
+  a9b256:	test   eax,0xa9b67000
+  a9b25b:	add    BYTE PTR [eax-0x4a],dh
+  a9b25e:	test   eax,0xa9b67000
+  a9b263:	add    BYTE PTR [eax-0x4a],dh
+  a9b266:	test   eax,0xa9b67000
+  a9b26b:	add    BYTE PTR [eax-0x4a],dh
+  a9b26e:	test   eax,0xa9b67000
+  a9b273:	add    BYTE PTR [eax-0x4a],dh
+  a9b276:	test   eax,0xa9b67000
+  a9b27b:	add    BYTE PTR [eax-0x4a],dh
+  a9b27e:	test   eax,0xa9b67000
+  a9b283:	add    BYTE PTR [eax-0x4a],dh
+  a9b286:	test   eax,0xa9b67000
+  a9b28b:	add    BYTE PTR [eax-0x4a],dh
+  a9b28e:	test   eax,0xa9b67000
+  a9b293:	add    BYTE PTR [eax-0x4a],dh
+  a9b296:	test   eax,0xa9b67000
+  a9b29b:	add    BYTE PTR [eax-0x4a],dh
+  a9b29e:	test   eax,0xa9b67000
+  a9b2a3:	add    BYTE PTR [eax+0x7000a9b5],dh
+  a9b2a9:	mov    dh,0xa9
+  a9b2ab:	add    BYTE PTR [eax-0x4a],dh
+  a9b2ae:	test   eax,0xa9b67000
+  a9b2b3:	add    BYTE PTR [eax-0x4a],dh
+  a9b2b6:	test   eax,0xa9b67000
+  a9b2bb:	add    BYTE PTR [eax-0x4a],dh
+  a9b2be:	test   eax,0xa9b67000
+  a9b2c3:	add    BYTE PTR [eax-0x4a],dh
+  a9b2c6:	test   eax,0xa9b67000
+  a9b2cb:	add    BYTE PTR [eax-0x4a],dh
+  a9b2ce:	test   eax,0xa9b67000
+  a9b2d3:	add    BYTE PTR [eax-0x4a],dh
+  a9b2d6:	test   eax,0xa9b67000
+  a9b2db:	add    BYTE PTR [eax-0x4a],dh
+  a9b2de:	test   eax,0xa9b67000
+  a9b2e3:	add    BYTE PTR [eax-0x4a],dh
+  a9b2e6:	test   eax,0xa9b67000
+  a9b2eb:	add    BYTE PTR [eax-0x4a],dh
+  a9b2ee:	test   eax,0xa9b67000
+  a9b2f3:	add    BYTE PTR [eax-0x4a],dh
+  a9b2f6:	test   eax,0xa9b67000
+  a9b2fb:	add    BYTE PTR [eax-0x4a],dh
+  a9b2fe:	test   eax,0xa9b67000
+  a9b303:	add    BYTE PTR [eax-0x4a],dh
+  a9b306:	test   eax,0xa9b67000
+  a9b30b:	add    BYTE PTR [eax-0x4a],dh
+  a9b30e:	test   eax,0xa9b67000
+  a9b313:	add    BYTE PTR [eax-0x4a],dh
+  a9b316:	test   eax,0xa9b67000
+  a9b31b:	add    BYTE PTR [eax-0x4a],dh
+  a9b31e:	test   eax,0xa9b67000
+  a9b323:	add    BYTE PTR [eax-0x4a],dh
+  a9b326:	test   eax,0xa9b67000
+  a9b32b:	add    BYTE PTR [eax-0x4a],dh
+  a9b32e:	test   eax,0xa9b67000
+  a9b333:	add    BYTE PTR [eax-0x4a],dh
+  a9b336:	test   eax,0xa9b67000
+  a9b33b:	add    BYTE PTR [eax-0x4a],dh
+  a9b33e:	test   eax,0xa9b67000
+  a9b343:	add    BYTE PTR [eax-0x4a],dh
+  a9b346:	test   eax,0xa9b67000
+  a9b34b:	add    BYTE PTR [eax-0x4a],dh
+  a9b34e:	test   eax,0xa9b67000
+  a9b353:	add    BYTE PTR [eax-0x4a],dh
+  a9b356:	test   eax,0xa9b67000
+  a9b35b:	add    BYTE PTR [eax-0x4a],dh
+  a9b35e:	test   eax,0xa9b67000
+  a9b363:	add    BYTE PTR [eax-0x4a],dh
+  a9b366:	test   eax,0xa9b67000
+  a9b36b:	add    BYTE PTR [eax-0x4a],dh
+  a9b36e:	test   eax,0xa9b67000
+  a9b373:	add    BYTE PTR [eax-0x4a],dh
+  a9b376:	test   eax,0xa9b67000
+  a9b37b:	add    BYTE PTR [eax-0x4a],dh
+  a9b37e:	test   eax,0xa9b45000
+  a9b383:	add    BYTE PTR [eax-0x4c],dh
+  a9b386:	test   eax,0xb48d9000
+  a9b38b:	add    BYTE PTR es:[eax],al
+  a9b38e:	add    BYTE PTR [eax],al
+  a9b390:	sub    esp,0x8
+  a9b393:	push   0xa9af74
+  a9b398:	push   ebx
+  a9b399:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b39e:	add    esp,0x10
+  a9b3a1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b3a6:	lea    esi,[esi+0x0]
+  a9b3a9:	lea    edi,[edi+eiz*1+0x0]
+  a9b3b0:	sub    esp,0x8
+  a9b3b3:	push   0xa9af78
+  a9b3b8:	push   ebx
+  a9b3b9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b3be:	add    esp,0x10
+  a9b3c1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b3c6:	lea    esi,[esi+0x0]
+  a9b3c9:	lea    edi,[edi+eiz*1+0x0]
+  a9b3d0:	sub    esp,0x8
+  a9b3d3:	push   0xa9af7d
+  a9b3d8:	push   ebx
+  a9b3d9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b3de:	add    esp,0x10
+  a9b3e1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b3e6:	lea    esi,[esi+0x0]
+  a9b3e9:	lea    edi,[edi+eiz*1+0x0]
+  a9b3f0:	sub    esp,0x8
+  a9b3f3:	push   0xa8bc54
+  a9b3f8:	push   ebx
+  a9b3f9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b3fe:	add    esp,0x10
+  a9b401:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b406:	lea    esi,[esi+0x0]
+  a9b409:	lea    edi,[edi+eiz*1+0x0]
+  a9b410:	sub    esp,0x8
+  a9b413:	push   0xa9af82
+  a9b418:	push   ebx
+  a9b419:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b41e:	add    esp,0x10
+  a9b421:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b426:	lea    esi,[esi+0x0]
+  a9b429:	lea    edi,[edi+eiz*1+0x0]
+  a9b430:	sub    esp,0x8
+  a9b433:	push   0xa8d829
+  a9b438:	push   ebx
+  a9b439:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b43e:	add    esp,0x10
+  a9b441:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b446:	lea    esi,[esi+0x0]
+  a9b449:	lea    edi,[edi+eiz*1+0x0]
+  a9b450:	sub    esp,0x8
+  a9b453:	push   0xa9af87
+  a9b458:	push   ebx
+  a9b459:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b45e:	add    esp,0x10
+  a9b461:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b466:	lea    esi,[esi+0x0]
+  a9b469:	lea    edi,[edi+eiz*1+0x0]
+  a9b470:	sub    esp,0x8
+  a9b473:	push   0xa9af8b
+  a9b478:	push   ebx
+  a9b479:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b47e:	add    esp,0x10
+  a9b481:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b486:	lea    esi,[esi+0x0]
+  a9b489:	lea    edi,[edi+eiz*1+0x0]
+  a9b490:	sub    esp,0x8
+  a9b493:	push   0xa8bc50
+  a9b498:	push   ebx
+  a9b499:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b49e:	add    esp,0x10
+  a9b4a1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b4a6:	lea    esi,[esi+0x0]
+  a9b4a9:	lea    edi,[edi+eiz*1+0x0]
+  a9b4b0:	sub    esp,0x8
+  a9b4b3:	push   0xa8bc48
+  a9b4b8:	push   ebx
+  a9b4b9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b4be:	add    esp,0x10
+  a9b4c1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b4c6:	lea    esi,[esi+0x0]
+  a9b4c9:	lea    edi,[edi+eiz*1+0x0]
+  a9b4d0:	sub    esp,0x8
+  a9b4d3:	push   0xa8bc4c
+  a9b4d8:	push   ebx
+  a9b4d9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b4de:	add    esp,0x10
+  a9b4e1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b4e6:	lea    esi,[esi+0x0]
+  a9b4e9:	lea    edi,[edi+eiz*1+0x0]
+  a9b4f0:	sub    esp,0x8
+  a9b4f3:	push   0xa8bc58
+  a9b4f8:	push   ebx
+  a9b4f9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b4fe:	add    esp,0x10
+  a9b501:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b506:	lea    esi,[esi+0x0]
+  a9b509:	lea    edi,[edi+eiz*1+0x0]
+  a9b510:	sub    esp,0x8
+  a9b513:	push   0xa8bc5c
+  a9b518:	push   ebx
+  a9b519:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b51e:	add    esp,0x10
+  a9b521:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b526:	lea    esi,[esi+0x0]
+  a9b529:	lea    edi,[edi+eiz*1+0x0]
+  a9b530:	sub    esp,0x8
+  a9b533:	push   0xa9af8f
+  a9b538:	push   ebx
+  a9b539:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b53e:	add    esp,0x10
+  a9b541:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b546:	lea    esi,[esi+0x0]
+  a9b549:	lea    edi,[edi+eiz*1+0x0]
+  a9b550:	sub    esp,0x8
+  a9b553:	push   0xa9af94
+  a9b558:	push   ebx
+  a9b559:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b55e:	add    esp,0x10
+  a9b561:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b566:	lea    esi,[esi+0x0]
+  a9b569:	lea    edi,[edi+eiz*1+0x0]
+  a9b570:	sub    esp,0x8
+  a9b573:	push   0xa9af99
+  a9b578:	push   ebx
+  a9b579:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b57e:	add    esp,0x10
+  a9b581:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b586:	lea    esi,[esi+0x0]
+  a9b589:	lea    edi,[edi+eiz*1+0x0]
+  a9b590:	sub    esp,0x8
+  a9b593:	push   0xa9af9d
+  a9b598:	push   ebx
+  a9b599:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b59e:	add    esp,0x10
+  a9b5a1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b5a6:	lea    esi,[esi+0x0]
+  a9b5a9:	lea    edi,[edi+eiz*1+0x0]
+  a9b5b0:	sub    esp,0x8
+  a9b5b3:	push   0xa9afa1
+  a9b5b8:	push   ebx
+  a9b5b9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b5be:	add    esp,0x10
+  a9b5c1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b5c6:	lea    esi,[esi+0x0]
+  a9b5c9:	lea    edi,[edi+eiz*1+0x0]
+  a9b5d0:	sub    esp,0x8
+  a9b5d3:	push   0xa9afa5
+  a9b5d8:	push   ebx
+  a9b5d9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b5de:	add    esp,0x10
+  a9b5e1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b5e6:	lea    esi,[esi+0x0]
+  a9b5e9:	lea    edi,[edi+eiz*1+0x0]
+  a9b5f0:	sub    esp,0x8
+  a9b5f3:	push   0xa9afa9
+  a9b5f8:	push   ebx
+  a9b5f9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b5fe:	add    esp,0x10
+  a9b601:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b606:	lea    esi,[esi+0x0]
+  a9b609:	lea    edi,[edi+eiz*1+0x0]
+  a9b610:	sub    esp,0x8
+  a9b613:	push   0xa9afad
+  a9b618:	push   ebx
+  a9b619:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b61e:	add    esp,0x10
+  a9b621:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b626:	lea    esi,[esi+0x0]
+  a9b629:	lea    edi,[edi+eiz*1+0x0]
+  a9b630:	sub    esp,0x8
+  a9b633:	push   0xa9afb1
+  a9b638:	push   ebx
+  a9b639:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b63e:	add    esp,0x10
+  a9b641:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b643:	lea    esi,[esi+0x0]
+  a9b649:	lea    edi,[edi+eiz*1+0x0]
+  a9b650:	sub    esp,0x8
+  a9b653:	push   0xa8d82d
+  a9b658:	push   ebx
+  a9b659:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b65e:	add    esp,0x10
+  a9b661:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b663:	lea    esi,[esi+0x0]
+  a9b669:	lea    edi,[edi+eiz*1+0x0]
+  a9b670:	sub    esp,0x8
+  a9b673:	push   0xa9afb6
+  a9b678:	push   ebx
+  a9b679:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b67e:	add    esp,0x10
+  a9b681:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b683:	lea    esi,[esi+0x0]
+  a9b689:	lea    edi,[edi+eiz*1+0x0]
+  a9b690:	sub    esp,0x8
+  a9b693:	push   0xa9afb6
+  a9b698:	push   ebx
+  a9b699:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  a9b69e:	add    esp,0x10
+  a9b6a1:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b6a3:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b6a5:	jmp    a9b6b0 <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x6f0>
+  a9b6a7:	mov    esi,esi
+  a9b6a9:	lea    edi,[edi+eiz*1+0x0]
+  a9b6b0:	mov    eax,ebx
+  a9b6b2:	mov    ebx,DWORD PTR [ebp-0x18]
+  a9b6b5:	mov    esp,ebp
+  a9b6b7:	pop    ebp
+  a9b6b8:	ret    0x4
+  a9b6bb:	push   ebx
+  a9b6bc:	gs jb  a9b728 <StringToRCLClientTypeCode__8CWrapperGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0+0x58>
+  a9b6bf:	popa
+  a9b6c0:	ins    BYTE PTR es:[edi],dx
+  a9b6c1:	add    BYTE PTR [ebp+0x74],al
+  a9b6c4:	push   0x656e7265
+  a9b6c9:	je     a9b6cb <PanelTypeCodeToString__8CWrapper15EPanelTypeCodes+0x70b>
+  a9b6cb:	nop
+  a9b6cc:	lea    esi,[esi+eiz*1+0x0]

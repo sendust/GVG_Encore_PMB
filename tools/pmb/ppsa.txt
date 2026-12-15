@@ -1,0 +1,962 @@
+00e61300 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle>:
+  e61300:	push   ebp
+  e61301:	mov    ebp,esp
+  e61303:	sub    esp,0x12c
+  e61309:	push   edi
+  e6130a:	push   esi
+  e6130b:	push   ebx
+  e6130c:	call   1455040 <__get_eh_context>
+  e61311:	mov    eax,eax
+  e61313:	mov    edx,eax
+  e61315:	mov    eax,edx
+  e61317:	mov    ebx,eax
+  e61319:	sub    esp,0xc
+  e6131c:	mov    eax,DWORD PTR [ebp+0x8]
+  e6131f:	mov    edx,DWORD PTR [eax]
+  e61321:	add    edx,0x20
+  e61324:	mov    DWORD PTR [ebp-0x118],edx
+  e6132a:	mov    ecx,DWORD PTR [ebp-0x118]
+  e61330:	movsx  eax,WORD PTR [ecx]
+  e61333:	mov    edx,eax
+  e61335:	add    edx,DWORD PTR [ebp+0x8]
+  e61338:	push   edx
+  e61339:	mov    esi,DWORD PTR [ebp-0x118]
+  e6133f:	mov    edi,DWORD PTR [esi+0x4]
+  e61342:	call   edi
+  e61344:	add    esp,0x10
+  e61347:	mov    al,al
+  e61349:	test   al,al
+  e6134b:	jne    e61f40 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc40>
+  e61351:	sub    esp,0xc
+  e61354:	mov    eax,DWORD PTR [ebp+0x8]
+  e61357:	push   eax
+  e61358:	call   1380d90 <getPID__23CCPLParamServiceArticle>
+  e6135d:	add    esp,0x10
+  e61360:	mov    edx,eax
+  e61362:	mov    eax,edx
+  e61364:	and    eax,0xffff
+  e61369:	cmp    eax,0x1f47
+  e6136e:	je     e613e0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xe0>
+  e61370:	cmp    eax,0x1f47
+  e61375:	jg     e613a0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xa0>
+  e61377:	cmp    eax,0x1f45
+  e6137c:	je     e61a60 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x760>
+  e61382:	cmp    eax,0x1f45
+  e61387:	jg     e61600 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x300>
+  e6138d:	cmp    eax,0x1f44
+  e61392:	je     e61830 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x530>
+  e61398:	jmp    e61eb0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xbb0>
+  e6139d:	lea    esi,[esi+0x0]
+  e613a0:	cmp    eax,0x206e
+  e613a5:	jg     e613d0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xd0>
+  e613a7:	cmp    eax,0x206d
+  e613ac:	jge    e61e80 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xb80>
+  e613b2:	cmp    eax,0x2011
+  e613b7:	je     e61c90 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x990>
+  e613bd:	jmp    e61eb0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xbb0>
+  e613c2:	lea    esi,[esi+eiz*1+0x0]
+  e613c9:	lea    edi,[edi+eiz*1+0x0]
+  e613d0:	cmp    eax,0x2070
+  e613d5:	je     e61e80 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xb80>
+  e613db:	jmp    e61eb0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xbb0>
+  e613e0:	sub    esp,0xc
+  e613e3:	push   0xe60be7
+  e613e8:	call   14d2c00 <printf>
+  e613ed:	add    esp,0x10
+  e613f0:	sub    esp,0xc
+  e613f3:	push   0xe60be9
+  e613f8:	call   14d2c00 <printf>
+  e613fd:	add    esp,0x10
+  e61400:	sub    esp,0x8
+  e61403:	push   0xe60e80
+  e61408:	push   0xe60c42
+  e6140d:	call   14d2c00 <printf>
+  e61412:	add    esp,0x10
+  e61415:	sub    esp,0xc
+  e61418:	push   0xe60be7
+  e6141d:	call   14d2c00 <printf>
+  e61422:	add    esp,0x10
+  e61425:	sub    esp,0xc
+  e61428:	lea    eax,[ebp-0x50]
+  e6142b:	push   eax
+  e6142c:	call   e67a70 <__16CSignOnErrorData>
+  e61431:	add    esp,0x10
+  e61434:	mov    eax,eax
+  e61436:	lea    edx,[ebx+0x4]
+  e61439:	mov    eax,DWORD PTR [edx]
+  e6143b:	add    eax,0x4
+  e6143e:	mov    edx,DWORD PTR [eax]
+  e61440:	mov    DWORD PTR [ebp-0x5c],edx
+  e61443:	mov    DWORD PTR [ebp-0x58],0xe67ba0
+  e6144a:	lea    edx,[ebp-0x50]
+  e6144d:	mov    DWORD PTR [ebp-0x54],edx
+  e61450:	lea    edx,[ebp-0x5c]
+  e61453:	mov    DWORD PTR [eax],edx
+  e61455:	sub    esp,0x8
+  e61458:	lea    eax,[ebp-0x6c]
+  e6145b:	push   eax
+  e6145c:	mov    eax,DWORD PTR [ebp+0x8]
+  e6145f:	push   eax
+  e61460:	call   1380ea0 <getRemoteInetAddr__C23CCPLParamServiceArticleP11sockaddr_in>
+  e61465:	add    esp,0x10
+  e61468:	sub    esp,0x8
+  e6146b:	lea    eax,[ebp-0x50]
+  e6146e:	lea    edx,[eax+0x4]
+  e61471:	push   edx
+  e61472:	mov    eax,DWORD PTR [ebp+0x8]
+  e61475:	push   eax
+  e61476:	call   13825e0 <getVal__C23CCPLParamServiceArticleR11SSignOnInfo>
+  e6147b:	add    esp,0x10
+  e6147e:	mov    eax,eax
+  e61480:	lea    edi,[ebp-0x4c]
+  e61483:	mov    eax,eax
+  e61485:	mov    esi,eax
+  e61487:	cld
+  e61488:	mov    ecx,0x11
+  e6148d:	rep movs DWORD PTR es:[edi],DWORD PTR ds:[esi]
+  e6148f:	mov    eax,DWORD PTR [ebp-0x68]
+  e61492:	mov    DWORD PTR [ebp-0x8],eax
+  e61495:	mov    ax,WORD PTR [ebp-0x6a]
+  e61499:	mov    WORD PTR [ebp-0x4],ax
+  e6149d:	sub    esp,0xc
+  e614a0:	movzx  edx,BYTE PTR [ebp-0x8]
+  e614a4:	mov    eax,edx
+  e614a6:	shl    eax,0x18
+  e614a9:	mov    edx,DWORD PTR [ebp-0x8]
+  e614ac:	and    edx,0xff00
+  e614b2:	mov    ecx,edx
+  e614b4:	shl    ecx,0x8
+  e614b7:	or     eax,ecx
+  e614b9:	mov    edx,DWORD PTR [ebp-0x8]
+  e614bc:	and    edx,0xff0000
+  e614c2:	mov    ecx,edx
+  e614c4:	shr    ecx,0x8
+  e614c7:	or     eax,ecx
+  e614c9:	mov    edx,DWORD PTR [ebp-0x8]
+  e614cc:	and    edx,0xff000000
+  e614d2:	mov    ecx,edx
+  e614d4:	shr    ecx,0x18
+  e614d7:	or     eax,ecx
+  e614d9:	push   eax
+  e614da:	call   e61fb0 <getCPLMessageAgentInstance__24CapCPLMessageAgent_ActorUl>
+  e614df:	add    esp,0x10
+  e614e2:	mov    eax,eax
+  e614e4:	mov    DWORD PTR [ebp-0x70],eax
+  e614e7:	cmp    DWORD PTR [ebp-0x70],0x0
+  e614eb:	je     e61590 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x290>
+  e614f1:	sub    esp,0x8
+  e614f4:	push   0x4
+  e614f6:	lea    edi,[ebp-0x80]
+  e614f9:	sub    esp,0x4
+  e614fc:	sub    esp,0x8
+  e614ff:	lea    eax,[ebp-0x50]
+  e61502:	push   eax
+  e61503:	lea    eax,[ebp-0x88]
+  e61509:	push   eax
+  e6150a:	call   e67890 <__29RTTypedValue_CSignOnErrorDataRC16CSignOnErrorData>
+  e6150f:	add    esp,0x10
+  e61512:	lea    edx,[ebx+0x4]
+  e61515:	mov    eax,DWORD PTR [edx]
+  e61517:	add    eax,0x4
+  e6151a:	mov    edx,DWORD PTR [eax]
+  e6151c:	mov    DWORD PTR [ebp-0x94],edx
+  e61522:	mov    DWORD PTR [ebp-0x90],0xe678d0
+  e6152c:	lea    edx,[ebp-0x88]
+  e61532:	mov    DWORD PTR [ebp-0x8c],edx
+  e61538:	lea    edx,[ebp-0x94]
+  e6153e:	mov    DWORD PTR [eax],edx
+  e61540:	lea    eax,[ebp-0x88]
+  e61546:	push   eax
+  e61547:	mov    eax,DWORD PTR [ebp-0x70]
+  e6154a:	mov    edx,DWORD PTR [eax+0x150]
+  e61550:	push   edx
+  e61551:	push   edi
+  e61552:	call   e649a0 <sigSignOnErrorRequest__Q219ProtCPLMessageAgent4BaseRC29RTTypedValue_CSignOnErrorData>
+  e61557:	add    esp,0xc
+  e6155a:	lea    eax,[ebp-0x80]
+  e6155d:	push   eax
+  e6155e:	call   108e090 <send__11RTOutSignali>
+  e61563:	add    esp,0x10
+  e61566:	lea    edx,[ebx+0x4]
+  e61569:	mov    eax,DWORD PTR [edx]
+  e6156b:	add    eax,0x4
+  e6156e:	mov    edx,DWORD PTR [eax]
+  e61570:	mov    ecx,DWORD PTR [edx]
+  e61572:	mov    DWORD PTR [eax],ecx
+  e61574:	sub    esp,0x8
+  e61577:	push   0x2
+  e61579:	lea    eax,[ebp-0x88]
+  e6157f:	push   eax
+  e61580:	call   e678d0 <_$_29RTTypedValue_CSignOnErrorData>
+  e61585:	add    esp,0x10
+  e61588:	jmp    e615d5 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x2d5>
+  e6158a:	lea    esi,[esi+0x0]
+  e61590:	sub    esp,0xc
+  e61593:	push   0xe60be7
+  e61598:	call   14d2c00 <printf>
+  e6159d:	add    esp,0x10
+  e615a0:	sub    esp,0xc
+  e615a3:	push   0xe60be9
+  e615a8:	call   14d2c00 <printf>
+  e615ad:	add    esp,0x10
+  e615b0:	sub    esp,0x8
+  e615b3:	push   0xe60ee0
+  e615b8:	push   0xe60c42
+  e615bd:	call   14d2c00 <printf>
+  e615c2:	add    esp,0x10
+  e615c5:	sub    esp,0xc
+  e615c8:	push   0xe60be7
+  e615cd:	call   14d2c00 <printf>
+  e615d2:	add    esp,0x10
+  e615d5:	lea    edx,[ebx+0x4]
+  e615d8:	mov    eax,DWORD PTR [edx]
+  e615da:	add    eax,0x4
+  e615dd:	mov    edx,DWORD PTR [eax]
+  e615df:	mov    ecx,DWORD PTR [edx]
+  e615e1:	mov    DWORD PTR [eax],ecx
+  e615e3:	sub    esp,0x8
+  e615e6:	push   0x2
+  e615e8:	lea    eax,[ebp-0x50]
+  e615eb:	push   eax
+  e615ec:	call   e67ba0 <_$_16CSignOnErrorData>
+  e615f1:	add    esp,0x10
+  e615f4:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e615f9:	lea    esi,[esi+eiz*1+0x0]
+  e61600:	sub    esp,0xc
+  e61603:	push   0xe60be7
+  e61608:	call   14d2c00 <printf>
+  e6160d:	add    esp,0x10
+  e61610:	sub    esp,0xc
+  e61613:	push   0xe60be9
+  e61618:	call   14d2c00 <printf>
+  e6161d:	add    esp,0x10
+  e61620:	sub    esp,0x8
+  e61623:	push   0xe60f40
+  e61628:	push   0xe60c42
+  e6162d:	call   14d2c00 <printf>
+  e61632:	add    esp,0x10
+  e61635:	sub    esp,0xc
+  e61638:	push   0xe60be7
+  e6163d:	call   14d2c00 <printf>
+  e61642:	add    esp,0x10
+  e61645:	sub    esp,0xc
+  e61648:	lea    eax,[ebp-0x50]
+  e6164b:	push   eax
+  e6164c:	call   e68970 <__12CVersionData>
+  e61651:	add    esp,0x10
+  e61654:	mov    eax,eax
+  e61656:	lea    edx,[ebx+0x4]
+  e61659:	mov    eax,DWORD PTR [edx]
+  e6165b:	add    eax,0x4
+  e6165e:	mov    edx,DWORD PTR [eax]
+  e61660:	mov    DWORD PTR [ebp-0xa0],edx
+  e61666:	mov    DWORD PTR [ebp-0x9c],0xe68aa0
+  e61670:	lea    edx,[ebp-0x50]
+  e61673:	mov    DWORD PTR [ebp-0x98],edx
+  e61679:	lea    edx,[ebp-0xa0]
+  e6167f:	mov    DWORD PTR [eax],edx
+  e61681:	sub    esp,0x8
+  e61684:	lea    eax,[ebp-0x80]
+  e61687:	push   eax
+  e61688:	mov    eax,DWORD PTR [ebp+0x8]
+  e6168b:	push   eax
+  e6168c:	call   1380ea0 <getRemoteInetAddr__C23CCPLParamServiceArticleP11sockaddr_in>
+  e61691:	add    esp,0x10
+  e61694:	sub    esp,0x8
+  e61697:	lea    eax,[ebp-0x50]
+  e6169a:	lea    edx,[eax+0x4]
+  e6169d:	push   edx
+  e6169e:	mov    eax,DWORD PTR [ebp+0x8]
+  e616a1:	push   eax
+  e616a2:	call   13825e0 <getVal__C23CCPLParamServiceArticleR11SSignOnInfo>
+  e616a7:	add    esp,0x10
+  e616aa:	mov    eax,eax
+  e616ac:	lea    edi,[ebp-0x4c]
+  e616af:	mov    eax,eax
+  e616b1:	mov    esi,eax
+  e616b3:	cld
+  e616b4:	mov    ecx,0x11
+  e616b9:	rep movs DWORD PTR es:[edi],DWORD PTR ds:[esi]
+  e616bb:	mov    eax,DWORD PTR [ebp-0x7c]
+  e616be:	mov    DWORD PTR [ebp-0x8],eax
+  e616c1:	mov    ax,WORD PTR [ebp-0x7e]
+  e616c5:	mov    WORD PTR [ebp-0x4],ax
+  e616c9:	sub    esp,0xc
+  e616cc:	movzx  edx,BYTE PTR [ebp-0x8]
+  e616d0:	mov    eax,edx
+  e616d2:	shl    eax,0x18
+  e616d5:	mov    edx,DWORD PTR [ebp-0x8]
+  e616d8:	and    edx,0xff00
+  e616de:	mov    ecx,edx
+  e616e0:	shl    ecx,0x8
+  e616e3:	or     eax,ecx
+  e616e5:	mov    edx,DWORD PTR [ebp-0x8]
+  e616e8:	and    edx,0xff0000
+  e616ee:	mov    ecx,edx
+  e616f0:	shr    ecx,0x8
+  e616f3:	or     eax,ecx
+  e616f5:	mov    edx,DWORD PTR [ebp-0x8]
+  e616f8:	and    edx,0xff000000
+  e616fe:	mov    ecx,edx
+  e61700:	shr    ecx,0x18
+  e61703:	or     eax,ecx
+  e61705:	push   eax
+  e61706:	call   e61fb0 <getCPLMessageAgentInstance__24CapCPLMessageAgent_ActorUl>
+  e6170b:	add    esp,0x10
+  e6170e:	mov    eax,eax
+  e61710:	mov    DWORD PTR [ebp-0x70],eax
+  e61713:	cmp    DWORD PTR [ebp-0x70],0x0
+  e61717:	je     e617c0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x4c0>
+  e6171d:	sub    esp,0x8
+  e61720:	push   0x4
+  e61722:	lea    edi,[ebp-0x6c]
+  e61725:	sub    esp,0x4
+  e61728:	sub    esp,0x8
+  e6172b:	lea    eax,[ebp-0x50]
+  e6172e:	push   eax
+  e6172f:	lea    eax,[ebp-0xa8]
+  e61735:	push   eax
+  e61736:	call   e68790 <__25RTTypedValue_CVersionDataRC12CVersionData>
+  e6173b:	add    esp,0x10
+  e6173e:	lea    edx,[ebx+0x4]
+  e61741:	mov    eax,DWORD PTR [edx]
+  e61743:	add    eax,0x4
+  e61746:	mov    edx,DWORD PTR [eax]
+  e61748:	mov    DWORD PTR [ebp-0xb4],edx
+  e6174e:	mov    DWORD PTR [ebp-0xb0],0xe687d0
+  e61758:	lea    edx,[ebp-0xa8]
+  e6175e:	mov    DWORD PTR [ebp-0xac],edx
+  e61764:	lea    edx,[ebp-0xb4]
+  e6176a:	mov    DWORD PTR [eax],edx
+  e6176c:	lea    eax,[ebp-0xa8]
+  e61772:	push   eax
+  e61773:	mov    eax,DWORD PTR [ebp-0x70]
+  e61776:	mov    edx,DWORD PTR [eax+0x150]
+  e6177c:	push   edx
+  e6177d:	push   edi
+  e6177e:	call   e648e0 <sigVersionRequest__Q219ProtCPLMessageAgent4BaseRC25RTTypedValue_CVersionData>
+  e61783:	add    esp,0xc
+  e61786:	lea    eax,[ebp-0x6c]
+  e61789:	push   eax
+  e6178a:	call   108e090 <send__11RTOutSignali>
+  e6178f:	add    esp,0x10
+  e61792:	lea    edx,[ebx+0x4]
+  e61795:	mov    eax,DWORD PTR [edx]
+  e61797:	add    eax,0x4
+  e6179a:	mov    edx,DWORD PTR [eax]
+  e6179c:	mov    ecx,DWORD PTR [edx]
+  e6179e:	mov    DWORD PTR [eax],ecx
+  e617a0:	sub    esp,0x8
+  e617a3:	push   0x2
+  e617a5:	lea    eax,[ebp-0xa8]
+  e617ab:	push   eax
+  e617ac:	call   e687d0 <_$_25RTTypedValue_CVersionData>
+  e617b1:	add    esp,0x10
+  e617b4:	jmp    e61805 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x505>
+  e617b6:	lea    esi,[esi+0x0]
+  e617b9:	lea    edi,[edi+eiz*1+0x0]
+  e617c0:	sub    esp,0xc
+  e617c3:	push   0xe60be7
+  e617c8:	call   14d2c00 <printf>
+  e617cd:	add    esp,0x10
+  e617d0:	sub    esp,0xc
+  e617d3:	push   0xe60be9
+  e617d8:	call   14d2c00 <printf>
+  e617dd:	add    esp,0x10
+  e617e0:	sub    esp,0x8
+  e617e3:	push   0xe60fa0
+  e617e8:	push   0xe60c42
+  e617ed:	call   14d2c00 <printf>
+  e617f2:	add    esp,0x10
+  e617f5:	sub    esp,0xc
+  e617f8:	push   0xe60be7
+  e617fd:	call   14d2c00 <printf>
+  e61802:	add    esp,0x10
+  e61805:	lea    edx,[ebx+0x4]
+  e61808:	mov    eax,DWORD PTR [edx]
+  e6180a:	add    eax,0x4
+  e6180d:	mov    edx,DWORD PTR [eax]
+  e6180f:	mov    ecx,DWORD PTR [edx]
+  e61811:	mov    DWORD PTR [eax],ecx
+  e61813:	sub    esp,0x8
+  e61816:	push   0x2
+  e61818:	lea    eax,[ebp-0x50]
+  e6181b:	push   eax
+  e6181c:	call   e68aa0 <_$_12CVersionData>
+  e61821:	add    esp,0x10
+  e61824:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61829:	lea    esi,[esi+eiz*1+0x0]
+  e61830:	sub    esp,0xc
+  e61833:	push   0xe60be7
+  e61838:	call   14d2c00 <printf>
+  e6183d:	add    esp,0x10
+  e61840:	sub    esp,0xc
+  e61843:	push   0xe60be9
+  e61848:	call   14d2c00 <printf>
+  e6184d:	add    esp,0x10
+  e61850:	sub    esp,0x8
+  e61853:	push   0xe61020
+  e61858:	push   0xe60c42
+  e6185d:	call   14d2c00 <printf>
+  e61862:	add    esp,0x10
+  e61865:	sub    esp,0xc
+  e61868:	push   0xe60be7
+  e6186d:	call   14d2c00 <printf>
+  e61872:	add    esp,0x10
+  e61875:	sub    esp,0xc
+  e61878:	lea    eax,[ebp-0x50]
+  e6187b:	push   eax
+  e6187c:	call   e681f0 <__21CSoftPanelLicenseData>
+  e61881:	add    esp,0x10
+  e61884:	mov    eax,eax
+  e61886:	lea    edx,[ebx+0x4]
+  e61889:	mov    eax,DWORD PTR [edx]
+  e6188b:	add    eax,0x4
+  e6188e:	mov    edx,DWORD PTR [eax]
+  e61890:	mov    DWORD PTR [ebp-0xc0],edx
+  e61896:	mov    DWORD PTR [ebp-0xbc],0xe68320
+  e618a0:	lea    edx,[ebp-0x50]
+  e618a3:	mov    DWORD PTR [ebp-0xb8],edx
+  e618a9:	lea    edx,[ebp-0xc0]
+  e618af:	mov    DWORD PTR [eax],edx
+  e618b1:	sub    esp,0x8
+  e618b4:	lea    eax,[ebp-0x80]
+  e618b7:	push   eax
+  e618b8:	mov    eax,DWORD PTR [ebp+0x8]
+  e618bb:	push   eax
+  e618bc:	call   1380ea0 <getRemoteInetAddr__C23CCPLParamServiceArticleP11sockaddr_in>
+  e618c1:	add    esp,0x10
+  e618c4:	sub    esp,0x8
+  e618c7:	lea    eax,[ebp-0x50]
+  e618ca:	lea    edx,[eax+0x4]
+  e618cd:	push   edx
+  e618ce:	mov    eax,DWORD PTR [ebp+0x8]
+  e618d1:	push   eax
+  e618d2:	call   13825e0 <getVal__C23CCPLParamServiceArticleR11SSignOnInfo>
+  e618d7:	add    esp,0x10
+  e618da:	mov    eax,eax
+  e618dc:	lea    edi,[ebp-0x4c]
+  e618df:	mov    eax,eax
+  e618e1:	mov    esi,eax
+  e618e3:	cld
+  e618e4:	mov    ecx,0x11
+  e618e9:	rep movs DWORD PTR es:[edi],DWORD PTR ds:[esi]
+  e618eb:	mov    eax,DWORD PTR [ebp-0x7c]
+  e618ee:	mov    DWORD PTR [ebp-0x8],eax
+  e618f1:	mov    ax,WORD PTR [ebp-0x7e]
+  e618f5:	mov    WORD PTR [ebp-0x4],ax
+  e618f9:	sub    esp,0xc
+  e618fc:	movzx  edx,BYTE PTR [ebp-0x8]
+  e61900:	mov    eax,edx
+  e61902:	shl    eax,0x18
+  e61905:	mov    edx,DWORD PTR [ebp-0x8]
+  e61908:	and    edx,0xff00
+  e6190e:	mov    ecx,edx
+  e61910:	shl    ecx,0x8
+  e61913:	or     eax,ecx
+  e61915:	mov    edx,DWORD PTR [ebp-0x8]
+  e61918:	and    edx,0xff0000
+  e6191e:	mov    ecx,edx
+  e61920:	shr    ecx,0x8
+  e61923:	or     eax,ecx
+  e61925:	mov    edx,DWORD PTR [ebp-0x8]
+  e61928:	and    edx,0xff000000
+  e6192e:	mov    ecx,edx
+  e61930:	shr    ecx,0x18
+  e61933:	or     eax,ecx
+  e61935:	push   eax
+  e61936:	call   e61fb0 <getCPLMessageAgentInstance__24CapCPLMessageAgent_ActorUl>
+  e6193b:	add    esp,0x10
+  e6193e:	mov    eax,eax
+  e61940:	mov    DWORD PTR [ebp-0x70],eax
+  e61943:	cmp    DWORD PTR [ebp-0x70],0x0
+  e61947:	je     e619f0 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x6f0>
+  e6194d:	sub    esp,0x8
+  e61950:	push   0x4
+  e61952:	lea    edi,[ebp-0x6c]
+  e61955:	sub    esp,0x4
+  e61958:	sub    esp,0x8
+  e6195b:	lea    eax,[ebp-0x50]
+  e6195e:	push   eax
+  e6195f:	lea    eax,[ebp-0xc8]
+  e61965:	push   eax
+  e61966:	call   e68010 <__34RTTypedValue_CSoftPanelLicenseDataRC21CSoftPanelLicenseData>
+  e6196b:	add    esp,0x10
+  e6196e:	lea    edx,[ebx+0x4]
+  e61971:	mov    eax,DWORD PTR [edx]
+  e61973:	add    eax,0x4
+  e61976:	mov    edx,DWORD PTR [eax]
+  e61978:	mov    DWORD PTR [ebp-0xd4],edx
+  e6197e:	mov    DWORD PTR [ebp-0xd0],0xe68050
+  e61988:	lea    edx,[ebp-0xc8]
+  e6198e:	mov    DWORD PTR [ebp-0xcc],edx
+  e61994:	lea    edx,[ebp-0xd4]
+  e6199a:	mov    DWORD PTR [eax],edx
+  e6199c:	lea    eax,[ebp-0xc8]
+  e619a2:	push   eax
+  e619a3:	mov    eax,DWORD PTR [ebp-0x70]
+  e619a6:	mov    edx,DWORD PTR [eax+0x150]
+  e619ac:	push   edx
+  e619ad:	push   edi
+  e619ae:	call   e64920 <sigSoftPanelLicensesAssignedRequest__Q219ProtCPLMessageAgent4BaseRC34RTTypedValue_CSoftPanelLicenseData>
+  e619b3:	add    esp,0xc
+  e619b6:	lea    eax,[ebp-0x6c]
+  e619b9:	push   eax
+  e619ba:	call   108e090 <send__11RTOutSignali>
+  e619bf:	add    esp,0x10
+  e619c2:	lea    edx,[ebx+0x4]
+  e619c5:	mov    eax,DWORD PTR [edx]
+  e619c7:	add    eax,0x4
+  e619ca:	mov    edx,DWORD PTR [eax]
+  e619cc:	mov    ecx,DWORD PTR [edx]
+  e619ce:	mov    DWORD PTR [eax],ecx
+  e619d0:	sub    esp,0x8
+  e619d3:	push   0x2
+  e619d5:	lea    eax,[ebp-0xc8]
+  e619db:	push   eax
+  e619dc:	call   e68050 <_$_34RTTypedValue_CSoftPanelLicenseData>
+  e619e1:	add    esp,0x10
+  e619e4:	jmp    e61a35 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x735>
+  e619e6:	lea    esi,[esi+0x0]
+  e619e9:	lea    edi,[edi+eiz*1+0x0]
+  e619f0:	sub    esp,0xc
+  e619f3:	push   0xe60be7
+  e619f8:	call   14d2c00 <printf>
+  e619fd:	add    esp,0x10
+  e61a00:	sub    esp,0xc
+  e61a03:	push   0xe60be9
+  e61a08:	call   14d2c00 <printf>
+  e61a0d:	add    esp,0x10
+  e61a10:	sub    esp,0x8
+  e61a13:	push   0xe61080
+  e61a18:	push   0xe60c42
+  e61a1d:	call   14d2c00 <printf>
+  e61a22:	add    esp,0x10
+  e61a25:	sub    esp,0xc
+  e61a28:	push   0xe60be7
+  e61a2d:	call   14d2c00 <printf>
+  e61a32:	add    esp,0x10
+  e61a35:	lea    edx,[ebx+0x4]
+  e61a38:	mov    eax,DWORD PTR [edx]
+  e61a3a:	add    eax,0x4
+  e61a3d:	mov    edx,DWORD PTR [eax]
+  e61a3f:	mov    ecx,DWORD PTR [edx]
+  e61a41:	mov    DWORD PTR [eax],ecx
+  e61a43:	sub    esp,0x8
+  e61a46:	push   0x2
+  e61a48:	lea    eax,[ebp-0x50]
+  e61a4b:	push   eax
+  e61a4c:	call   e68320 <_$_21CSoftPanelLicenseData>
+  e61a51:	add    esp,0x10
+  e61a54:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61a59:	lea    esi,[esi+eiz*1+0x0]
+  e61a60:	sub    esp,0xc
+  e61a63:	push   0xe60be7
+  e61a68:	call   14d2c00 <printf>
+  e61a6d:	add    esp,0x10
+  e61a70:	sub    esp,0xc
+  e61a73:	push   0xe60be9
+  e61a78:	call   14d2c00 <printf>
+  e61a7d:	add    esp,0x10
+  e61a80:	sub    esp,0x8
+  e61a83:	push   0xe61100
+  e61a88:	push   0xe60c42
+  e61a8d:	call   14d2c00 <printf>
+  e61a92:	add    esp,0x10
+  e61a95:	sub    esp,0xc
+  e61a98:	push   0xe60be7
+  e61a9d:	call   14d2c00 <printf>
+  e61aa2:	add    esp,0x10
+  e61aa5:	sub    esp,0xc
+  e61aa8:	lea    eax,[ebp-0x50]
+  e61aab:	push   eax
+  e61aac:	call   e681f0 <__21CSoftPanelLicenseData>
+  e61ab1:	add    esp,0x10
+  e61ab4:	mov    eax,eax
+  e61ab6:	lea    edx,[ebx+0x4]
+  e61ab9:	mov    eax,DWORD PTR [edx]
+  e61abb:	add    eax,0x4
+  e61abe:	mov    edx,DWORD PTR [eax]
+  e61ac0:	mov    DWORD PTR [ebp-0xe0],edx
+  e61ac6:	mov    DWORD PTR [ebp-0xdc],0xe68320
+  e61ad0:	lea    edx,[ebp-0x50]
+  e61ad3:	mov    DWORD PTR [ebp-0xd8],edx
+  e61ad9:	lea    edx,[ebp-0xe0]
+  e61adf:	mov    DWORD PTR [eax],edx
+  e61ae1:	sub    esp,0x8
+  e61ae4:	lea    eax,[ebp-0x80]
+  e61ae7:	push   eax
+  e61ae8:	mov    eax,DWORD PTR [ebp+0x8]
+  e61aeb:	push   eax
+  e61aec:	call   1380ea0 <getRemoteInetAddr__C23CCPLParamServiceArticleP11sockaddr_in>
+  e61af1:	add    esp,0x10
+  e61af4:	sub    esp,0x8
+  e61af7:	lea    eax,[ebp-0x50]
+  e61afa:	lea    edx,[eax+0x4]
+  e61afd:	push   edx
+  e61afe:	mov    eax,DWORD PTR [ebp+0x8]
+  e61b01:	push   eax
+  e61b02:	call   13825e0 <getVal__C23CCPLParamServiceArticleR11SSignOnInfo>
+  e61b07:	add    esp,0x10
+  e61b0a:	mov    eax,eax
+  e61b0c:	lea    edi,[ebp-0x4c]
+  e61b0f:	mov    eax,eax
+  e61b11:	mov    esi,eax
+  e61b13:	cld
+  e61b14:	mov    ecx,0x11
+  e61b19:	rep movs DWORD PTR es:[edi],DWORD PTR ds:[esi]
+  e61b1b:	mov    eax,DWORD PTR [ebp-0x7c]
+  e61b1e:	mov    DWORD PTR [ebp-0x8],eax
+  e61b21:	mov    ax,WORD PTR [ebp-0x7e]
+  e61b25:	mov    WORD PTR [ebp-0x4],ax
+  e61b29:	sub    esp,0xc
+  e61b2c:	movzx  edx,BYTE PTR [ebp-0x8]
+  e61b30:	mov    eax,edx
+  e61b32:	shl    eax,0x18
+  e61b35:	mov    edx,DWORD PTR [ebp-0x8]
+  e61b38:	and    edx,0xff00
+  e61b3e:	mov    ecx,edx
+  e61b40:	shl    ecx,0x8
+  e61b43:	or     eax,ecx
+  e61b45:	mov    edx,DWORD PTR [ebp-0x8]
+  e61b48:	and    edx,0xff0000
+  e61b4e:	mov    ecx,edx
+  e61b50:	shr    ecx,0x8
+  e61b53:	or     eax,ecx
+  e61b55:	mov    edx,DWORD PTR [ebp-0x8]
+  e61b58:	and    edx,0xff000000
+  e61b5e:	mov    ecx,edx
+  e61b60:	shr    ecx,0x18
+  e61b63:	or     eax,ecx
+  e61b65:	push   eax
+  e61b66:	call   e61fb0 <getCPLMessageAgentInstance__24CapCPLMessageAgent_ActorUl>
+  e61b6b:	add    esp,0x10
+  e61b6e:	mov    eax,eax
+  e61b70:	mov    DWORD PTR [ebp-0x70],eax
+  e61b73:	cmp    DWORD PTR [ebp-0x70],0x0
+  e61b77:	je     e61c20 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x920>
+  e61b7d:	sub    esp,0x8
+  e61b80:	push   0x4
+  e61b82:	lea    edi,[ebp-0x6c]
+  e61b85:	sub    esp,0x4
+  e61b88:	sub    esp,0x8
+  e61b8b:	lea    eax,[ebp-0x50]
+  e61b8e:	push   eax
+  e61b8f:	lea    eax,[ebp-0xe8]
+  e61b95:	push   eax
+  e61b96:	call   e68010 <__34RTTypedValue_CSoftPanelLicenseDataRC21CSoftPanelLicenseData>
+  e61b9b:	add    esp,0x10
+  e61b9e:	lea    edx,[ebx+0x4]
+  e61ba1:	mov    eax,DWORD PTR [edx]
+  e61ba3:	add    eax,0x4
+  e61ba6:	mov    edx,DWORD PTR [eax]
+  e61ba8:	mov    DWORD PTR [ebp-0xf4],edx
+  e61bae:	mov    DWORD PTR [ebp-0xf0],0xe68050
+  e61bb8:	lea    edx,[ebp-0xe8]
+  e61bbe:	mov    DWORD PTR [ebp-0xec],edx
+  e61bc4:	lea    edx,[ebp-0xf4]
+  e61bca:	mov    DWORD PTR [eax],edx
+  e61bcc:	lea    eax,[ebp-0xe8]
+  e61bd2:	push   eax
+  e61bd3:	mov    eax,DWORD PTR [ebp-0x70]
+  e61bd6:	mov    edx,DWORD PTR [eax+0x150]
+  e61bdc:	push   edx
+  e61bdd:	push   edi
+  e61bde:	call   e64960 <sigSoftPanelLicensesUsedRequest__Q219ProtCPLMessageAgent4BaseRC34RTTypedValue_CSoftPanelLicenseData>
+  e61be3:	add    esp,0xc
+  e61be6:	lea    eax,[ebp-0x6c]
+  e61be9:	push   eax
+  e61bea:	call   108e090 <send__11RTOutSignali>
+  e61bef:	add    esp,0x10
+  e61bf2:	lea    edx,[ebx+0x4]
+  e61bf5:	mov    eax,DWORD PTR [edx]
+  e61bf7:	add    eax,0x4
+  e61bfa:	mov    edx,DWORD PTR [eax]
+  e61bfc:	mov    ecx,DWORD PTR [edx]
+  e61bfe:	mov    DWORD PTR [eax],ecx
+  e61c00:	sub    esp,0x8
+  e61c03:	push   0x2
+  e61c05:	lea    eax,[ebp-0xe8]
+  e61c0b:	push   eax
+  e61c0c:	call   e68050 <_$_34RTTypedValue_CSoftPanelLicenseData>
+  e61c11:	add    esp,0x10
+  e61c14:	jmp    e61c65 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0x965>
+  e61c16:	lea    esi,[esi+0x0]
+  e61c19:	lea    edi,[edi+eiz*1+0x0]
+  e61c20:	sub    esp,0xc
+  e61c23:	push   0xe60be7
+  e61c28:	call   14d2c00 <printf>
+  e61c2d:	add    esp,0x10
+  e61c30:	sub    esp,0xc
+  e61c33:	push   0xe60be9
+  e61c38:	call   14d2c00 <printf>
+  e61c3d:	add    esp,0x10
+  e61c40:	sub    esp,0x8
+  e61c43:	push   0xe61160
+  e61c48:	push   0xe60c42
+  e61c4d:	call   14d2c00 <printf>
+  e61c52:	add    esp,0x10
+  e61c55:	sub    esp,0xc
+  e61c58:	push   0xe60be7
+  e61c5d:	call   14d2c00 <printf>
+  e61c62:	add    esp,0x10
+  e61c65:	lea    edx,[ebx+0x4]
+  e61c68:	mov    eax,DWORD PTR [edx]
+  e61c6a:	add    eax,0x4
+  e61c6d:	mov    edx,DWORD PTR [eax]
+  e61c6f:	mov    ecx,DWORD PTR [edx]
+  e61c71:	mov    DWORD PTR [eax],ecx
+  e61c73:	sub    esp,0x8
+  e61c76:	push   0x2
+  e61c78:	lea    eax,[ebp-0x50]
+  e61c7b:	push   eax
+  e61c7c:	call   e68320 <_$_21CSoftPanelLicenseData>
+  e61c81:	add    esp,0x10
+  e61c84:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61c89:	lea    esi,[esi+eiz*1+0x0]
+  e61c90:	sub    esp,0xc
+  e61c93:	lea    eax,[ebp-0x50]
+  e61c96:	push   eax
+  e61c97:	call   e5fe90 <__11CSignonData>
+  e61c9c:	add    esp,0x10
+  e61c9f:	mov    eax,eax
+  e61ca1:	lea    edx,[ebx+0x4]
+  e61ca4:	mov    eax,DWORD PTR [edx]
+  e61ca6:	add    eax,0x4
+  e61ca9:	mov    edx,DWORD PTR [eax]
+  e61cab:	mov    DWORD PTR [ebp-0x100],edx
+  e61cb1:	mov    DWORD PTR [ebp-0xfc],0xe5ffd0
+  e61cbb:	lea    edx,[ebp-0x50]
+  e61cbe:	mov    DWORD PTR [ebp-0xf8],edx
+  e61cc4:	lea    edx,[ebp-0x100]
+  e61cca:	mov    DWORD PTR [eax],edx
+  e61ccc:	sub    esp,0x8
+  e61ccf:	lea    eax,[ebp-0x80]
+  e61cd2:	push   eax
+  e61cd3:	mov    eax,DWORD PTR [ebp+0x8]
+  e61cd6:	push   eax
+  e61cd7:	call   1380ea0 <getRemoteInetAddr__C23CCPLParamServiceArticleP11sockaddr_in>
+  e61cdc:	add    esp,0x10
+  e61cdf:	sub    esp,0x8
+  e61ce2:	lea    eax,[ebp-0x50]
+  e61ce5:	lea    edx,[eax+0x4]
+  e61ce8:	push   edx
+  e61ce9:	mov    eax,DWORD PTR [ebp+0x8]
+  e61cec:	push   eax
+  e61ced:	call   13825e0 <getVal__C23CCPLParamServiceArticleR11SSignOnInfo>
+  e61cf2:	add    esp,0x10
+  e61cf5:	mov    eax,eax
+  e61cf7:	lea    edi,[ebp-0x4c]
+  e61cfa:	mov    eax,eax
+  e61cfc:	mov    esi,eax
+  e61cfe:	cld
+  e61cff:	mov    ecx,0x11
+  e61d04:	rep movs DWORD PTR es:[edi],DWORD PTR ds:[esi]
+  e61d06:	mov    eax,DWORD PTR [ebp-0x7c]
+  e61d09:	mov    DWORD PTR [ebp-0x8],eax
+  e61d0c:	mov    ax,WORD PTR [ebp-0x7e]
+  e61d10:	mov    WORD PTR [ebp-0x4],ax
+  e61d14:	sub    esp,0xc
+  e61d17:	movzx  edx,BYTE PTR [ebp-0x8]
+  e61d1b:	mov    eax,edx
+  e61d1d:	shl    eax,0x18
+  e61d20:	mov    edx,DWORD PTR [ebp-0x8]
+  e61d23:	and    edx,0xff00
+  e61d29:	mov    ecx,edx
+  e61d2b:	shl    ecx,0x8
+  e61d2e:	or     eax,ecx
+  e61d30:	mov    edx,DWORD PTR [ebp-0x8]
+  e61d33:	and    edx,0xff0000
+  e61d39:	mov    ecx,edx
+  e61d3b:	shr    ecx,0x8
+  e61d3e:	or     eax,ecx
+  e61d40:	mov    edx,DWORD PTR [ebp-0x8]
+  e61d43:	and    edx,0xff000000
+  e61d49:	mov    ecx,edx
+  e61d4b:	shr    ecx,0x18
+  e61d4e:	or     eax,ecx
+  e61d50:	push   eax
+  e61d51:	call   e61fb0 <getCPLMessageAgentInstance__24CapCPLMessageAgent_ActorUl>
+  e61d56:	add    esp,0x10
+  e61d59:	mov    eax,eax
+  e61d5b:	mov    DWORD PTR [ebp-0x70],eax
+  e61d5e:	cmp    DWORD PTR [ebp-0x70],0x0
+  e61d62:	je     e61e10 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xb10>
+  e61d68:	sub    esp,0x8
+  e61d6b:	push   0x4
+  e61d6d:	lea    edi,[ebp-0x6c]
+  e61d70:	sub    esp,0x4
+  e61d73:	sub    esp,0x8
+  e61d76:	lea    eax,[ebp-0x50]
+  e61d79:	push   eax
+  e61d7a:	lea    eax,[ebp-0x108]
+  e61d80:	push   eax
+  e61d81:	call   e5fcb0 <__24RTTypedValue_CSignonDataRC11CSignonData>
+  e61d86:	add    esp,0x10
+  e61d89:	lea    edx,[ebx+0x4]
+  e61d8c:	mov    eax,DWORD PTR [edx]
+  e61d8e:	add    eax,0x4
+  e61d91:	mov    edx,DWORD PTR [eax]
+  e61d93:	mov    DWORD PTR [ebp-0x114],edx
+  e61d99:	mov    DWORD PTR [ebp-0x110],0xe5fcf0
+  e61da3:	lea    edx,[ebp-0x108]
+  e61da9:	mov    DWORD PTR [ebp-0x10c],edx
+  e61daf:	lea    edx,[ebp-0x114]
+  e61db5:	mov    DWORD PTR [eax],edx
+  e61db7:	lea    eax,[ebp-0x108]
+  e61dbd:	push   eax
+  e61dbe:	mov    eax,DWORD PTR [ebp-0x70]
+  e61dc1:	mov    edx,DWORD PTR [eax+0x150]
+  e61dc7:	push   edx
+  e61dc8:	push   edi
+  e61dc9:	call   e648a0 <sigSignon__Q219ProtCPLMessageAgent4BaseRC24RTTypedValue_CSignonData>
+  e61dce:	add    esp,0xc
+  e61dd1:	lea    eax,[ebp-0x6c]
+  e61dd4:	push   eax
+  e61dd5:	call   108e090 <send__11RTOutSignali>
+  e61dda:	add    esp,0x10
+  e61ddd:	lea    edx,[ebx+0x4]
+  e61de0:	mov    eax,DWORD PTR [edx]
+  e61de2:	add    eax,0x4
+  e61de5:	mov    edx,DWORD PTR [eax]
+  e61de7:	mov    ecx,DWORD PTR [edx]
+  e61de9:	mov    DWORD PTR [eax],ecx
+  e61deb:	sub    esp,0x8
+  e61dee:	push   0x2
+  e61df0:	lea    eax,[ebp-0x108]
+  e61df6:	push   eax
+  e61df7:	call   e5fcf0 <_$_24RTTypedValue_CSignonData>
+  e61dfc:	add    esp,0x10
+  e61dff:	jmp    e61e55 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xb55>
+  e61e01:	jmp    e61e10 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xb10>
+  e61e03:	nop
+  e61e04:	nop
+  e61e05:	nop
+  e61e06:	nop
+  e61e07:	nop
+  e61e08:	nop
+  e61e09:	nop
+  e61e0a:	nop
+  e61e0b:	nop
+  e61e0c:	nop
+  e61e0d:	nop
+  e61e0e:	nop
+  e61e0f:	nop
+  e61e10:	sub    esp,0xc
+  e61e13:	push   0xe60be7
+  e61e18:	call   14d2c00 <printf>
+  e61e1d:	add    esp,0x10
+  e61e20:	sub    esp,0xc
+  e61e23:	push   0xe60be9
+  e61e28:	call   14d2c00 <printf>
+  e61e2d:	add    esp,0x10
+  e61e30:	sub    esp,0x8
+  e61e33:	push   0xe611c0
+  e61e38:	push   0xe60c42
+  e61e3d:	call   14d2c00 <printf>
+  e61e42:	add    esp,0x10
+  e61e45:	sub    esp,0xc
+  e61e48:	push   0xe60be7
+  e61e4d:	call   14d2c00 <printf>
+  e61e52:	add    esp,0x10
+  e61e55:	lea    edx,[ebx+0x4]
+  e61e58:	mov    eax,DWORD PTR [edx]
+  e61e5a:	add    eax,0x4
+  e61e5d:	mov    edx,DWORD PTR [eax]
+  e61e5f:	mov    ecx,DWORD PTR [edx]
+  e61e61:	mov    DWORD PTR [eax],ecx
+  e61e63:	sub    esp,0x8
+  e61e66:	push   0x2
+  e61e68:	lea    eax,[ebp-0x50]
+  e61e6b:	push   eax
+  e61e6c:	call   e5ffd0 <_$_11CSignonData>
+  e61e71:	add    esp,0x10
+  e61e74:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61e79:	lea    esi,[esi+eiz*1+0x0]
+  e61e80:	sub    esp,0x8
+  e61e83:	sub    esp,0xc
+  e61e86:	mov    eax,DWORD PTR [ebp+0x8]
+  e61e89:	push   eax
+  e61e8a:	call   1380d90 <getPID__23CCPLParamServiceArticle>
+  e61e8f:	add    esp,0x10
+  e61e92:	mov    eax,eax
+  e61e94:	mov    edx,eax
+  e61e96:	and    edx,0xffff
+  e61e9c:	push   edx
+  e61e9d:	push   0xe61220
+  e61ea2:	call   14d2c00 <printf>
+  e61ea7:	add    esp,0x10
+  e61eaa:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61eaf:	nop
+  e61eb0:	sub    esp,0x4
+  e61eb3:	sub    esp,0xc
+  e61eb6:	mov    eax,DWORD PTR [ebp+0x8]
+  e61eb9:	push   eax
+  e61eba:	call   1380d90 <getPID__23CCPLParamServiceArticle>
+  e61ebf:	add    esp,0x10
+  e61ec2:	mov    eax,eax
+  e61ec4:	mov    edx,eax
+  e61ec6:	and    edx,0xffff
+  e61ecc:	push   edx
+  e61ecd:	push   0xe61260
+  e61ed2:	lea    eax,[ebp-0x50]
+  e61ed5:	push   eax
+  e61ed6:	call   14d2ea0 <sprintf>
+  e61edb:	add    esp,0x10
+  e61ede:	sub    esp,0xc
+  e61ee1:	push   0xe60be7
+  e61ee6:	call   14d2c00 <printf>
+  e61eeb:	add    esp,0x10
+  e61eee:	sub    esp,0xc
+  e61ef1:	push   0xe612a3
+  e61ef6:	call   14d2c00 <printf>
+  e61efb:	add    esp,0x10
+  e61efe:	sub    esp,0x8
+  e61f01:	lea    eax,[ebp-0x50]
+  e61f04:	push   eax
+  e61f05:	push   0xe60c42
+  e61f0a:	call   14d2c00 <printf>
+  e61f0f:	add    esp,0x10
+  e61f12:	sub    esp,0xc
+  e61f15:	push   0xe60be7
+  e61f1a:	call   14d2c00 <printf>
+  e61f1f:	add    esp,0x10
+  e61f22:	jmp    e61f30 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc30>
+  e61f24:	lea    esi,[esi+0x0]
+  e61f2a:	lea    edi,[edi+0x0]
+  e61f30:	jmp    e61f85 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc85>
+  e61f32:	lea    esi,[esi+eiz*1+0x0]
+  e61f39:	lea    edi,[edi+eiz*1+0x0]
+  e61f40:	sub    esp,0xc
+  e61f43:	push   0xe60be7
+  e61f48:	call   14d2c00 <printf>
+  e61f4d:	add    esp,0x10
+  e61f50:	sub    esp,0xc
+  e61f53:	push   0xe60be9
+  e61f58:	call   14d2c00 <printf>
+  e61f5d:	add    esp,0x10
+  e61f60:	sub    esp,0x8
+  e61f63:	push   0xe612c0
+  e61f68:	push   0xe60c42
+  e61f6d:	call   14d2c00 <printf>
+  e61f72:	add    esp,0x10
+  e61f75:	sub    esp,0xc
+  e61f78:	push   0xe60be7
+  e61f7d:	call   14d2c00 <printf>
+  e61f82:	add    esp,0x10
+  e61f85:	jmp    e61f90 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc90>
+  e61f87:	jmp    e61f90 <processParamServiceArticle__24CapCPLMessageAgent_ActorP23CCPLParamServiceArticle+0xc90>
+  e61f89:	lea    esi,[esi+eiz*1+0x0]
+  e61f90:	lea    esp,[ebp-0x138]
+  e61f96:	pop    ebx
+  e61f97:	pop    esi
+  e61f98:	pop    edi
+  e61f99:	mov    esp,ebp
+  e61f9b:	pop    ebp
+  e61f9c:	ret
+  e61f9d:	xor    BYTE PTR [esi],ch
+  e61f9f:	xor    BYTE PTR [esi],ch
+  e61fa1:	xor    DWORD PTR [esi],ebp
+  e61fa3:	add    BYTE PTR [ebp+0xb6],cl
+  e61fa9:	add    BYTE PTR [ebp+0xbf],cl
+	...

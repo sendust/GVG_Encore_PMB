@@ -1,0 +1,470 @@
+00e35020 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent>:
+  e35020:	push   ebp
+  e35021:	mov    ebp,esp
+  e35023:	sub    esp,0x9c
+  e35029:	push   edi
+  e3502a:	push   esi
+  e3502b:	push   ebx
+  e3502c:	mov    esi,DWORD PTR [ebp+0x8]
+  e3502f:	mov    edi,DWORD PTR [ebp+0xc]
+  e35032:	jmp    e3506a <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4a>
+  e35034:	sub    esp,0x4
+  e35037:	sub    esp,0xc
+  e3503a:	push   edi
+  e3503b:	call   e5e720 <getDevice__10CSendEvent>
+  e35040:	add    esp,0x10
+  e35043:	mov    eax,eax
+  e35045:	push   eax
+  e35046:	sub    esp,0xc
+  e35049:	push   edi
+  e3504a:	call   e5e6f0 <getEID__10CSendEvent>
+  e3504f:	add    esp,0x10
+  e35052:	mov    eax,eax
+  e35054:	mov    edx,eax
+  e35056:	and    edx,0xffff
+  e3505c:	push   edx
+  e3505d:	push   0xe34ec0
+  e35062:	call   14d2c00 <printf>
+  e35067:	add    esp,0x10
+  e3506a:	sub    esp,0x8
+  e3506d:	sub    esp,0xc
+  e35070:	push   edi
+  e35071:	call   e5e750 <getCCommAddress__10CSendEvent>
+  e35076:	add    esp,0x10
+  e35079:	mov    eax,eax
+  e3507b:	push   eax
+  e3507c:	lea    eax,[ebp-0x28]
+  e3507f:	push   eax
+  e35080:	call   e693e0 <__12CCommAddressRC12CCommAddress>
+  e35085:	add    esp,0x10
+  e35088:	mov    eax,eax
+  e3508a:	sub    esp,0xc
+  e3508d:	lea    eax,[ebp-0x28]
+  e35090:	push   eax
+  e35091:	call   e69310 <getIPAddress__12CCommAddress>
+  e35096:	add    esp,0x10
+  e35099:	mov    eax,eax
+  e3509b:	mov    DWORD PTR [ebp-0x34],eax
+  e3509e:	sub    esp,0xc
+  e350a1:	lea    eax,[ebp-0x28]
+  e350a4:	push   eax
+  e350a5:	call   e69340 <getPort__12CCommAddress>
+  e350aa:	add    esp,0x10
+  e350ad:	mov    eax,eax
+  e350af:	mov    WORD PTR [ebp-0x36],ax
+  e350b3:	sub    esp,0xc
+  e350b6:	lea    eax,[esi+0x58]
+  e350b9:	push   eax
+  e350ba:	call   e3e8e0 <begin__t6vector2Z15CCPLAddressDataZt9allocator1Z15CCPLAddressData>
+  e350bf:	add    esp,0x10
+  e350c2:	mov    eax,eax
+  e350c4:	mov    DWORD PTR [ebp-0x3c],eax
+  e350c7:	sub    esp,0xc
+  e350ca:	lea    eax,[esi+0x58]
+  e350cd:	push   eax
+  e350ce:	call   e3e900 <end__t6vector2Z15CCPLAddressDataZt9allocator1Z15CCPLAddressData>
+  e350d3:	add    esp,0x10
+  e350d6:	mov    eax,eax
+  e350d8:	mov    DWORD PTR [ebp-0x40],eax
+  e350db:	mov    WORD PTR [ebp-0x42],0x1
+  e350e1:	mov    WORD PTR [ebp-0x44],0xffff
+  e350e7:	mov    esi,esi
+  e350f0:	mov    eax,DWORD PTR [ebp-0x3c]
+  e350f3:	cmp    eax,DWORD PTR [ebp-0x40]
+  e350f6:	jne    e35100 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0xe0>
+  e350f8:	jmp    e35160 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x140>
+  e35100:	mov    eax,DWORD PTR [ebp-0x3c]
+  e35103:	mov    edx,DWORD PTR [eax]
+  e35105:	cmp    edx,DWORD PTR [ebp-0x34]
+  e35108:	jne    e35150 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x130>
+  e3510a:	mov    eax,DWORD PTR [ebp-0x3c]
+  e3510d:	mov    DWORD PTR [ebp-0x84],eax
+  e35113:	sub    esp,0x8
+  e35116:	mov    dx,WORD PTR [ebp-0x36]
+  e3511a:	mov    eax,edx
+  e3511c:	and    eax,0xffff
+  e35121:	push   eax
+  e35122:	push   esi
+  e35123:	call   e36a50 <getPortNumberToSend__17CapCPLProxy_ActorUs>
+  e35128:	add    esp,0x10
+  e3512b:	mov    eax,eax
+  e3512d:	mov    edx,DWORD PTR [ebp-0x84]
+  e35133:	cmp    WORD PTR [edx+0x2c],ax
+  e35137:	jne    e35150 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x130>
+  e35139:	mov    eax,DWORD PTR [ebp-0x3c]
+  e3513c:	mov    dx,WORD PTR [eax+0x20]
+  e35140:	mov    WORD PTR [ebp-0x44],dx
+  e35144:	jmp    e35160 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x140>
+  e35150:	lea    eax,[ebp-0x3c]
+  e35153:	add    DWORD PTR [eax],0x34
+  e35156:	lea    eax,[ebp-0x42]
+  e35159:	inc    WORD PTR [eax]
+  e3515c:	jmp    e350f0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0xd0>
+  e3515e:	mov    esi,esi
+  e35160:	mov    eax,DWORD PTR [ebp-0x3c]
+  e35163:	cmp    eax,DWORD PTR [ebp-0x40]
+  e35166:	je     e35330 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x310>
+  e3516c:	cmp    WORD PTR [ebp-0x44],0x0
+  e35171:	js     e35330 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x310>
+  e35177:	sub    esp,0xc
+  e3517a:	lea    eax,[ebp-0x60]
+  e3517d:	push   eax
+  e3517e:	call   fc7c70 <__19CPanelActionMessage>
+  e35183:	add    esp,0x10
+  e35186:	mov    eax,eax
+  e35188:	sub    esp,0x8
+  e3518b:	sub    esp,0xc
+  e3518e:	push   edi
+  e3518f:	call   e5e720 <getDevice__10CSendEvent>
+  e35194:	add    esp,0x10
+  e35197:	mov    eax,eax
+  e35199:	push   eax
+  e3519a:	lea    eax,[ebp-0x60]
+  e3519d:	push   eax
+  e3519e:	call   fc7c20 <setLocationId__19CPanelActionMessagei>
+  e351a3:	add    esp,0x10
+  e351a6:	sub    esp,0x8
+  e351a9:	movsx  eax,WORD PTR [ebp-0x44]
+  e351ad:	push   eax
+  e351ae:	lea    eax,[ebp-0x60]
+  e351b1:	push   eax
+  e351b2:	call   fcb100 <setPanelInstanceIndex__13CPanelMessagel>
+  e351b7:	add    esp,0x10
+  e351ba:	sub    esp,0xc
+  e351bd:	push   edi
+  e351be:	call   e5e6f0 <getEID__10CSendEvent>
+  e351c3:	add    esp,0x10
+  e351c6:	mov    edx,eax
+  e351c8:	mov    eax,edx
+  e351ca:	and    eax,0xffff
+  e351cf:	cmp    eax,0x44d
+  e351d4:	je     e351f0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x1d0>
+  e351d6:	cmp    eax,0x44e
+  e351db:	je     e35260 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x240>
+  e351e1:	jmp    e352d0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x2b0>
+  e351f0:	jmp    e35202 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x1e2>
+  e351f2:	sub    esp,0xc
+  e351f5:	push   0xe34f00
+  e351fa:	call   14d2c00 <printf>
+  e351ff:	add    esp,0x10
+  e35202:	sub    esp,0x8
+  e35205:	push   0x4
+  e35207:	lea    eax,[ebp-0x70]
+  e3520a:	mov    DWORD PTR [ebp-0x88],eax
+  e35210:	sub    esp,0x4
+  e35213:	sub    esp,0x8
+  e35216:	lea    eax,[ebp-0x60]
+  e35219:	push   eax
+  e3521a:	lea    eax,[ebp-0x78]
+  e3521d:	push   eax
+  e3521e:	call   fc7910 <__32RTTypedValue_CPanelActionMessageRC19CPanelActionMessage>
+  e35223:	add    esp,0x10
+  e35226:	lea    eax,[ebp-0x78]
+  e35229:	push   eax
+  e3522a:	lea    eax,[esi+0x24]
+  e3522d:	push   eax
+  e3522e:	push   DWORD PTR [ebp-0x88]
+  e35234:	call   fc4a50 <ButtonDown__Q216PanelBusProtocol9ConjugateRC32RTTypedValue_CPanelActionMessage>
+  e35239:	add    esp,0xc
+  e3523c:	lea    eax,[ebp-0x70]
+  e3523f:	push   eax
+  e35240:	call   108e090 <send__11RTOutSignali>
+  e35245:	add    esp,0x10
+  e35248:	sub    esp,0x8
+  e3524b:	push   0x2
+  e3524d:	lea    eax,[ebp-0x78]
+  e35250:	push   eax
+  e35251:	call   fc7950 <_$_32RTTypedValue_CPanelActionMessage>
+  e35256:	add    esp,0x10
+  e35259:	jmp    e35310 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x2f0>
+  e3525e:	mov    esi,esi
+  e35260:	jmp    e35272 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x252>
+  e35262:	sub    esp,0xc
+  e35265:	push   0xe34f40
+  e3526a:	call   14d2c00 <printf>
+  e3526f:	add    esp,0x10
+  e35272:	sub    esp,0x8
+  e35275:	push   0x4
+  e35277:	lea    edx,[ebp-0x70]
+  e3527a:	mov    DWORD PTR [ebp-0x8c],edx
+  e35280:	sub    esp,0x4
+  e35283:	sub    esp,0x8
+  e35286:	lea    eax,[ebp-0x60]
+  e35289:	push   eax
+  e3528a:	lea    eax,[ebp-0x80]
+  e3528d:	push   eax
+  e3528e:	call   fc7910 <__32RTTypedValue_CPanelActionMessageRC19CPanelActionMessage>
+  e35293:	add    esp,0x10
+  e35296:	lea    eax,[ebp-0x80]
+  e35299:	push   eax
+  e3529a:	lea    eax,[esi+0x24]
+  e3529d:	push   eax
+  e3529e:	push   DWORD PTR [ebp-0x8c]
+  e352a4:	call   fc4a90 <ButtonUp__Q216PanelBusProtocol9ConjugateRC32RTTypedValue_CPanelActionMessage>
+  e352a9:	add    esp,0xc
+  e352ac:	lea    eax,[ebp-0x70]
+  e352af:	push   eax
+  e352b0:	call   108e090 <send__11RTOutSignali>
+  e352b5:	add    esp,0x10
+  e352b8:	sub    esp,0x8
+  e352bb:	push   0x2
+  e352bd:	lea    eax,[ebp-0x80]
+  e352c0:	push   eax
+  e352c1:	call   fc7950 <_$_32RTTypedValue_CPanelActionMessage>
+  e352c6:	add    esp,0x10
+  e352c9:	jmp    e35310 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x2f0>
+  e352d0:	sub    esp,0xc
+  e352d3:	push   0xe34f80
+  e352d8:	call   14d2c00 <printf>
+  e352dd:	add    esp,0x10
+  e352e0:	sub    esp,0x8
+  e352e3:	sub    esp,0xc
+  e352e6:	push   edi
+  e352e7:	call   e5e6f0 <getEID__10CSendEvent>
+  e352ec:	add    esp,0x10
+  e352ef:	mov    eax,eax
+  e352f1:	mov    edx,eax
+  e352f3:	and    edx,0xffff
+  e352f9:	push   edx
+  e352fa:	push   0xe34fc0
+  e352ff:	call   14d2c00 <printf>
+  e35304:	add    esp,0x10
+  e35307:	jmp    e35310 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x2f0>
+  e35310:	sub    esp,0x8
+  e35313:	push   0x2
+  e35315:	lea    eax,[ebp-0x60]
+  e35318:	push   eax
+  e35319:	call   fc7af0 <_$_19CPanelActionMessage>
+  e3531e:	add    esp,0x10
+  e35321:	jmp    e35394 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x374>
+  e35330:	jmp    e35394 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x374>
+  e35332:	sub    esp,0x8
+  e35335:	movzx  edx,BYTE PTR [ebp-0x34]
+  e35339:	mov    eax,edx
+  e3533b:	shl    eax,0x18
+  e3533e:	mov    edx,DWORD PTR [ebp-0x34]
+  e35341:	and    edx,0xff00
+  e35347:	mov    ecx,edx
+  e35349:	shl    ecx,0x8
+  e3534c:	or     eax,ecx
+  e3534e:	mov    edx,DWORD PTR [ebp-0x34]
+  e35351:	and    edx,0xff0000
+  e35357:	mov    ecx,edx
+  e35359:	shr    ecx,0x8
+  e3535c:	or     eax,ecx
+  e3535e:	mov    edx,DWORD PTR [ebp-0x34]
+  e35361:	and    edx,0xff000000
+  e35367:	mov    ecx,edx
+  e35369:	shr    ecx,0x18
+  e3536c:	or     eax,ecx
+  e3536e:	push   eax
+  e3536f:	lea    eax,[ebp-0x70]
+  e35372:	push   eax
+  e35373:	call   139ece0 <getInetAddr__12CNetworkConnPcUl>
+  e35378:	add    esp,0x10
+  e3537b:	sub    esp,0x4
+  e3537e:	movsx  eax,WORD PTR [ebp-0x44]
+  e35382:	push   eax
+  e35383:	lea    eax,[ebp-0x70]
+  e35386:	push   eax
+  e35387:	push   0xe34fe0
+  e3538c:	call   14d2c00 <printf>
+  e35391:	add    esp,0x10
+  e35394:	sub    esp,0x8
+  e35397:	push   0x2
+  e35399:	lea    eax,[ebp-0x28]
+  e3539c:	push   eax
+  e3539d:	call   e693a0 <_$_12CCommAddress>
+  e353a2:	add    esp,0x10
+  e353a5:	sub    esp,0x8
+  e353a8:	push   0x2
+  e353aa:	push   edi
+  e353ab:	call   e5eac0 <_$_10CSendEvent>
+  e353b0:	add    esp,0x10
+  e353b3:	mov    ebx,0x0
+  e353b8:	jmp    e353d0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x3b0>
+  e353ba:	sub    esp,0x8
+  e353bd:	push   0x2
+  e353bf:	push   edi
+  e353c0:	call   e5eac0 <_$_10CSendEvent>
+  e353c5:	add    esp,0x10
+  e353c8:	jmp    e353e0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x3c0>
+  e353d0:	jmp    e353e0 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x3c0>
+  e353e0:	mov    eax,ebx
+  e353e2:	lea    esp,[ebp-0xa8]
+  e353e8:	pop    ebx
+  e353e9:	pop    esi
+  e353ea:	pop    edi
+  e353eb:	mov    esp,ebp
+  e353ed:	pop    ebp
+  e353ee:	ret
+  e35400:	or     cl,BYTE PTR [edx]
+  e35402:	inc    ebx
+  e35403:	push   eax
+  e35404:	dec    esp
+  e35405:	and    BYTE PTR [eax+0x61],dl
+  e35408:	outs   dx,BYTE PTR ds:[esi]
+  e35409:	gs ins BYTE PTR es:[edi],dx
+  e3540b:	push   eax
+  e3540c:	jb     e3547d <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x45d>
+  e3540e:	js     e35489 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x469>
+  e35410:	and    BYTE PTR [ebx+0x6f],ah
+  e35413:	outs   dx,BYTE PTR ds:[esi]
+  e35414:	jbe    e3547b <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x45b>
+  e35416:	jb     e3548c <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x46c>
+  e35418:	push   esp
+  e35419:	popa
+  e3541a:	ins    BYTE PTR es:[edi],dx
+  e3541b:	ins    BYTE PTR es:[edi],dx
+  e3541c:	jns    e3546b <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x44b>
+  e3541e:	popa
+  e3541f:	jo     e3545b <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x43b>
+  e35421:	and    BYTE PTR [ebx+0x69],dh
+  e35424:	jp     e3548b <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x46b>
+  e35426:	cmp    eax,0x4d206425
+  e3542b:	popa
+  e3542c:	jo     e3546b <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x44b>
+  e3542e:	add    BYTE PTR [eax-0x6f6f6f70],dl
+  e35440:	or     al,BYTE PTR [ebx+0x61]
+  e35443:	jo     e35488 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x468>
+  e35445:	push   eax
+  e35446:	dec    esp
+  e35447:	push   eax
+  e35448:	jb     e354b9 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x499>
+  e3544a:	js     e354c5 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4a5>
+  e3544c:	cmp    ah,BYTE PTR [eax]
+  e3544e:	arpl   WORD PTR [edi+0x6e],ebp
+  e35451:	jbe    e354b8 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x498>
+  e35453:	jb     e354c9 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4a9>
+  e35455:	push   esp
+  e35456:	popa
+  e35457:	ins    BYTE PTR es:[edi],dx
+  e35458:	ins    BYTE PTR es:[edi],dx
+  e35459:	jns    e354a8 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x488>
+  e3545b:	popa
+  e3545c:	jo     e35498 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x478>
+  e3545e:	and    BYTE PTR [esi+0x75],ch
+  e35461:	ins    DWORD PTR es:[edi],dx
+  e35462:	dec    esp
+  e35463:	popa
+  e35464:	ins    DWORD PTR es:[edi],dx
+  e35465:	jo     e354da <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4ba>
+  e35467:	and    BYTE PTR ds:0x642520,bh
+  e35480:	or     ch,BYTE PTR [esi]
+  e35482:	bound  ebp,QWORD PTR cs:[ecx+0x74]
+  e35486:	cmp    eax,0x73206425
+  e3548b:	gs je  e354bc <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x49c>
+  e3548e:	and    BYTE PTR [esi+0x69],ch
+  e35491:	bound  esp,QWORD PTR [edx+0x6c]
+  e35494:	gs inc esp
+  e35496:	popa
+  e35497:	je     e354fa <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4da>
+  e35499:	cmp    eax,0x78313025
+  e3549e:	add    BYTE PTR [eax+0x2e2e200a],dl
+  e354a4:	cs dec esp
+  e354a6:	popa
+  e354a7:	ins    DWORD PTR es:[edi],dx
+  e354a8:	jo     e354e7 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4c7>
+  e354aa:	and    eax,0x61702064
+  e354af:	outs   dx,BYTE PTR ds:[esi]
+  e354b0:	gs ins BYTE PTR es:[edi],dx
+  e354b2:	push   esp
+  e354b3:	popa
+  e354b4:	ins    BYTE PTR es:[edi],dx
+  e354b5:	ins    BYTE PTR es:[edi],dx
+  e354b6:	jns    e35505 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4e5>
+  e354b8:	popa
+  e354b9:	jo     e354f8 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4d8>
+  e354bb:	and    eax,0x783230
+  e354c0:	or     ah,BYTE PTR [eax]
+  e354c2:	cs cs cs dec esp
+  e354c6:	popa
+  e354c7:	ins    DWORD PTR es:[edi],dx
+  e354c8:	jo     e35507 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4e7>
+  e354ca:	and    eax,0x61702064
+  e354cf:	outs   dx,BYTE PTR ds:[esi]
+  e354d0:	gs ins BYTE PTR es:[edi],dx
+  e354d2:	push   esp
+  e354d3:	popa
+  e354d4:	ins    BYTE PTR es:[edi],dx
+  e354d5:	ins    BYTE PTR es:[edi],dx
+  e354d6:	jns    e35525 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x505>
+  e354d8:	popa
+  e354d9:	jo     e354fb <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x4db>
+  e354db:	cmp    eax,0x78323025
+  e354e0:	and    BYTE PTR [esi+0x69],ch
+  e354e3:	bound  esp,QWORD PTR [edx+0x6c]
+  e354e6:	gs inc esp
+  e354e8:	popa
+  e354e9:	je     e3554c <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x52c>
+  e354eb:	and    BYTE PTR ds:0x78323025,bh
+  e354f1:	add    BYTE PTR [ebp+0x26b4],cl
+  e354f7:	add    BYTE PTR [eax],al
+  e35500:	or     al,BYTE PTR [ebx+0x61]
+  e35503:	jo     e35548 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x528>
+  e35505:	push   eax
+  e35506:	dec    esp
+  e35507:	push   eax
+  e35508:	jb     e35579 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x559>
+  e3550a:	js     e35585 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x565>
+  e3550c:	cmp    ah,BYTE PTR [eax]
+  e3550e:	arpl   WORD PTR [edi+0x6e],ebp
+  e35511:	jbe    e35578 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x558>
+  e35513:	jb     e35589 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x569>
+  e35515:	push   esp
+  e35516:	popa
+  e35517:	ins    BYTE PTR es:[edi],dx
+  e35518:	ins    BYTE PTR es:[edi],dx
+  e35519:	jns    e35568 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x548>
+  e3551b:	popa
+  e3551c:	jo     e35558 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x538>
+  e3551e:	and    BYTE PTR [edx],cl
+  e35520:	cs and BYTE PTR cs:[ecx],dh
+  e35524:	jae    e3559a <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0xa>
+  e35526:	and    BYTE PTR [esi],dh
+  e35528:	and    BYTE PTR [edx+0x79],ah
+  e3552b:	je     e35592 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x2>
+  e3552d:	jae    e3554f <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x52f>
+  e3552f:	outs   dx,DWORD PTR ds:[esi]
+  e35530:	data16 and BYTE PTR [eax+0x61],dh
+  e35534:	outs   dx,BYTE PTR ds:[esi]
+  e35535:	gs ins BYTE PTR es:[edi],dx
+  e35537:	push   esp
+  e35538:	popa
+  e35539:	ins    BYTE PTR es:[edi],dx
+  e3553a:	ins    BYTE PTR es:[edi],dx
+  e3553b:	jns    e3558a <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x56a>
+  e3553d:	popa
+  e3553e:	jo     e35560 <processButtonEvent__17CapCPLProxy_ActorG10CSendEvent+0x540>
+  e35540:	cmp    eax,0x78323025
+  e35545:	and    BYTE PTR ds:0x20783230,ah
+  e3554b:	and    eax,0x20783230
+  e35550:	and    eax,0x20783230
+  e35555:	and    eax,0x20783230
+  e3555a:	and    eax,0x783230
+  e35560:	or     ah,BYTE PTR [eax]
+  e35562:	inc    ebx
+  e35563:	popa
+  e35564:	jo     e355a9 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x19>
+  e35566:	push   eax
+  e35567:	dec    esp
+  e35568:	push   eax
+  e35569:	jb     e355da <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x4a>
+  e3556b:	js     e355e6 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x56>
+  e3556d:	cmp    ah,BYTE PTR [eax]
+  e3556f:	arpl   WORD PTR [edi+0x6e],ebp
+  e35572:	jbe    e355d9 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x49>
+  e35574:	jb     e355ea <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x5a>
+  e35576:	push   esp
+  e35577:	popa
+  e35578:	ins    BYTE PTR es:[edi],dx
+  e35579:	ins    BYTE PTR es:[edi],dx
+  e3557a:	jns    e355c9 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x39>
+  e3557c:	popa
+  e3557d:	jo     e355b9 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x29>
+  e3557f:	and    BYTE PTR [ecx+eiz*2+0x6d],cl
+  e35583:	jo     e355d3 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x43>
+  e35585:	jne    e355f4 <convertTallyMap__17CapCPLProxy_ActorG9CTallyMapPUc+0x64>
+  e35587:	bound  esp,QWORD PTR [ebp+0x72]
+  e3558a:	cmp    eax,0x89006425
+  e3558f:	.byte 0xf6

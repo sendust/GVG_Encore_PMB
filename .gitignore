@@ -15,5 +15,3 @@ backend/dests.json
 captures/
 *.pcap
 *.m4a
-# disassembly / decoded vendor data (GVG binaries, site config): not published
-tools/pmb/*.txt

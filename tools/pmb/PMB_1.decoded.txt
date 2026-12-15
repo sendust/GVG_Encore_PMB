@@ -1,0 +1,221 @@
+1 BackLightingIsActive = '1'
+2 ChopIsLocked = '1'
+3 DestinationChangeIsLocked = '0'
+4 DestinationModeTimeInIsActive = '0'
+5 HoldPresetIsActive = '0'
+6 IDType3IsLocked = '0'
+7 LevelChangeIsLocked = '0'
+8 MonitorControlIsActive = '0'
+9 MultipleProtectIsActive = '1'
+10 MonitorOnlyIsActive = '0'
+11 ProtectIsLocked = '0'
+12 HoldBreakawayIsEnabled = '0'
+13 SalvoIsLocked = '0'
+14 SelfProtectIsActive = '0'
+15 SourceModeTimeInIsActive = '0'
+16 UndoIsLocked = '0'
+17 EnablePasswordIsActive = '0'
+18 DisplayAliasNames = '0'
+19 DisplayErrorCodes = '0'
+20 BackLightingBrightnessLevel = '3'
+21 ButtonLowTallyBrightnessLevel = '3'
+22 BUTTONS[48]x(type,index,area)
+   btn 1 ['82', '0', '1']
+   btn 2 ['23', '0', '1']
+   btn 3 ['43', '0', '1']
+   btn 4 ['18', '0', '1']
+   btn 5 ['24', '0', '1']
+   btn 6 ['44', '0', '1']
+   btn 7 ['0', '0', '1']
+   btn 8 ['39', '0', '1']
+   btn 9 ['16', '0', '1']
+   btn10 ['81', '0', '1']
+   btn11 ['41', '0', '1']
+   btn12 ['0', '0', '1']
+   btn13 ['32', '0', '1']
+   btn14 ['27', '0', '1']
+   btn15 ['911633', '911633', '911633']
+   btn16 ['911633', '911633', '911633']
+   btn17 ['89', '0', '1']
+   btn18 ['89', '1', '1']
+   btn19 ['89', '2', '1']
+   btn20 ['89', '3', '1']
+   btn21 ['89', '4', '1']
+   btn22 ['89', '5', '1']
+   btn23 ['89', '6', '1']
+   btn24 ['89', '7', '1']
+   btn25 ['89', '8', '1']
+   btn26 ['89', '9', '1']
+   btn27 ['89', '10', '1']
+   btn28 ['89', '11', '1']
+   btn29 ['89', '12', '1']
+   btn30 ['89', '13', '1']
+   btn31 ['89', '14', '1']
+   btn32 ['89', '15', '1']
+   btn33 ['90', '0', '1']
+   btn34 ['87', '0', '1']
+   btn35 ['90', '4', '1']
+   btn36 ['87', '4', '1']
+   btn37 ['90', '1', '1']
+   btn38 ['87', '1', '1']
+   btn39 ['90', '5', '1']
+   btn40 ['87', '5', '1']
+   btn41 ['90', '2', '1']
+   btn42 ['87', '2', '1']
+   btn43 ['90', '6', '1']
+   btn44 ['87', '6', '1']
+   btn45 ['90', '3', '1']
+   btn46 ['87', '3', '1']
+   btn47 ['90', '7', '1']
+   btn48 ['87', '7', '1']
+23 DefaultDestinationPageName = 'PMB1P'
+24 DefaultTallyLevel(bitset) = '1'
+25 DestinationModeTimeInValue = '60'
+26 DisplayBrightnessLevel = '5'
+27 DisplayMessagesIn10thOfSeconds = '5'
+28 DefaultDstArea = '1'
+29 SourceModeTimeInValue = '60'
+30 KeypadSet1 = 'SBS'
+31 KeypadSet2 = 'Default2'
+32 LevelExclusionSet = 'Default'
+33 SalvoExclusionSet = 'Default'
+34 DestinationExclusionSet = 'Default'
+35 AreaExclusionSet = 'Default'
+36 DestinationPageSet = 'PMB1P'
+37 SalvoPageSet = 'Default'
+38 SourcePageSet = 'Default'
+39 AutoTally = '1'
+40 SoftLockIsActive = '0'
+41 HardLockIsActive = '1'
+42 ProtectIsActive = '0'
+43 ForceUnlock = '0'
+44 LockProtectOverride = '0'
+45 DstMonitor[0] = '0'
+46 DstMonitor[1] = '0'
+47 DstMonitor[2] = '0'
+48 DstMonitor[3] = '0'
+49 DstMonitor[4] = '0'
+50 DstMonitor[5] = '0'
+51 DstMonitor[6] = '0'
+52 DstMonitor[7] = '0'
+53 KeypadLocalSourceIsActive = '1'
+54 KeypadAreas(bitset) = '1'
+55 AlphaSortRCENames = '0'
+56 KeypadSearchFilter = '1'
+57 FlashingLEDIndication = '1'
+58 ShiftIsLatching = '1'
+59 KeypadIsDstMode = '0'
+60 QCDestination = '0'
+61 ButtonBlinkRate = '10'
+62 LevelPresetIsLatching = '1'
+63 PresetSwapIsActive = '0'
+64 PanelGroupName = ''
+65 BUTTONS[48]x(bus,prefix,suffix)
+   btn 1 ['0', '', '']
+   btn 2 ['0', '', '']
+   btn 3 ['0', '', '']
+   btn 4 ['0', '', '']
+   btn 5 ['0', '', '']
+   btn 6 ['0', '', '']
+   btn 7 ['0', '', '']
+   btn 8 ['0', '', '']
+   btn 9 ['0', '', '']
+   btn10 ['0', '', '']
+   btn11 ['0', '', '']
+   btn12 ['0', '', '']
+   btn13 ['0', '', '']
+   btn14 ['0', '', '']
+   btn15 ['59665', '', '']
+   btn16 ['59665', '', '']
+   btn17 ['0', '', '']
+   btn18 ['0', '', '']
+   btn19 ['0', '', '']
+   btn20 ['0', '', '']
+   btn21 ['0', '', '']
+   btn22 ['0', '', '']
+   btn23 ['0', '', '']
+   btn24 ['0', '', '']
+   btn25 ['0', '', '']
+   btn26 ['0', '', '']
+   btn27 ['0', '', '']
+   btn28 ['0', '', '']
+   btn29 ['0', '', '']
+   btn30 ['0', '', '']
+   btn31 ['0', '', '']
+   btn32 ['0', '', '']
+   btn33 ['0', '', '']
+   btn34 ['0', '', '']
+   btn35 ['4', '', '']
+   btn36 ['4', '', '']
+   btn37 ['1', '', '']
+   btn38 ['1', '', '']
+   btn39 ['5', '', '']
+   btn40 ['5', '', '']
+   btn41 ['2', '', '']
+   btn42 ['2', '', '']
+   btn43 ['6', '', '']
+   btn44 ['6', '', '']
+   btn45 ['3', '', '']
+   btn46 ['3', '', '']
+   btn47 ['7', '', '']
+   btn48 ['7', '', '']
+66 SECONDARY[48]x(type,index,area,prefix,suffix,bus)
+   btn 1 ['82', '0', '1', '', '', '0']
+   btn 2 ['23', '0', '1', '', '', '0']
+   btn 3 ['43', '0', '1', '', '', '0']
+   btn 4 ['18', '0', '1', '', '', '0']
+   btn 5 ['24', '0', '1', '', '', '0']
+   btn 6 ['44', '0', '1', '', '', '0']
+   btn 7 ['0', '0', '1', '', '', '0']
+   btn 8 ['39', '0', '1', '', '', '0']
+   btn 9 ['16', '0', '1', '', '', '0']
+   btn10 ['81', '0', '1', '', '', '0']
+   btn11 ['41', '0', '1', '', '', '0']
+   btn12 ['0', '0', '1', '', '', '0']
+   btn13 ['32', '0', '1', '', '', '0']
+   btn14 ['27', '0', '1', '', '', '0']
+   btn15 ['911633', '911633', '911633', '', '', '59665']
+   btn16 ['911633', '911633', '911633', '', '', '59665']
+   btn17 ['89', '0', '1', '', '', '0']
+   btn18 ['89', '1', '1', '', '', '0']
+   btn19 ['89', '2', '1', '', '', '0']
+   btn20 ['89', '3', '1', '', '', '0']
+   btn21 ['89', '4', '1', '', '', '0']
+   btn22 ['89', '5', '1', '', '', '0']
+   btn23 ['89', '6', '1', '', '', '0']
+   btn24 ['89', '7', '1', '', '', '0']
+   btn25 ['89', '8', '1', '', '', '0']
+   btn26 ['89', '9', '1', '', '', '0']
+   btn27 ['89', '10', '1', '', '', '0']
+   btn28 ['89', '11', '1', '', '', '0']
+   btn29 ['89', '12', '1', '', '', '0']
+   btn30 ['89', '13', '1', '', '', '0']
+   btn31 ['89', '14', '1', '', '', '0']
+   btn32 ['89', '15', '1', '', '', '0']
+   btn33 ['90', '0', '1', '', '', '0']
+   btn34 ['87', '0', '1', '', '', '0']
+   btn35 ['90', '4', '1', '', '', '4']
+   btn36 ['87', '4', '1', '', '', '4']
+   btn37 ['90', '1', '1', '', '', '1']
+   btn38 ['87', '1', '1', '', '', '1']
+   btn39 ['90', '5', '1', '', '', '5']
+   btn40 ['87', '5', '1', '', '', '5']
+   btn41 ['90', '2', '1', '', '', '2']
+   btn42 ['87', '2', '1', '', '', '2']
+   btn43 ['90', '6', '1', '', '', '6']
+   btn44 ['87', '6', '1', '', '', '6']
+   btn45 ['90', '3', '1', '', '', '3']
+   btn46 ['87', '3', '1', '', '', '3']
+   btn47 ['90', '7', '1', '', '', '7']
+   btn48 ['87', '7', '1', '', '', '7']
+67 SrcCategorySet = 'AllSrcs'
+68 DefaultSrcCategory = 'AllSrcs'
+69 DisplayLastSalvo = '0'
+70 StoreOperatorChanges = '0'
+71 DisplayDstAreaName = '1'
+72 DisplayDstName = '1'
+73 DisplaySrcAreaName = '1'
+74 DisplaySrcName = '1'
+75 DisplayTallyLevelName = '1'
+76 DisplayTielinePath = '1'
+rest ['']

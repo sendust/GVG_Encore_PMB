@@ -1,0 +1,3869 @@
+008901e0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB>:
+  8901e0:	push   ebp
+  8901e1:	mov    ebp,esp
+  8901e3:	sub    esp,0x158
+  8901e9:	mov    ax,ds:0x88e55f
+  8901ef:	mov    WORD PTR [ebp-0x66],ax
+  8901f3:	mov    WORD PTR [ebp-0x6c],0x30
+  8901f9:	mov    WORD PTR [ebp-0x76],0x1
+  8901ff:	mov    DWORD PTR [ebp-0x84],0x0
+  890209:	mov    DWORD PTR [ebp-0x88],0x0
+  890213:	sub    esp,0xc
+  890216:	lea    eax,[ebp-0xa0]
+  89021c:	push   eax
+  89021d:	call   fe99d0 <__10CIndexDest>
+  890222:	add    esp,0x10
+  890225:	mov    eax,eax
+  890227:	sub    esp,0xc
+  89022a:	sub    esp,0xc
+  89022d:	mov    eax,DWORD PTR [ebp+0x8]
+  890230:	push   eax
+  890231:	call   8bae90 <getBuffer__9CFileInfo>
+  890236:	add    esp,0x10
+  890239:	mov    eax,eax
+  89023b:	push   eax
+  89023c:	call   8933e0 <size__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  890241:	add    esp,0x10
+  890244:	mov    eax,eax
+  890246:	test   eax,eax
+  890248:	jne    890270 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x90>
+  89024a:	sub    esp,0x8
+  89024d:	push   0x2
+  89024f:	lea    eax,[ebp-0xa0]
+  890255:	push   eax
+  890256:	call   fe9a00 <_$_10CIndexDest>
+  89025b:	add    esp,0x10
+  89025e:	mov    al,0x0
+  890260:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  890265:	lea    esi,[esi+eiz*1+0x0]
+  890269:	lea    edi,[edi+eiz*1+0x0]
+  890270:	sub    esp,0x8
+  890273:	sub    esp,0xc
+  890276:	sub    esp,0xc
+  890279:	mov    eax,DWORD PTR [ebp+0x8]
+  89027c:	push   eax
+  89027d:	call   8bae90 <getBuffer__9CFileInfo>
+  890282:	add    esp,0x10
+  890285:	mov    eax,eax
+  890287:	push   eax
+  890288:	call   8933e0 <size__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  89028d:	add    esp,0x10
+  890290:	mov    eax,eax
+  890292:	lea    edx,[eax-0x1]
+  890295:	push   edx
+  890296:	sub    esp,0xc
+  890299:	mov    eax,DWORD PTR [ebp+0x8]
+  89029c:	push   eax
+  89029d:	call   8bae90 <getBuffer__9CFileInfo>
+  8902a2:	add    esp,0x10
+  8902a5:	mov    eax,eax
+  8902a7:	push   eax
+  8902a8:	call   8935f0 <at__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0Ul>
+  8902ad:	add    esp,0x10
+  8902b0:	mov    eax,eax
+  8902b2:	cmp    BYTE PTR [eax],0x2c
+  8902b5:	je     8902cb <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xeb>
+  8902b7:	sub    esp,0x8
+  8902ba:	push   0x88e55f
+  8902bf:	mov    eax,DWORD PTR [ebp+0x8]
+  8902c2:	push   eax
+  8902c3:	call   8bafc0 <appendToBuffer__9CFileInfoPc>
+  8902c8:	add    esp,0x10
+  8902cb:	sub    esp,0xc
+  8902ce:	sub    esp,0xc
+  8902d1:	mov    eax,DWORD PTR [ebp+0x8]
+  8902d4:	push   eax
+  8902d5:	call   8bae90 <getBuffer__9CFileInfo>
+  8902da:	add    esp,0x10
+  8902dd:	mov    eax,eax
+  8902df:	push   eax
+  8902e0:	call   8933e0 <size__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8902e5:	add    esp,0x10
+  8902e8:	mov    DWORD PTR [ebp-0x80],eax
+  8902eb:	sub    esp,0x8
+  8902ee:	sub    esp,0xc
+  8902f1:	mov    eax,DWORD PTR [ebp+0x8]
+  8902f4:	push   eax
+  8902f5:	call   8bae90 <getBuffer__9CFileInfo>
+  8902fa:	add    esp,0x10
+  8902fd:	mov    eax,eax
+  8902ff:	push   eax
+  890300:	lea    eax,[ebp-0xa4]
+  890306:	push   eax
+  890307:	call   8933a0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0RCt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  89030c:	add    esp,0x10
+  89030f:	sub    esp,0x4
+  890312:	mov    eax,DWORD PTR [ebp-0x88]
+  890318:	push   eax
+  890319:	push   0x88e55f
+  89031e:	lea    eax,[ebp-0xa4]
+  890324:	push   eax
+  890325:	call   893660 <find__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCcUl>
+  89032a:	add    esp,0x10
+  89032d:	mov    DWORD PTR [ebp-0x84],eax
+  890333:	mov    eax,DWORD PTR [ebp-0x84]
+  890339:	mov    DWORD PTR [ebp-0x84],eax
+  89033f:	cmp    eax,0xffffffff
+  890342:	je     8903b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d0>
+  890344:	mov    eax,DWORD PTR [ebp-0x88]
+  89034a:	push   eax
+  89034b:	mov    eax,DWORD PTR [ebp-0x88]
+  890351:	mov    edx,DWORD PTR [ebp-0x84]
+  890357:	mov    ecx,edx
+  890359:	sub    ecx,eax
+  89035b:	mov    eax,ecx
+  89035d:	push   eax
+  89035e:	lea    eax,[ebp-0x64]
+  890361:	push   eax
+  890362:	lea    eax,[ebp-0xa4]
+  890368:	push   eax
+  890369:	call   893160 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl>
+  89036e:	add    esp,0x10
+  890371:	mov    eax,DWORD PTR [ebp-0x88]
+  890377:	mov    edx,DWORD PTR [ebp-0x84]
+  89037d:	mov    ecx,edx
+  89037f:	sub    ecx,eax
+  890381:	mov    eax,ecx
+  890383:	lea    ecx,[ebp-0x64]
+  890386:	mov    edx,ecx
+  890388:	mov    BYTE PTR [eax+edx*1],0x0
+  89038c:	lea    eax,[ebp-0x84]
+  890392:	inc    DWORD PTR [eax]
+  890394:	mov    eax,DWORD PTR [ebp-0x84]
+  89039a:	mov    DWORD PTR [ebp-0x88],eax
+  8903a0:	jmp    8903e0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x200>
+  8903a2:	lea    esi,[esi+eiz*1+0x0]
+  8903a9:	lea    edi,[edi+eiz*1+0x0]
+  8903b0:	sub    esp,0x8
+  8903b3:	push   0x2
+  8903b5:	lea    eax,[ebp-0xa4]
+  8903bb:	push   eax
+  8903bc:	call   893350 <_$_t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8903c1:	add    esp,0x10
+  8903c4:	sub    esp,0x8
+  8903c7:	push   0x2
+  8903c9:	lea    eax,[ebp-0xa0]
+  8903cf:	push   eax
+  8903d0:	call   fe9a00 <_$_10CIndexDest>
+  8903d5:	add    esp,0x10
+  8903d8:	mov    al,0x0
+  8903da:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  8903df:	nop
+  8903e0:	nop
+  8903e1:	jmp    8903f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x210>
+  8903e3:	nop
+  8903e4:	nop
+  8903e5:	nop
+  8903e6:	nop
+  8903e7:	nop
+  8903e8:	nop
+  8903e9:	nop
+  8903ea:	nop
+  8903eb:	nop
+  8903ec:	nop
+  8903ed:	nop
+  8903ee:	nop
+  8903ef:	nop
+  8903f0:	lea    eax,[ebp-0x64]
+  8903f3:	test   eax,eax
+  8903f5:	jne    890400 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x220>
+  8903f7:	jmp    892d60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b80>
+  8903fc:	lea    esi,[esi+eiz*1+0x0]
+  890400:	mov    ax,WORD PTR [ebp-0x76]
+  890404:	dec    eax
+  890405:	cmp    ax,0x4b
+  890409:	ja     892c80 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2aa0>
+  89040f:	and    eax,0xffff
+  890414:	mov    edx,DWORD PTR [eax*4+0x890420]
+  89041b:	jmp    edx
+  89041d:	lea    esi,[esi+0x0]
+  890420:	push   eax
+  890421:	add    eax,0x5b00089
+  890426:	mov    DWORD PTR [eax],eax
+  890428:	adc    BYTE PTR [esi],al
+  89042a:	mov    DWORD PTR [eax],eax
+  89042c:	jo     890434 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x254>
+  89042e:	mov    DWORD PTR [eax],eax
+  890430:	rol    BYTE PTR [esi],1
+  890432:	mov    DWORD PTR [eax],eax
+  890434:	xor    BYTE PTR [edi],al
+  890436:	mov    DWORD PTR [eax],eax
+  890438:	nop
+  890439:	pop    es
+  89043a:	mov    DWORD PTR [eax],eax
+  89043c:	lock pop es
+  89043e:	mov    DWORD PTR [eax],eax
+  890440:	push   eax
+  890441:	or     BYTE PTR [ecx-0x76f75000],cl
+  890447:	add    BYTE PTR [eax],dl
+  890449:	or     DWORD PTR [ecx-0x76f69000],ecx
+  89044f:	add    al,dl
+  890451:	or     DWORD PTR [ecx-0x76f5d000],ecx
+  890457:	add    BYTE PTR [eax-0xfff76f6],dl
+  89045d:	or     cl,BYTE PTR [ecx-0x76f4b000]
+  890463:	add    BYTE PTR [eax+0x1000890b],dh
+  890469:	or     al,0x89
+  89046b:	add    BYTE PTR [eax+0xc],dh
+  89046e:	mov    DWORD PTR [eax],eax
+  890470:	ror    BYTE PTR [ecx+ecx*4],1
+  890473:	add    BYTE PTR [eax],dh
+  890475:	or     eax,0xff00089
+  89047a:	mov    DWORD PTR [eax],eax
+  89047c:	push   eax
+  89047d:	adc    BYTE PTR [ecx-0x76ef1000],cl
+  890483:	add    BYTE PTR [eax+0x11],al
+  890486:	mov    DWORD PTR [eax],eax
+  890488:	mov    al,ds:0xf0008911
+  89048d:	adc    DWORD PTR [ecx-0x76edc000],ecx
+  890493:	add    BYTE PTR [eax+0x40008912],dl
+  890499:	adc    ecx,DWORD PTR [ecx-0x76ec1000]
+  89049f:	add    BYTE PTR [eax+0x14],dl
+  8904a2:	mov    DWORD PTR [eax],eax
+  8904a4:	mov    al,0x14
+  8904a6:	mov    DWORD PTR [eax],eax
+  8904a8:	adc    BYTE PTR ds:0x15700089,dl
+  8904ae:	mov    DWORD PTR [eax],eax
+  8904b0:	rcl    BYTE PTR ds:0x16300089,1
+  8904b6:	mov    DWORD PTR [eax],eax
+  8904b8:	nop
+  8904b9:	push   ss
+  8904ba:	mov    DWORD PTR [eax],eax
+  8904bc:	lock push ss
+  8904be:	mov    DWORD PTR [eax],eax
+  8904c0:	push   eax
+  8904c1:	pop    ss
+  8904c2:	mov    DWORD PTR [eax],eax
+  8904c4:	mov    al,0x17
+  8904c6:	mov    DWORD PTR [eax],eax
+  8904c8:	adc    BYTE PTR [eax],bl
+  8904ca:	mov    DWORD PTR [eax],eax
+  8904cc:	jo     8904e6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x306>
+  8904ce:	mov    DWORD PTR [eax],eax
+  8904d0:	rcr    BYTE PTR [eax],1
+  8904d2:	mov    DWORD PTR [eax],eax
+  8904d4:	pusha
+  8904d5:	sbb    DWORD PTR [ecx-0x76e61000],ecx
+  8904db:	add    BYTE PTR [eax+0x1000891a],al
+  8904e1:	sbb    ecx,DWORD PTR [ecx-0x76e46000]
+  8904e7:	add    BYTE PTR [eax],dh
+  8904e9:	sbb    al,0x89
+  8904eb:	add    al,al
+  8904ed:	sbb    al,0x89
+  8904ef:	add    BYTE PTR [eax+0x1d],dl
+  8904f2:	mov    DWORD PTR [eax],eax
+  8904f4:	mov    al,0x1d
+  8904f6:	mov    DWORD PTR [eax],eax
+  8904f8:	push   eax
+  8904f9:	push   ds
+  8904fa:	mov    DWORD PTR [eax],eax
+  8904fc:	mov    al,0x1e
+  8904fe:	mov    DWORD PTR [eax],eax
+  890500:	adc    BYTE PTR [edi],bl
+  890502:	mov    DWORD PTR [eax],eax
+  890504:	jo     890525 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x345>
+  890506:	mov    DWORD PTR [eax],eax
+  890508:	rcr    BYTE PTR [edi],1
+  89050a:	mov    DWORD PTR [eax],eax
+  89050c:	xor    BYTE PTR [eax],ah
+  89050e:	mov    DWORD PTR [eax],eax
+  890510:	and    BYTE PTR [eax],0x89
+  890513:	add    al,ah
+  890515:	and    BYTE PTR [ecx-0x76dec000],cl
+  89051b:	add    BYTE PTR [eax+0x8921],ah
+  890521:	and    cl,BYTE PTR [ecx-0x76db7000]
+  890527:	add    al,al
+  890529:	sub    BYTE PTR [ecx-0x76d6e000],cl
+  89052f:	add    BYTE PTR [eax-0x1fff76d7],al
+  890535:	sub    DWORD PTR [ecx-0x76d5c000],ecx
+  89053b:	add    BYTE PTR [eax+0x892a],ah
+  890541:	sub    ecx,DWORD PTR [ecx-0x76d4a000]
+  890547:	add    al,al
+  890549:	sub    ecx,DWORD PTR [ecx-0x76d3e000]
+  89054f:	add    BYTE PTR [ebx+0x458d0cec],al
+  890555:	pushf
+  890556:	push   eax
+  890557:	call   14cf240 <strlen>
+  89055c:	add    esp,0x10
+  89055f:	mov    eax,eax
+  890561:	cmp    eax,0x1
+  890564:	jne    8905a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x3c5>
+  890566:	cmp    BYTE PTR [ebp-0x64],0x30
+  89056a:	jne    890590 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x3b0>
+  89056c:	sub    esp,0x8
+  89056f:	sub    esp,0x2
+  890572:	pushw  0x0
+  890575:	mov    eax,DWORD PTR [ebp+0xc]
+  890578:	push   eax
+  890579:	call   ec5180 <setBackLightingIsActive__10CBacklightb>
+  89057e:	add    esp,0x10
+  890581:	jmp    8905a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x3c5>
+  890583:	lea    esi,[esi+0x0]
+  890589:	lea    edi,[edi+eiz*1+0x0]
+  890590:	sub    esp,0x8
+  890593:	sub    esp,0x2
+  890596:	pushw  0x1
+  890599:	mov    eax,DWORD PTR [ebp+0xc]
+  89059c:	push   eax
+  89059d:	call   ec5180 <setBackLightingIsActive__10CBacklightb>
+  8905a2:	add    esp,0x10
+  8905a5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8905aa:	lea    esi,[esi+0x0]
+  8905b0:	sub    esp,0xc
+  8905b3:	lea    eax,[ebp-0x64]
+  8905b6:	push   eax
+  8905b7:	call   14cf240 <strlen>
+  8905bc:	add    esp,0x10
+  8905bf:	mov    eax,eax
+  8905c1:	cmp    eax,0x1
+  8905c4:	jne    890605 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x425>
+  8905c6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8905ca:	jne    8905f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x410>
+  8905cc:	sub    esp,0x8
+  8905cf:	sub    esp,0x2
+  8905d2:	pushw  0x0
+  8905d5:	mov    eax,DWORD PTR [ebp+0xc]
+  8905d8:	push   eax
+  8905d9:	call   ec5840 <setChopIsLocked__9CChopLockb>
+  8905de:	add    esp,0x10
+  8905e1:	jmp    890605 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x425>
+  8905e3:	lea    esi,[esi+0x0]
+  8905e9:	lea    edi,[edi+eiz*1+0x0]
+  8905f0:	sub    esp,0x8
+  8905f3:	sub    esp,0x2
+  8905f6:	pushw  0x1
+  8905f9:	mov    eax,DWORD PTR [ebp+0xc]
+  8905fc:	push   eax
+  8905fd:	call   ec5840 <setChopIsLocked__9CChopLockb>
+  890602:	add    esp,0x10
+  890605:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89060a:	lea    esi,[esi+0x0]
+  890610:	sub    esp,0xc
+  890613:	lea    eax,[ebp-0x64]
+  890616:	push   eax
+  890617:	call   14cf240 <strlen>
+  89061c:	add    esp,0x10
+  89061f:	mov    eax,eax
+  890621:	cmp    eax,0x1
+  890624:	jne    890665 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x485>
+  890626:	cmp    BYTE PTR [ebp-0x64],0x30
+  89062a:	jne    890650 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x470>
+  89062c:	sub    esp,0x8
+  89062f:	sub    esp,0x2
+  890632:	pushw  0x0
+  890635:	mov    eax,DWORD PTR [ebp+0xc]
+  890638:	push   eax
+  890639:	call   f94f50 <setDestinationChangeIsLocked__20CDstMultiProtectLockb>
+  89063e:	add    esp,0x10
+  890641:	jmp    890665 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x485>
+  890643:	lea    esi,[esi+0x0]
+  890649:	lea    edi,[edi+eiz*1+0x0]
+  890650:	sub    esp,0x8
+  890653:	sub    esp,0x2
+  890656:	pushw  0x1
+  890659:	mov    eax,DWORD PTR [ebp+0xc]
+  89065c:	push   eax
+  89065d:	call   f94f50 <setDestinationChangeIsLocked__20CDstMultiProtectLockb>
+  890662:	add    esp,0x10
+  890665:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89066a:	lea    esi,[esi+0x0]
+  890670:	sub    esp,0xc
+  890673:	lea    eax,[ebp-0x64]
+  890676:	push   eax
+  890677:	call   14cf240 <strlen>
+  89067c:	add    esp,0x10
+  89067f:	mov    eax,eax
+  890681:	cmp    eax,0x1
+  890684:	jne    8906c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x4e5>
+  890686:	cmp    BYTE PTR [ebp-0x64],0x30
+  89068a:	jne    8906b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x4d0>
+  89068c:	sub    esp,0x8
+  89068f:	sub    esp,0x2
+  890692:	pushw  0x0
+  890695:	mov    eax,DWORD PTR [ebp+0xc]
+  890698:	push   eax
+  890699:	call   fbedb0 <setDestinationModeTimeInIsActive__18CSrc_DstModeTimeInb>
+  89069e:	add    esp,0x10
+  8906a1:	jmp    8906c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x4e5>
+  8906a3:	lea    esi,[esi+0x0]
+  8906a9:	lea    edi,[edi+eiz*1+0x0]
+  8906b0:	sub    esp,0x8
+  8906b3:	sub    esp,0x2
+  8906b6:	pushw  0x1
+  8906b9:	mov    eax,DWORD PTR [ebp+0xc]
+  8906bc:	push   eax
+  8906bd:	call   fbedb0 <setDestinationModeTimeInIsActive__18CSrc_DstModeTimeInb>
+  8906c2:	add    esp,0x10
+  8906c5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8906ca:	lea    esi,[esi+0x0]
+  8906d0:	sub    esp,0xc
+  8906d3:	lea    eax,[ebp-0x64]
+  8906d6:	push   eax
+  8906d7:	call   14cf240 <strlen>
+  8906dc:	add    esp,0x10
+  8906df:	mov    eax,eax
+  8906e1:	cmp    eax,0x1
+  8906e4:	jne    890725 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x545>
+  8906e6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8906ea:	jne    890710 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x530>
+  8906ec:	sub    esp,0x8
+  8906ef:	sub    esp,0x2
+  8906f2:	pushw  0x0
+  8906f5:	mov    eax,DWORD PTR [ebp+0xc]
+  8906f8:	push   eax
+  8906f9:	call   f96d00 <setHoldPresetIsActive__11CHoldPresetb>
+  8906fe:	add    esp,0x10
+  890701:	jmp    890725 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x545>
+  890703:	lea    esi,[esi+0x0]
+  890709:	lea    edi,[edi+eiz*1+0x0]
+  890710:	sub    esp,0x8
+  890713:	sub    esp,0x2
+  890716:	pushw  0x1
+  890719:	mov    eax,DWORD PTR [ebp+0xc]
+  89071c:	push   eax
+  89071d:	call   f96d00 <setHoldPresetIsActive__11CHoldPresetb>
+  890722:	add    esp,0x10
+  890725:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89072a:	lea    esi,[esi+0x0]
+  890730:	sub    esp,0xc
+  890733:	lea    eax,[ebp-0x64]
+  890736:	push   eax
+  890737:	call   14cf240 <strlen>
+  89073c:	add    esp,0x10
+  89073f:	mov    eax,eax
+  890741:	cmp    eax,0x1
+  890744:	jne    890785 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x5a5>
+  890746:	cmp    BYTE PTR [ebp-0x64],0x30
+  89074a:	jne    890770 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x590>
+  89074c:	sub    esp,0x8
+  89074f:	sub    esp,0x2
+  890752:	pushw  0x0
+  890755:	mov    eax,DWORD PTR [ebp+0xc]
+  890758:	push   eax
+  890759:	call   f97320 <setIDType3IsLocked__12CIDType3Lockb>
+  89075e:	add    esp,0x10
+  890761:	jmp    890785 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x5a5>
+  890763:	lea    esi,[esi+0x0]
+  890769:	lea    edi,[edi+eiz*1+0x0]
+  890770:	sub    esp,0x8
+  890773:	sub    esp,0x2
+  890776:	pushw  0x1
+  890779:	mov    eax,DWORD PTR [ebp+0xc]
+  89077c:	push   eax
+  89077d:	call   f97320 <setIDType3IsLocked__12CIDType3Lockb>
+  890782:	add    esp,0x10
+  890785:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89078a:	lea    esi,[esi+0x0]
+  890790:	sub    esp,0xc
+  890793:	lea    eax,[ebp-0x64]
+  890796:	push   eax
+  890797:	call   14cf240 <strlen>
+  89079c:	add    esp,0x10
+  89079f:	mov    eax,eax
+  8907a1:	cmp    eax,0x1
+  8907a4:	jne    8907e5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x605>
+  8907a6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8907aa:	jne    8907d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x5f0>
+  8907ac:	sub    esp,0x8
+  8907af:	sub    esp,0x2
+  8907b2:	pushw  0x0
+  8907b5:	mov    eax,DWORD PTR [ebp+0xc]
+  8907b8:	push   eax
+  8907b9:	call   f99570 <setLevelChangeIsLocked__16CLevelChangeLockb>
+  8907be:	add    esp,0x10
+  8907c1:	jmp    8907e5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x605>
+  8907c3:	lea    esi,[esi+0x0]
+  8907c9:	lea    edi,[edi+eiz*1+0x0]
+  8907d0:	sub    esp,0x8
+  8907d3:	sub    esp,0x2
+  8907d6:	pushw  0x1
+  8907d9:	mov    eax,DWORD PTR [ebp+0xc]
+  8907dc:	push   eax
+  8907dd:	call   f99570 <setLevelChangeIsLocked__16CLevelChangeLockb>
+  8907e2:	add    esp,0x10
+  8907e5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8907ea:	lea    esi,[esi+0x0]
+  8907f0:	sub    esp,0xc
+  8907f3:	lea    eax,[ebp-0x64]
+  8907f6:	push   eax
+  8907f7:	call   14cf240 <strlen>
+  8907fc:	add    esp,0x10
+  8907ff:	mov    eax,eax
+  890801:	cmp    eax,0x1
+  890804:	jne    890845 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x665>
+  890806:	cmp    BYTE PTR [ebp-0x64],0x30
+  89080a:	jne    890830 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x650>
+  89080c:	sub    esp,0x8
+  89080f:	sub    esp,0x2
+  890812:	pushw  0x0
+  890815:	mov    eax,DWORD PTR [ebp+0xc]
+  890818:	push   eax
+  890819:	call   fabaa0 <setMonitorControlIsActive__16CPnlMonitorCntrlb>
+  89081e:	add    esp,0x10
+  890821:	jmp    890845 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x665>
+  890823:	lea    esi,[esi+0x0]
+  890829:	lea    edi,[edi+eiz*1+0x0]
+  890830:	sub    esp,0x8
+  890833:	sub    esp,0x2
+  890836:	pushw  0x1
+  890839:	mov    eax,DWORD PTR [ebp+0xc]
+  89083c:	push   eax
+  89083d:	call   fabaa0 <setMonitorControlIsActive__16CPnlMonitorCntrlb>
+  890842:	add    esp,0x10
+  890845:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89084a:	lea    esi,[esi+0x0]
+  890850:	sub    esp,0xc
+  890853:	lea    eax,[ebp-0x64]
+  890856:	push   eax
+  890857:	call   14cf240 <strlen>
+  89085c:	add    esp,0x10
+  89085f:	mov    eax,eax
+  890861:	cmp    eax,0x1
+  890864:	jne    8908a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x6c5>
+  890866:	cmp    BYTE PTR [ebp-0x64],0x30
+  89086a:	jne    890890 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x6b0>
+  89086c:	sub    esp,0x8
+  89086f:	sub    esp,0x2
+  890872:	pushw  0x0
+  890875:	mov    eax,DWORD PTR [ebp+0xc]
+  890878:	push   eax
+  890879:	call   f9cdb0 <setMultipleProtectIsActive__13CMultiProtectb>
+  89087e:	add    esp,0x10
+  890881:	jmp    8908a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x6c5>
+  890883:	lea    esi,[esi+0x0]
+  890889:	lea    edi,[edi+eiz*1+0x0]
+  890890:	sub    esp,0x8
+  890893:	sub    esp,0x2
+  890896:	pushw  0x1
+  890899:	mov    eax,DWORD PTR [ebp+0xc]
+  89089c:	push   eax
+  89089d:	call   f9cdb0 <setMultipleProtectIsActive__13CMultiProtectb>
+  8908a2:	add    esp,0x10
+  8908a5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8908aa:	lea    esi,[esi+0x0]
+  8908b0:	sub    esp,0xc
+  8908b3:	lea    eax,[ebp-0x64]
+  8908b6:	push   eax
+  8908b7:	call   14cf240 <strlen>
+  8908bc:	add    esp,0x10
+  8908bf:	mov    eax,eax
+  8908c1:	cmp    eax,0x1
+  8908c4:	jne    890905 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x725>
+  8908c6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8908ca:	jne    8908f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x710>
+  8908cc:	sub    esp,0x8
+  8908cf:	sub    esp,0x2
+  8908d2:	pushw  0x0
+  8908d5:	mov    eax,DWORD PTR [ebp+0xc]
+  8908d8:	push   eax
+  8908d9:	call   faba20 <setMonitorOnlyIsActive__16CPnlMonitorCntrlb>
+  8908de:	add    esp,0x10
+  8908e1:	jmp    890905 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x725>
+  8908e3:	lea    esi,[esi+0x0]
+  8908e9:	lea    edi,[edi+eiz*1+0x0]
+  8908f0:	sub    esp,0x8
+  8908f3:	sub    esp,0x2
+  8908f6:	pushw  0x1
+  8908f9:	mov    eax,DWORD PTR [ebp+0xc]
+  8908fc:	push   eax
+  8908fd:	call   faba20 <setMonitorOnlyIsActive__16CPnlMonitorCntrlb>
+  890902:	add    esp,0x10
+  890905:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89090a:	lea    esi,[esi+0x0]
+  890910:	sub    esp,0xc
+  890913:	lea    eax,[ebp-0x64]
+  890916:	push   eax
+  890917:	call   14cf240 <strlen>
+  89091c:	add    esp,0x10
+  89091f:	mov    eax,eax
+  890921:	cmp    eax,0x1
+  890924:	jne    890965 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x785>
+  890926:	cmp    BYTE PTR [ebp-0x64],0x30
+  89092a:	jne    890950 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x770>
+  89092c:	sub    esp,0x8
+  89092f:	sub    esp,0x2
+  890932:	pushw  0x0
+  890935:	mov    eax,DWORD PTR [ebp+0xc]
+  890938:	push   eax
+  890939:	call   fb62a0 <setProtectIsLocked__12CProtectLockb>
+  89093e:	add    esp,0x10
+  890941:	jmp    890965 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x785>
+  890943:	lea    esi,[esi+0x0]
+  890949:	lea    edi,[edi+eiz*1+0x0]
+  890950:	sub    esp,0x8
+  890953:	sub    esp,0x2
+  890956:	pushw  0x1
+  890959:	mov    eax,DWORD PTR [ebp+0xc]
+  89095c:	push   eax
+  89095d:	call   fb62a0 <setProtectIsLocked__12CProtectLockb>
+  890962:	add    esp,0x10
+  890965:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89096a:	lea    esi,[esi+0x0]
+  890970:	sub    esp,0xc
+  890973:	lea    eax,[ebp-0x64]
+  890976:	push   eax
+  890977:	call   14cf240 <strlen>
+  89097c:	add    esp,0x10
+  89097f:	mov    eax,eax
+  890981:	cmp    eax,0x1
+  890984:	jne    8909c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x7e5>
+  890986:	cmp    BYTE PTR [ebp-0x64],0x30
+  89098a:	jne    8909b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x7d0>
+  89098c:	sub    esp,0x8
+  89098f:	sub    esp,0x2
+  890992:	pushw  0x0
+  890995:	mov    eax,DWORD PTR [ebp+0xc]
+  890998:	push   eax
+  890999:	call   f967f0 <setHoldBreakawayIsEnabled__14CHoldBreakawayb>
+  89099e:	add    esp,0x10
+  8909a1:	jmp    8909c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x7e5>
+  8909a3:	lea    esi,[esi+0x0]
+  8909a9:	lea    edi,[edi+eiz*1+0x0]
+  8909b0:	sub    esp,0x8
+  8909b3:	sub    esp,0x2
+  8909b6:	pushw  0x1
+  8909b9:	mov    eax,DWORD PTR [ebp+0xc]
+  8909bc:	push   eax
+  8909bd:	call   f967f0 <setHoldBreakawayIsEnabled__14CHoldBreakawayb>
+  8909c2:	add    esp,0x10
+  8909c5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8909ca:	lea    esi,[esi+0x0]
+  8909d0:	sub    esp,0xc
+  8909d3:	lea    eax,[ebp-0x64]
+  8909d6:	push   eax
+  8909d7:	call   14cf240 <strlen>
+  8909dc:	add    esp,0x10
+  8909df:	mov    eax,eax
+  8909e1:	cmp    eax,0x1
+  8909e4:	jne    890a25 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x845>
+  8909e6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8909ea:	jne    890a10 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x830>
+  8909ec:	sub    esp,0x8
+  8909ef:	sub    esp,0x2
+  8909f2:	pushw  0x0
+  8909f5:	mov    eax,DWORD PTR [ebp+0xc]
+  8909f8:	push   eax
+  8909f9:	call   fb74c0 <setSalvoIsLocked__10CSalvoLockb>
+  8909fe:	add    esp,0x10
+  890a01:	jmp    890a25 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x845>
+  890a03:	lea    esi,[esi+0x0]
+  890a09:	lea    edi,[edi+eiz*1+0x0]
+  890a10:	sub    esp,0x8
+  890a13:	sub    esp,0x2
+  890a16:	pushw  0x1
+  890a19:	mov    eax,DWORD PTR [ebp+0xc]
+  890a1c:	push   eax
+  890a1d:	call   fb74c0 <setSalvoIsLocked__10CSalvoLockb>
+  890a22:	add    esp,0x10
+  890a25:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890a2a:	lea    esi,[esi+0x0]
+  890a30:	sub    esp,0xc
+  890a33:	lea    eax,[ebp-0x64]
+  890a36:	push   eax
+  890a37:	call   14cf240 <strlen>
+  890a3c:	add    esp,0x10
+  890a3f:	mov    eax,eax
+  890a41:	cmp    eax,0x1
+  890a44:	jne    890a85 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x8a5>
+  890a46:	cmp    BYTE PTR [ebp-0x64],0x30
+  890a4a:	jne    890a70 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x890>
+  890a4c:	sub    esp,0x8
+  890a4f:	sub    esp,0x2
+  890a52:	pushw  0x0
+  890a55:	mov    eax,DWORD PTR [ebp+0xc]
+  890a58:	push   eax
+  890a59:	call   fbd700 <setSelfProtectIsActive__12CSelfProtectb>
+  890a5e:	add    esp,0x10
+  890a61:	jmp    890a85 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x8a5>
+  890a63:	lea    esi,[esi+0x0]
+  890a69:	lea    edi,[edi+eiz*1+0x0]
+  890a70:	sub    esp,0x8
+  890a73:	sub    esp,0x2
+  890a76:	pushw  0x1
+  890a79:	mov    eax,DWORD PTR [ebp+0xc]
+  890a7c:	push   eax
+  890a7d:	call   fbd700 <setSelfProtectIsActive__12CSelfProtectb>
+  890a82:	add    esp,0x10
+  890a85:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890a8a:	lea    esi,[esi+0x0]
+  890a90:	sub    esp,0xc
+  890a93:	lea    eax,[ebp-0x64]
+  890a96:	push   eax
+  890a97:	call   14cf240 <strlen>
+  890a9c:	add    esp,0x10
+  890a9f:	mov    eax,eax
+  890aa1:	cmp    eax,0x1
+  890aa4:	jne    890ae5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x905>
+  890aa6:	cmp    BYTE PTR [ebp-0x64],0x30
+  890aaa:	jne    890ad0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x8f0>
+  890aac:	sub    esp,0x8
+  890aaf:	sub    esp,0x2
+  890ab2:	pushw  0x0
+  890ab5:	mov    eax,DWORD PTR [ebp+0xc]
+  890ab8:	push   eax
+  890ab9:	call   fbeca0 <setSourceModeTimeInIsActive__18CSrc_DstModeTimeInb>
+  890abe:	add    esp,0x10
+  890ac1:	jmp    890ae5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x905>
+  890ac3:	lea    esi,[esi+0x0]
+  890ac9:	lea    edi,[edi+eiz*1+0x0]
+  890ad0:	sub    esp,0x8
+  890ad3:	sub    esp,0x2
+  890ad6:	pushw  0x1
+  890ad9:	mov    eax,DWORD PTR [ebp+0xc]
+  890adc:	push   eax
+  890add:	call   fbeca0 <setSourceModeTimeInIsActive__18CSrc_DstModeTimeInb>
+  890ae2:	add    esp,0x10
+  890ae5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890aea:	lea    esi,[esi+0x0]
+  890af0:	sub    esp,0xc
+  890af3:	lea    eax,[ebp-0x64]
+  890af6:	push   eax
+  890af7:	call   14cf240 <strlen>
+  890afc:	add    esp,0x10
+  890aff:	mov    eax,eax
+  890b01:	cmp    eax,0x1
+  890b04:	jne    890b45 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x965>
+  890b06:	cmp    BYTE PTR [ebp-0x64],0x30
+  890b0a:	jne    890b30 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x950>
+  890b0c:	sub    esp,0x8
+  890b0f:	sub    esp,0x2
+  890b12:	pushw  0x0
+  890b15:	mov    eax,DWORD PTR [ebp+0xc]
+  890b18:	push   eax
+  890b19:	call   fc0920 <setUndoIsLocked__9CUndoLockb>
+  890b1e:	add    esp,0x10
+  890b21:	jmp    890b45 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x965>
+  890b23:	lea    esi,[esi+0x0]
+  890b29:	lea    edi,[edi+eiz*1+0x0]
+  890b30:	sub    esp,0x8
+  890b33:	sub    esp,0x2
+  890b36:	pushw  0x1
+  890b39:	mov    eax,DWORD PTR [ebp+0xc]
+  890b3c:	push   eax
+  890b3d:	call   fc0920 <setUndoIsLocked__9CUndoLockb>
+  890b42:	add    esp,0x10
+  890b45:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890b4a:	lea    esi,[esi+0x0]
+  890b50:	sub    esp,0xc
+  890b53:	lea    eax,[ebp-0x64]
+  890b56:	push   eax
+  890b57:	call   14cf240 <strlen>
+  890b5c:	add    esp,0x10
+  890b5f:	mov    eax,eax
+  890b61:	cmp    eax,0x1
+  890b64:	jne    890ba5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x9c5>
+  890b66:	cmp    BYTE PTR [ebp-0x64],0x30
+  890b6a:	jne    890b90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x9b0>
+  890b6c:	sub    esp,0x8
+  890b6f:	sub    esp,0x2
+  890b72:	pushw  0x0
+  890b75:	mov    eax,DWORD PTR [ebp+0xc]
+  890b78:	push   eax
+  890b79:	call   efd000 <setEnablePasswordIsActive__26CConfigurationTemplateRPMBb>
+  890b7e:	add    esp,0x10
+  890b81:	jmp    890ba5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x9c5>
+  890b83:	lea    esi,[esi+0x0]
+  890b89:	lea    edi,[edi+eiz*1+0x0]
+  890b90:	sub    esp,0x8
+  890b93:	sub    esp,0x2
+  890b96:	pushw  0x1
+  890b99:	mov    eax,DWORD PTR [ebp+0xc]
+  890b9c:	push   eax
+  890b9d:	call   efd000 <setEnablePasswordIsActive__26CConfigurationTemplateRPMBb>
+  890ba2:	add    esp,0x10
+  890ba5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890baa:	lea    esi,[esi+0x0]
+  890bb0:	sub    esp,0xc
+  890bb3:	lea    eax,[ebp-0x64]
+  890bb6:	push   eax
+  890bb7:	call   14cf240 <strlen>
+  890bbc:	add    esp,0x10
+  890bbf:	mov    eax,eax
+  890bc1:	cmp    eax,0x1
+  890bc4:	jne    890c05 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa25>
+  890bc6:	cmp    BYTE PTR [ebp-0x64],0x30
+  890bca:	jne    890bf0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa10>
+  890bcc:	sub    esp,0x8
+  890bcf:	sub    esp,0x2
+  890bd2:	pushw  0x0
+  890bd5:	mov    eax,DWORD PTR [ebp+0xc]
+  890bd8:	push   eax
+  890bd9:	call   f935d0 <setDisplayAliasNames__17CDisplayAliasNameb>
+  890bde:	add    esp,0x10
+  890be1:	jmp    890c05 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa25>
+  890be3:	lea    esi,[esi+0x0]
+  890be9:	lea    edi,[edi+eiz*1+0x0]
+  890bf0:	sub    esp,0x8
+  890bf3:	sub    esp,0x2
+  890bf6:	pushw  0x1
+  890bf9:	mov    eax,DWORD PTR [ebp+0xc]
+  890bfc:	push   eax
+  890bfd:	call   f935d0 <setDisplayAliasNames__17CDisplayAliasNameb>
+  890c02:	add    esp,0x10
+  890c05:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890c0a:	lea    esi,[esi+0x0]
+  890c10:	sub    esp,0xc
+  890c13:	lea    eax,[ebp-0x64]
+  890c16:	push   eax
+  890c17:	call   14cf240 <strlen>
+  890c1c:	add    esp,0x10
+  890c1f:	mov    eax,eax
+  890c21:	cmp    eax,0x1
+  890c24:	jne    890c65 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa85>
+  890c26:	cmp    BYTE PTR [ebp-0x64],0x30
+  890c2a:	jne    890c50 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa70>
+  890c2c:	sub    esp,0x8
+  890c2f:	sub    esp,0x2
+  890c32:	pushw  0x0
+  890c35:	mov    eax,DWORD PTR [ebp+0xc]
+  890c38:	push   eax
+  890c39:	call   f94230 <setDisplayErrorCodes__18CDisplayErrorCodesb>
+  890c3e:	add    esp,0x10
+  890c41:	jmp    890c65 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xa85>
+  890c43:	lea    esi,[esi+0x0]
+  890c49:	lea    edi,[edi+eiz*1+0x0]
+  890c50:	sub    esp,0x8
+  890c53:	sub    esp,0x2
+  890c56:	pushw  0x1
+  890c59:	mov    eax,DWORD PTR [ebp+0xc]
+  890c5c:	push   eax
+  890c5d:	call   f94230 <setDisplayErrorCodes__18CDisplayErrorCodesb>
+  890c62:	add    esp,0x10
+  890c65:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890c6a:	lea    esi,[esi+0x0]
+  890c70:	sub    esp,0xc
+  890c73:	lea    eax,[ebp-0x64]
+  890c76:	push   eax
+  890c77:	call   14cf240 <strlen>
+  890c7c:	add    esp,0x10
+  890c7f:	mov    eax,eax
+  890c81:	test   eax,eax
+  890c83:	jne    890c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xab0>
+  890c85:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890c8a:	lea    esi,[esi+0x0]
+  890c90:	sub    esp,0x4
+  890c93:	lea    eax,[ebp-0x74]
+  890c96:	push   eax
+  890c97:	push   0x88e55c
+  890c9c:	lea    eax,[ebp-0x64]
+  890c9f:	push   eax
+  890ca0:	call   14d3eb0 <sscanf>
+  890ca5:	add    esp,0x10
+  890ca8:	sub    esp,0x8
+  890cab:	mov    dx,WORD PTR [ebp-0x74]
+  890caf:	mov    eax,edx
+  890cb1:	and    eax,0xffff
+  890cb6:	push   eax
+  890cb7:	mov    eax,DWORD PTR [ebp+0xc]
+  890cba:	push   eax
+  890cbb:	call   ec51e0 <setBackLightingBrightnessLevel__10CBacklightUs>
+  890cc0:	add    esp,0x10
+  890cc3:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890cc8:	nop
+  890cc9:	lea    esi,[esi+eiz*1+0x0]
+  890cd0:	sub    esp,0xc
+  890cd3:	lea    eax,[ebp-0x64]
+  890cd6:	push   eax
+  890cd7:	call   14cf240 <strlen>
+  890cdc:	add    esp,0x10
+  890cdf:	mov    eax,eax
+  890ce1:	test   eax,eax
+  890ce3:	jne    890cf0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xb10>
+  890ce5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890cea:	lea    esi,[esi+0x0]
+  890cf0:	sub    esp,0x4
+  890cf3:	lea    eax,[ebp-0x74]
+  890cf6:	push   eax
+  890cf7:	push   0x88e55c
+  890cfc:	lea    eax,[ebp-0x64]
+  890cff:	push   eax
+  890d00:	call   14d3eb0 <sscanf>
+  890d05:	add    esp,0x10
+  890d08:	sub    esp,0x8
+  890d0b:	mov    dx,WORD PTR [ebp-0x74]
+  890d0f:	mov    eax,edx
+  890d11:	and    eax,0xffff
+  890d16:	push   eax
+  890d17:	mov    eax,DWORD PTR [ebp+0xc]
+  890d1a:	push   eax
+  890d1b:	call   f9af50 <setButtonLowTallyBrightnessLevel__9CLowTallyUs>
+  890d20:	add    esp,0x10
+  890d23:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890d28:	nop
+  890d29:	lea    esi,[esi+eiz*1+0x0]
+  890d30:	mov    WORD PTR [ebp-0x68],0x1
+  890d36:	lea    esi,[esi+0x0]
+  890d39:	lea    edi,[edi+eiz*1+0x0]
+  890d40:	mov    ax,WORD PTR [ebp-0x68]
+  890d44:	cmp    ax,WORD PTR [ebp-0x6c]
+  890d48:	jbe    890d50 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xb70>
+  890d4a:	jmp    890fe0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xe00>
+  890d4f:	nop
+  890d50:	mov    WORD PTR [ebp-0x6a],0x0
+  890d56:	lea    esi,[esi+0x0]
+  890d59:	lea    edi,[edi+eiz*1+0x0]
+  890d60:	cmp    WORD PTR [ebp-0x6a],0x2
+  890d65:	jbe    890d70 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xb90>
+  890d67:	jmp    890fd0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xdf0>
+  890d6c:	lea    esi,[esi+eiz*1+0x0]
+  890d70:	cmp    WORD PTR [ebp-0x6a],0x0
+  890d75:	jne    890e00 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xc20>
+  890d7b:	sub    esp,0xc
+  890d7e:	lea    eax,[ebp-0x64]
+  890d81:	push   eax
+  890d82:	call   14cf240 <strlen>
+  890d87:	add    esp,0x10
+  890d8a:	mov    eax,eax
+  890d8c:	test   eax,eax
+  890d8e:	je     890dd0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xbf0>
+  890d90:	sub    esp,0x4
+  890d93:	lea    eax,[ebp-0x7c]
+  890d96:	push   eax
+  890d97:	push   0x88e574
+  890d9c:	lea    eax,[ebp-0x64]
+  890d9f:	push   eax
+  890da0:	call   14d3eb0 <sscanf>
+  890da5:	add    esp,0x10
+  890da8:	sub    esp,0x4
+  890dab:	mov    eax,DWORD PTR [ebp-0x7c]
+  890dae:	push   eax
+  890daf:	mov    dx,WORD PTR [ebp-0x68]
+  890db3:	mov    eax,edx
+  890db5:	and    eax,0xffff
+  890dba:	push   eax
+  890dbb:	mov    eax,DWORD PTR [ebp+0xc]
+  890dbe:	push   eax
+  890dbf:	call   ec5fd0 <setButtonType__16CConfigBaseClassUsl>
+  890dc4:	add    esp,0x10
+  890dc7:	jmp    890ded <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xc0d>
+  890dc9:	lea    esi,[esi+eiz*1+0x0]
+  890dd0:	sub    esp,0x4
+  890dd3:	push   0x0
+  890dd5:	mov    dx,WORD PTR [ebp-0x68]
+  890dd9:	mov    eax,edx
+  890ddb:	and    eax,0xffff
+  890de0:	push   eax
+  890de1:	mov    eax,DWORD PTR [ebp+0xc]
+  890de4:	push   eax
+  890de5:	call   ec5fd0 <setButtonType__16CConfigBaseClassUsl>
+  890dea:	add    esp,0x10
+  890ded:	jmp    890ed6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xcf6>
+  890df2:	lea    esi,[esi+eiz*1+0x0]
+  890df9:	lea    edi,[edi+eiz*1+0x0]
+  890e00:	cmp    WORD PTR [ebp-0x6a],0x1
+  890e05:	jne    890e70 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xc90>
+  890e07:	sub    esp,0xc
+  890e0a:	lea    eax,[ebp-0x64]
+  890e0d:	push   eax
+  890e0e:	call   14cf240 <strlen>
+  890e13:	add    esp,0x10
+  890e16:	mov    eax,eax
+  890e18:	test   eax,eax
+  890e1a:	je     890e40 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xc60>
+  890e1c:	sub    esp,0x4
+  890e1f:	lea    eax,[ebp-0x7c]
+  890e22:	push   eax
+  890e23:	push   0x88e574
+  890e28:	lea    eax,[ebp-0x64]
+  890e2b:	push   eax
+  890e2c:	call   14d3eb0 <sscanf>
+  890e31:	add    esp,0x10
+  890e34:	jmp    890e47 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xc67>
+  890e36:	lea    esi,[esi+0x0]
+  890e39:	lea    edi,[edi+eiz*1+0x0]
+  890e40:	mov    DWORD PTR [ebp-0x7c],0x0
+  890e47:	sub    esp,0x4
+  890e4a:	mov    eax,DWORD PTR [ebp-0x7c]
+  890e4d:	push   eax
+  890e4e:	mov    dx,WORD PTR [ebp-0x68]
+  890e52:	mov    eax,edx
+  890e54:	and    eax,0xffff
+  890e59:	push   eax
+  890e5a:	mov    eax,DWORD PTR [ebp+0xc]
+  890e5d:	push   eax
+  890e5e:	call   ec6870 <setButtonIndex__16CConfigBaseClassUsl>
+  890e63:	add    esp,0x10
+  890e66:	jmp    890ed6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xcf6>
+  890e68:	nop
+  890e69:	lea    esi,[esi+eiz*1+0x0]
+  890e70:	cmp    WORD PTR [ebp-0x6a],0x2
+  890e75:	jne    890ed6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xcf6>
+  890e77:	sub    esp,0xc
+  890e7a:	lea    eax,[ebp-0x64]
+  890e7d:	push   eax
+  890e7e:	call   14cf240 <strlen>
+  890e83:	add    esp,0x10
+  890e86:	mov    eax,eax
+  890e88:	test   eax,eax
+  890e8a:	je     890eb0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xcd0>
+  890e8c:	sub    esp,0x4
+  890e8f:	lea    eax,[ebp-0x7c]
+  890e92:	push   eax
+  890e93:	push   0x88e574
+  890e98:	lea    eax,[ebp-0x64]
+  890e9b:	push   eax
+  890e9c:	call   14d3eb0 <sscanf>
+  890ea1:	add    esp,0x10
+  890ea4:	jmp    890eb7 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xcd7>
+  890ea6:	lea    esi,[esi+0x0]
+  890ea9:	lea    edi,[edi+eiz*1+0x0]
+  890eb0:	mov    DWORD PTR [ebp-0x7c],0x0
+  890eb7:	sub    esp,0x4
+  890eba:	mov    eax,DWORD PTR [ebp-0x7c]
+  890ebd:	push   eax
+  890ebe:	mov    dx,WORD PTR [ebp-0x68]
+  890ec2:	mov    eax,edx
+  890ec4:	and    eax,0xffff
+  890ec9:	push   eax
+  890eca:	mov    eax,DWORD PTR [ebp+0xc]
+  890ecd:	push   eax
+  890ece:	call   ec7cc0 <setButtonArea__16CConfigBaseClassUsl>
+  890ed3:	add    esp,0x10
+  890ed6:	mov    ax,WORD PTR [ebp-0x68]
+  890eda:	cmp    ax,WORD PTR [ebp-0x6c]
+  890ede:	jb     890ef0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xd10>
+  890ee0:	cmp    WORD PTR [ebp-0x6a],0x1
+  890ee5:	jbe    890ef0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xd10>
+  890ee7:	jmp    890fc0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xde0>
+  890eec:	lea    esi,[esi+eiz*1+0x0]
+  890ef0:	sub    esp,0x4
+  890ef3:	mov    eax,DWORD PTR [ebp-0x88]
+  890ef9:	push   eax
+  890efa:	push   0x88e55f
+  890eff:	lea    eax,[ebp-0xa4]
+  890f05:	push   eax
+  890f06:	call   893660 <find__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCcUl>
+  890f0b:	add    esp,0x10
+  890f0e:	mov    DWORD PTR [ebp-0x84],eax
+  890f14:	mov    eax,DWORD PTR [ebp-0x84]
+  890f1a:	mov    DWORD PTR [ebp-0x84],eax
+  890f20:	cmp    eax,0xffffffff
+  890f23:	je     890f90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xdb0>
+  890f25:	mov    eax,DWORD PTR [ebp-0x88]
+  890f2b:	push   eax
+  890f2c:	mov    eax,DWORD PTR [ebp-0x88]
+  890f32:	mov    edx,DWORD PTR [ebp-0x84]
+  890f38:	mov    ecx,edx
+  890f3a:	sub    ecx,eax
+  890f3c:	mov    eax,ecx
+  890f3e:	push   eax
+  890f3f:	lea    eax,[ebp-0x64]
+  890f42:	push   eax
+  890f43:	lea    eax,[ebp-0xa4]
+  890f49:	push   eax
+  890f4a:	call   893160 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl>
+  890f4f:	add    esp,0x10
+  890f52:	mov    eax,DWORD PTR [ebp-0x88]
+  890f58:	mov    edx,DWORD PTR [ebp-0x84]
+  890f5e:	mov    ecx,edx
+  890f60:	sub    ecx,eax
+  890f62:	mov    eax,ecx
+  890f64:	lea    ecx,[ebp-0x64]
+  890f67:	mov    edx,ecx
+  890f69:	mov    BYTE PTR [eax+edx*1],0x0
+  890f6d:	lea    eax,[ebp-0x84]
+  890f73:	inc    DWORD PTR [eax]
+  890f75:	mov    eax,DWORD PTR [ebp-0x84]
+  890f7b:	mov    DWORD PTR [ebp-0x88],eax
+  890f81:	jmp    890fc0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xde0>
+  890f83:	lea    esi,[esi+0x0]
+  890f89:	lea    edi,[edi+eiz*1+0x0]
+  890f90:	sub    esp,0x8
+  890f93:	push   0x2
+  890f95:	lea    eax,[ebp-0xa4]
+  890f9b:	push   eax
+  890f9c:	call   893350 <_$_t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  890fa1:	add    esp,0x10
+  890fa4:	sub    esp,0x8
+  890fa7:	push   0x2
+  890fa9:	lea    eax,[ebp-0xa0]
+  890faf:	push   eax
+  890fb0:	call   fe9a00 <_$_10CIndexDest>
+  890fb5:	add    esp,0x10
+  890fb8:	mov    al,0x0
+  890fba:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  890fbf:	nop
+  890fc0:	lea    eax,[ebp-0x6a]
+  890fc3:	inc    WORD PTR [eax]
+  890fc6:	jmp    890d60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xb80>
+  890fcb:	nop
+  890fcc:	lea    esi,[esi+eiz*1+0x0]
+  890fd0:	lea    eax,[ebp-0x68]
+  890fd3:	inc    WORD PTR [eax]
+  890fd6:	jmp    890d40 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xb60>
+  890fdb:	nop
+  890fdc:	lea    esi,[esi+eiz*1+0x0]
+  890fe0:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  890fe5:	lea    esi,[esi+eiz*1+0x0]
+  890fe9:	lea    edi,[edi+eiz*1+0x0]
+  890ff0:	sub    esp,0xc
+  890ff3:	lea    eax,[ebp-0x64]
+  890ff6:	push   eax
+  890ff7:	call   14cf240 <strlen>
+  890ffc:	add    esp,0x10
+  890fff:	mov    eax,eax
+  891001:	test   eax,eax
+  891003:	jne    891010 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xe30>
+  891005:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89100a:	lea    esi,[esi+0x0]
+  891010:	sub    esp,0x8
+  891013:	lea    eax,[ebp-0x64]
+  891016:	push   eax
+  891017:	lea    eax,[ebp-0xa8]
+  89101d:	push   eax
+  89101e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891023:	add    esp,0x10
+  891026:	sub    esp,0x8
+  891029:	lea    eax,[ebp-0xa8]
+  89102f:	push   eax
+  891030:	mov    eax,DWORD PTR [ebp+0xc]
+  891033:	push   eax
+  891034:	call   f9e850 <setDefaultDestinationPageName__9CPageSetsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891039:	add    esp,0x10
+  89103c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891041:	jmp    891050 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xe70>
+  891043:	nop
+  891044:	nop
+  891045:	nop
+  891046:	nop
+  891047:	nop
+  891048:	nop
+  891049:	nop
+  89104a:	nop
+  89104b:	nop
+  89104c:	nop
+  89104d:	nop
+  89104e:	nop
+  89104f:	nop
+  891050:	sub    esp,0xc
+  891053:	lea    eax,[ebp-0x64]
+  891056:	push   eax
+  891057:	call   14cf240 <strlen>
+  89105c:	add    esp,0x10
+  89105f:	mov    eax,eax
+  891061:	test   eax,eax
+  891063:	jne    891070 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xe90>
+  891065:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89106a:	lea    esi,[esi+0x0]
+  891070:	sub    esp,0x4
+  891073:	lea    eax,[ebp-0x70]
+  891076:	push   eax
+  891077:	push   0x88e56b
+  89107c:	lea    eax,[ebp-0x64]
+  89107f:	push   eax
+  891080:	call   14d3eb0 <sscanf>
+  891085:	add    esp,0x10
+  891088:	sub    esp,0x8
+  89108b:	mov    eax,DWORD PTR [ebp-0x70]
+  89108e:	push   eax
+  89108f:	lea    eax,[ebp-0xb4]
+  891095:	push   eax
+  891096:	call   105e070 <__9Bitset_32Ul>
+  89109b:	add    esp,0x10
+  89109e:	mov    eax,eax
+  8910a0:	sub    esp,0x8
+  8910a3:	lea    eax,[ebp-0xb4]
+  8910a9:	push   eax
+  8910aa:	lea    eax,[ebp-0xc0]
+  8910b0:	push   eax
+  8910b1:	call   105df50 <__9Bitset_32RC9Bitset_32>
+  8910b6:	add    esp,0x10
+  8910b9:	sub    esp,0x8
+  8910bc:	lea    eax,[ebp-0xc0]
+  8910c2:	push   eax
+  8910c3:	mov    eax,DWORD PTR [ebp+0xc]
+  8910c6:	push   eax
+  8910c7:	call   f916d0 <setDefaultTallyLevel__18CDefaultTallyLevelG9Bitset_32>
+  8910cc:	add    esp,0x10
+  8910cf:	sub    esp,0x8
+  8910d2:	push   0x2
+  8910d4:	lea    eax,[ebp-0xb4]
+  8910da:	push   eax
+  8910db:	call   105df10 <_$_9Bitset_32>
+  8910e0:	add    esp,0x10
+  8910e3:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8910e8:	nop
+  8910e9:	lea    esi,[esi+eiz*1+0x0]
+  8910f0:	sub    esp,0xc
+  8910f3:	lea    eax,[ebp-0x64]
+  8910f6:	push   eax
+  8910f7:	call   14cf240 <strlen>
+  8910fc:	add    esp,0x10
+  8910ff:	mov    eax,eax
+  891101:	test   eax,eax
+  891103:	jne    891110 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xf30>
+  891105:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89110a:	lea    esi,[esi+0x0]
+  891110:	sub    esp,0x4
+  891113:	lea    eax,[ebp-0x74]
+  891116:	push   eax
+  891117:	push   0x88e55c
+  89111c:	lea    eax,[ebp-0x64]
+  89111f:	push   eax
+  891120:	call   14d3eb0 <sscanf>
+  891125:	add    esp,0x10
+  891128:	sub    esp,0x8
+  89112b:	mov    eax,DWORD PTR [ebp-0x74]
+  89112e:	push   eax
+  89112f:	mov    eax,DWORD PTR [ebp+0xc]
+  891132:	push   eax
+  891133:	call   fbee10 <setDestinationModeTimeInValue__18CSrc_DstModeTimeInUl>
+  891138:	add    esp,0x10
+  89113b:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891140:	sub    esp,0xc
+  891143:	lea    eax,[ebp-0x64]
+  891146:	push   eax
+  891147:	call   14cf240 <strlen>
+  89114c:	add    esp,0x10
+  89114f:	mov    eax,eax
+  891151:	test   eax,eax
+  891153:	jne    891160 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xf80>
+  891155:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89115a:	lea    esi,[esi+0x0]
+  891160:	sub    esp,0x4
+  891163:	lea    eax,[ebp-0x74]
+  891166:	push   eax
+  891167:	push   0x88e55c
+  89116c:	lea    eax,[ebp-0x64]
+  89116f:	push   eax
+  891170:	call   14d3eb0 <sscanf>
+  891175:	add    esp,0x10
+  891178:	sub    esp,0x8
+  89117b:	mov    dx,WORD PTR [ebp-0x74]
+  89117f:	mov    eax,edx
+  891181:	and    eax,0xffff
+  891186:	push   eax
+  891187:	mov    eax,DWORD PTR [ebp+0xc]
+  89118a:	push   eax
+  89118b:	call   f93be0 <setDisplayBrightnessLevel__18CDisplayBrightnessUs>
+  891190:	add    esp,0x10
+  891193:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891198:	nop
+  891199:	lea    esi,[esi+eiz*1+0x0]
+  8911a0:	sub    esp,0xc
+  8911a3:	lea    eax,[ebp-0x64]
+  8911a6:	push   eax
+  8911a7:	call   14cf240 <strlen>
+  8911ac:	add    esp,0x10
+  8911af:	mov    eax,eax
+  8911b1:	test   eax,eax
+  8911b3:	jne    8911c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0xfe0>
+  8911b5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8911ba:	lea    esi,[esi+0x0]
+  8911c0:	sub    esp,0x4
+  8911c3:	lea    eax,[ebp-0x74]
+  8911c6:	push   eax
+  8911c7:	push   0x88e55c
+  8911cc:	lea    eax,[ebp-0x64]
+  8911cf:	push   eax
+  8911d0:	call   14d3eb0 <sscanf>
+  8911d5:	add    esp,0x10
+  8911d8:	sub    esp,0x8
+  8911db:	mov    eax,DWORD PTR [ebp-0x74]
+  8911de:	push   eax
+  8911df:	mov    eax,DWORD PTR [ebp+0xc]
+  8911e2:	push   eax
+  8911e3:	call   fa5080 <setDisplayMessagesIn10thOfSeconds__11CPnlDisplayUl>
+  8911e8:	add    esp,0x10
+  8911eb:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8911f0:	sub    esp,0xc
+  8911f3:	lea    eax,[ebp-0x64]
+  8911f6:	push   eax
+  8911f7:	call   14cf240 <strlen>
+  8911fc:	add    esp,0x10
+  8911ff:	mov    eax,eax
+  891201:	test   eax,eax
+  891203:	jne    891210 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1030>
+  891205:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89120a:	lea    esi,[esi+0x0]
+  891210:	sub    esp,0x4
+  891213:	lea    eax,[ebp-0x70]
+  891216:	push   eax
+  891217:	push   0x88e56b
+  89121c:	lea    eax,[ebp-0x64]
+  89121f:	push   eax
+  891220:	call   14d3eb0 <sscanf>
+  891225:	add    esp,0x10
+  891228:	sub    esp,0x8
+  89122b:	mov    eax,DWORD PTR [ebp-0x70]
+  89122e:	push   eax
+  89122f:	mov    eax,DWORD PTR [ebp+0xc]
+  891232:	push   eax
+  891233:	call   f90080 <setDefaultDstArea__11CDefaultDstUl>
+  891238:	add    esp,0x10
+  89123b:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891240:	sub    esp,0xc
+  891243:	lea    eax,[ebp-0x64]
+  891246:	push   eax
+  891247:	call   14cf240 <strlen>
+  89124c:	add    esp,0x10
+  89124f:	mov    eax,eax
+  891251:	test   eax,eax
+  891253:	jne    891260 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1080>
+  891255:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89125a:	lea    esi,[esi+0x0]
+  891260:	sub    esp,0x4
+  891263:	lea    eax,[ebp-0x74]
+  891266:	push   eax
+  891267:	push   0x88e55c
+  89126c:	lea    eax,[ebp-0x64]
+  89126f:	push   eax
+  891270:	call   14d3eb0 <sscanf>
+  891275:	add    esp,0x10
+  891278:	sub    esp,0x8
+  89127b:	mov    eax,DWORD PTR [ebp-0x74]
+  89127e:	push   eax
+  89127f:	mov    eax,DWORD PTR [ebp+0xc]
+  891282:	push   eax
+  891283:	call   fbed00 <setSourceModeTimeInValue__18CSrc_DstModeTimeInUl>
+  891288:	add    esp,0x10
+  89128b:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891290:	sub    esp,0xc
+  891293:	lea    eax,[ebp-0x64]
+  891296:	push   eax
+  891297:	call   14cf240 <strlen>
+  89129c:	add    esp,0x10
+  89129f:	mov    eax,eax
+  8912a1:	test   eax,eax
+  8912a3:	jne    8912b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x10d0>
+  8912a5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8912aa:	lea    esi,[esi+0x0]
+  8912b0:	lea    eax,[ebp-0x108]
+  8912b6:	sub    esp,0x8
+  8912b9:	mov    edx,DWORD PTR [ebp+0xc]
+  8912bc:	push   edx
+  8912bd:	push   eax
+  8912be:	call   f97a40 <getKeypadSet_1__11CKeypadSet1>
+  8912c3:	add    esp,0xc
+  8912c6:	sub    esp,0x8
+  8912c9:	lea    eax,[ebp-0x64]
+  8912cc:	push   eax
+  8912cd:	lea    eax,[ebp-0xa8]
+  8912d3:	push   eax
+  8912d4:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8912d9:	add    esp,0x10
+  8912dc:	sub    esp,0x8
+  8912df:	lea    eax,[ebp-0xa8]
+  8912e5:	push   eax
+  8912e6:	lea    eax,[ebp-0x108]
+  8912ec:	push   eax
+  8912ed:	call   e828c0 <setName__10CKeypadSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8912f2:	add    esp,0x10
+  8912f5:	sub    esp,0x8
+  8912f8:	lea    eax,[ebp-0x108]
+  8912fe:	push   eax
+  8912ff:	lea    eax,[ebp-0x150]
+  891305:	push   eax
+  891306:	call   e825d0 <__10CKeypadSetRC10CKeypadSet>
+  89130b:	add    esp,0x10
+  89130e:	sub    esp,0x8
+  891311:	lea    eax,[ebp-0x150]
+  891317:	push   eax
+  891318:	mov    eax,DWORD PTR [ebp+0xc]
+  89131b:	push   eax
+  89131c:	call   f97a80 <setKeypadSet_1__11CKeypadSet1G10CKeypadSet>
+  891321:	add    esp,0x10
+  891324:	sub    esp,0x8
+  891327:	push   0x2
+  891329:	lea    eax,[ebp-0x108]
+  89132f:	push   eax
+  891330:	call   e82560 <_$_10CKeypadSet>
+  891335:	add    esp,0x10
+  891338:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89133d:	lea    esi,[esi+0x0]
+  891340:	sub    esp,0xc
+  891343:	lea    eax,[ebp-0x64]
+  891346:	push   eax
+  891347:	call   14cf240 <strlen>
+  89134c:	add    esp,0x10
+  89134f:	mov    eax,eax
+  891351:	test   eax,eax
+  891353:	jne    891360 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1180>
+  891355:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89135a:	lea    esi,[esi+0x0]
+  891360:	lea    eax,[ebp-0x150]
+  891366:	sub    esp,0x8
+  891369:	mov    edx,DWORD PTR [ebp+0xc]
+  89136c:	push   edx
+  89136d:	push   eax
+  89136e:	call   f98700 <getKeypadSet_2__11CKeypadSet2>
+  891373:	add    esp,0xc
+  891376:	sub    esp,0x8
+  891379:	lea    eax,[ebp-0x64]
+  89137c:	push   eax
+  89137d:	lea    eax,[ebp-0xa8]
+  891383:	push   eax
+  891384:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891389:	add    esp,0x10
+  89138c:	sub    esp,0x8
+  89138f:	lea    eax,[ebp-0xa8]
+  891395:	push   eax
+  891396:	lea    eax,[ebp-0x150]
+  89139c:	push   eax
+  89139d:	call   e828c0 <setName__10CKeypadSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8913a2:	add    esp,0x10
+  8913a5:	sub    esp,0x8
+  8913a8:	lea    eax,[ebp-0x150]
+  8913ae:	push   eax
+  8913af:	lea    eax,[ebp-0x108]
+  8913b5:	push   eax
+  8913b6:	call   e825d0 <__10CKeypadSetRC10CKeypadSet>
+  8913bb:	add    esp,0x10
+  8913be:	sub    esp,0x8
+  8913c1:	lea    eax,[ebp-0x108]
+  8913c7:	push   eax
+  8913c8:	mov    eax,DWORD PTR [ebp+0xc]
+  8913cb:	push   eax
+  8913cc:	call   f98740 <setKeypadSet_2__11CKeypadSet2G10CKeypadSet>
+  8913d1:	add    esp,0x10
+  8913d4:	sub    esp,0x8
+  8913d7:	push   0x2
+  8913d9:	lea    eax,[ebp-0x150]
+  8913df:	push   eax
+  8913e0:	call   e82560 <_$_10CKeypadSet>
+  8913e5:	add    esp,0x10
+  8913e8:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8913ed:	lea    esi,[esi+0x0]
+  8913f0:	sub    esp,0xc
+  8913f3:	lea    eax,[ebp-0x64]
+  8913f6:	push   eax
+  8913f7:	call   14cf240 <strlen>
+  8913fc:	add    esp,0x10
+  8913ff:	mov    eax,eax
+  891401:	test   eax,eax
+  891403:	jne    891410 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1230>
+  891405:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89140a:	lea    esi,[esi+0x0]
+  891410:	sub    esp,0x8
+  891413:	lea    eax,[ebp-0x64]
+  891416:	push   eax
+  891417:	lea    eax,[ebp-0xa8]
+  89141d:	push   eax
+  89141e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891423:	add    esp,0x10
+  891426:	sub    esp,0x8
+  891429:	lea    eax,[ebp-0xa8]
+  89142f:	push   eax
+  891430:	mov    eax,DWORD PTR [ebp+0xc]
+  891433:	push   eax
+  891434:	call   faa4f0 <setLevelExclusionSetName__19CPnlLvlExclusionSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891439:	add    esp,0x10
+  89143c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891441:	jmp    891450 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1270>
+  891443:	nop
+  891444:	nop
+  891445:	nop
+  891446:	nop
+  891447:	nop
+  891448:	nop
+  891449:	nop
+  89144a:	nop
+  89144b:	nop
+  89144c:	nop
+  89144d:	nop
+  89144e:	nop
+  89144f:	nop
+  891450:	sub    esp,0xc
+  891453:	lea    eax,[ebp-0x64]
+  891456:	push   eax
+  891457:	call   14cf240 <strlen>
+  89145c:	add    esp,0x10
+  89145f:	mov    eax,eax
+  891461:	test   eax,eax
+  891463:	jne    891470 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1290>
+  891465:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89146a:	lea    esi,[esi+0x0]
+  891470:	sub    esp,0x8
+  891473:	lea    eax,[ebp-0x64]
+  891476:	push   eax
+  891477:	lea    eax,[ebp-0xa8]
+  89147d:	push   eax
+  89147e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891483:	add    esp,0x10
+  891486:	sub    esp,0x8
+  891489:	lea    eax,[ebp-0xa8]
+  89148f:	push   eax
+  891490:	mov    eax,DWORD PTR [ebp+0xc]
+  891493:	push   eax
+  891494:	call   fb4260 <setSalvoExclusionSetName__19CPnlSvoExclusionSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891499:	add    esp,0x10
+  89149c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8914a1:	jmp    8914b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x12d0>
+  8914a3:	nop
+  8914a4:	nop
+  8914a5:	nop
+  8914a6:	nop
+  8914a7:	nop
+  8914a8:	nop
+  8914a9:	nop
+  8914aa:	nop
+  8914ab:	nop
+  8914ac:	nop
+  8914ad:	nop
+  8914ae:	nop
+  8914af:	nop
+  8914b0:	sub    esp,0xc
+  8914b3:	lea    eax,[ebp-0x64]
+  8914b6:	push   eax
+  8914b7:	call   14cf240 <strlen>
+  8914bc:	add    esp,0x10
+  8914bf:	mov    eax,eax
+  8914c1:	test   eax,eax
+  8914c3:	jne    8914d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x12f0>
+  8914c5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8914ca:	lea    esi,[esi+0x0]
+  8914d0:	sub    esp,0x8
+  8914d3:	lea    eax,[ebp-0x64]
+  8914d6:	push   eax
+  8914d7:	lea    eax,[ebp-0xa8]
+  8914dd:	push   eax
+  8914de:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8914e3:	add    esp,0x10
+  8914e6:	sub    esp,0x8
+  8914e9:	lea    eax,[ebp-0xa8]
+  8914ef:	push   eax
+  8914f0:	mov    eax,DWORD PTR [ebp+0xc]
+  8914f3:	push   eax
+  8914f4:	call   fa58d0 <setDestinationExclusionSetName__19CPnlDstExclusionSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8914f9:	add    esp,0x10
+  8914fc:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891501:	jmp    891510 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1330>
+  891503:	nop
+  891504:	nop
+  891505:	nop
+  891506:	nop
+  891507:	nop
+  891508:	nop
+  891509:	nop
+  89150a:	nop
+  89150b:	nop
+  89150c:	nop
+  89150d:	nop
+  89150e:	nop
+  89150f:	nop
+  891510:	sub    esp,0xc
+  891513:	lea    eax,[ebp-0x64]
+  891516:	push   eax
+  891517:	call   14cf240 <strlen>
+  89151c:	add    esp,0x10
+  89151f:	mov    eax,eax
+  891521:	test   eax,eax
+  891523:	jne    891530 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1350>
+  891525:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89152a:	lea    esi,[esi+0x0]
+  891530:	sub    esp,0x8
+  891533:	lea    eax,[ebp-0x64]
+  891536:	push   eax
+  891537:	lea    eax,[ebp-0xa8]
+  89153d:	push   eax
+  89153e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891543:	add    esp,0x10
+  891546:	sub    esp,0x8
+  891549:	lea    eax,[ebp-0xa8]
+  89154f:	push   eax
+  891550:	mov    eax,DWORD PTR [ebp+0xc]
+  891553:	push   eax
+  891554:	call   fa3e50 <setAreaExclusionSetName__20CPnlAreaExclusionSetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891559:	add    esp,0x10
+  89155c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891561:	jmp    891570 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1390>
+  891563:	nop
+  891564:	nop
+  891565:	nop
+  891566:	nop
+  891567:	nop
+  891568:	nop
+  891569:	nop
+  89156a:	nop
+  89156b:	nop
+  89156c:	nop
+  89156d:	nop
+  89156e:	nop
+  89156f:	nop
+  891570:	sub    esp,0xc
+  891573:	lea    eax,[ebp-0x64]
+  891576:	push   eax
+  891577:	call   14cf240 <strlen>
+  89157c:	add    esp,0x10
+  89157f:	mov    eax,eax
+  891581:	test   eax,eax
+  891583:	jne    891590 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x13b0>
+  891585:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89158a:	lea    esi,[esi+0x0]
+  891590:	sub    esp,0x8
+  891593:	lea    eax,[ebp-0x64]
+  891596:	push   eax
+  891597:	lea    eax,[ebp-0xa8]
+  89159d:	push   eax
+  89159e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8915a3:	add    esp,0x10
+  8915a6:	sub    esp,0x8
+  8915a9:	lea    eax,[ebp-0xa8]
+  8915af:	push   eax
+  8915b0:	mov    eax,DWORD PTR [ebp+0xc]
+  8915b3:	push   eax
+  8915b4:	call   f9df70 <setDestinationPageSetName__9CPageSetsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8915b9:	add    esp,0x10
+  8915bc:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8915c1:	jmp    8915d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x13f0>
+  8915c3:	nop
+  8915c4:	nop
+  8915c5:	nop
+  8915c6:	nop
+  8915c7:	nop
+  8915c8:	nop
+  8915c9:	nop
+  8915ca:	nop
+  8915cb:	nop
+  8915cc:	nop
+  8915cd:	nop
+  8915ce:	nop
+  8915cf:	nop
+  8915d0:	sub    esp,0xc
+  8915d3:	lea    eax,[ebp-0x64]
+  8915d6:	push   eax
+  8915d7:	call   14cf240 <strlen>
+  8915dc:	add    esp,0x10
+  8915df:	mov    eax,eax
+  8915e1:	test   eax,eax
+  8915e3:	jne    8915f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1410>
+  8915e5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8915ea:	lea    esi,[esi+0x0]
+  8915f0:	sub    esp,0x8
+  8915f3:	lea    eax,[ebp-0x64]
+  8915f6:	push   eax
+  8915f7:	lea    eax,[ebp-0xa8]
+  8915fd:	push   eax
+  8915fe:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891603:	add    esp,0x10
+  891606:	sub    esp,0x8
+  891609:	lea    eax,[ebp-0xa8]
+  89160f:	push   eax
+  891610:	mov    eax,DWORD PTR [ebp+0xc]
+  891613:	push   eax
+  891614:	call   f9dec0 <setSalvoPageSetName__9CPageSetsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891619:	add    esp,0x10
+  89161c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891621:	jmp    891630 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1450>
+  891623:	nop
+  891624:	nop
+  891625:	nop
+  891626:	nop
+  891627:	nop
+  891628:	nop
+  891629:	nop
+  89162a:	nop
+  89162b:	nop
+  89162c:	nop
+  89162d:	nop
+  89162e:	nop
+  89162f:	nop
+  891630:	sub    esp,0xc
+  891633:	lea    eax,[ebp-0x64]
+  891636:	push   eax
+  891637:	call   14cf240 <strlen>
+  89163c:	add    esp,0x10
+  89163f:	mov    eax,eax
+  891641:	test   eax,eax
+  891643:	jne    891650 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1470>
+  891645:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89164a:	lea    esi,[esi+0x0]
+  891650:	sub    esp,0x8
+  891653:	lea    eax,[ebp-0x64]
+  891656:	push   eax
+  891657:	lea    eax,[ebp-0xa8]
+  89165d:	push   eax
+  89165e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  891663:	add    esp,0x10
+  891666:	sub    esp,0x8
+  891669:	lea    eax,[ebp-0xa8]
+  89166f:	push   eax
+  891670:	mov    eax,DWORD PTR [ebp+0xc]
+  891673:	push   eax
+  891674:	call   f9de50 <setSourcePageSetName__9CPageSetsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  891679:	add    esp,0x10
+  89167c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891681:	jmp    891690 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x14b0>
+  891683:	nop
+  891684:	nop
+  891685:	nop
+  891686:	nop
+  891687:	nop
+  891688:	nop
+  891689:	nop
+  89168a:	nop
+  89168b:	nop
+  89168c:	nop
+  89168d:	nop
+  89168e:	nop
+  89168f:	nop
+  891690:	sub    esp,0xc
+  891693:	lea    eax,[ebp-0x64]
+  891696:	push   eax
+  891697:	call   14cf240 <strlen>
+  89169c:	add    esp,0x10
+  89169f:	mov    eax,eax
+  8916a1:	cmp    eax,0x1
+  8916a4:	jne    8916e5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1505>
+  8916a6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8916aa:	jne    8916d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x14f0>
+  8916ac:	sub    esp,0x8
+  8916af:	sub    esp,0x2
+  8916b2:	pushw  0x0
+  8916b5:	mov    eax,DWORD PTR [ebp+0xc]
+  8916b8:	push   eax
+  8916b9:	call   ec4b40 <setAutoTallyStatus__10CAutoTallyb>
+  8916be:	add    esp,0x10
+  8916c1:	jmp    8916e5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1505>
+  8916c3:	lea    esi,[esi+0x0]
+  8916c9:	lea    edi,[edi+eiz*1+0x0]
+  8916d0:	sub    esp,0x8
+  8916d3:	sub    esp,0x2
+  8916d6:	pushw  0x1
+  8916d9:	mov    eax,DWORD PTR [ebp+0xc]
+  8916dc:	push   eax
+  8916dd:	call   ec4b40 <setAutoTallyStatus__10CAutoTallyb>
+  8916e2:	add    esp,0x10
+  8916e5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8916ea:	lea    esi,[esi+0x0]
+  8916f0:	sub    esp,0xc
+  8916f3:	lea    eax,[ebp-0x64]
+  8916f6:	push   eax
+  8916f7:	call   14cf240 <strlen>
+  8916fc:	add    esp,0x10
+  8916ff:	mov    eax,eax
+  891701:	cmp    eax,0x1
+  891704:	jne    891745 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1565>
+  891706:	cmp    BYTE PTR [ebp-0x64],0x30
+  89170a:	jne    891730 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1550>
+  89170c:	sub    esp,0x8
+  89170f:	sub    esp,0x2
+  891712:	pushw  0x0
+  891715:	mov    eax,DWORD PTR [ebp+0xc]
+  891718:	push   eax
+  891719:	call   fa9d00 <setSoftLockIsActive__15CPnlLockProtectb>
+  89171e:	add    esp,0x10
+  891721:	jmp    891745 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1565>
+  891723:	lea    esi,[esi+0x0]
+  891729:	lea    edi,[edi+eiz*1+0x0]
+  891730:	sub    esp,0x8
+  891733:	sub    esp,0x2
+  891736:	pushw  0x1
+  891739:	mov    eax,DWORD PTR [ebp+0xc]
+  89173c:	push   eax
+  89173d:	call   fa9d00 <setSoftLockIsActive__15CPnlLockProtectb>
+  891742:	add    esp,0x10
+  891745:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89174a:	lea    esi,[esi+0x0]
+  891750:	sub    esp,0xc
+  891753:	lea    eax,[ebp-0x64]
+  891756:	push   eax
+  891757:	call   14cf240 <strlen>
+  89175c:	add    esp,0x10
+  89175f:	mov    eax,eax
+  891761:	cmp    eax,0x1
+  891764:	jne    8917a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x15c5>
+  891766:	cmp    BYTE PTR [ebp-0x64],0x30
+  89176a:	jne    891790 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x15b0>
+  89176c:	sub    esp,0x8
+  89176f:	sub    esp,0x2
+  891772:	pushw  0x0
+  891775:	mov    eax,DWORD PTR [ebp+0xc]
+  891778:	push   eax
+  891779:	call   fa9c60 <setHardLockIsActive__15CPnlLockProtectb>
+  89177e:	add    esp,0x10
+  891781:	jmp    8917a5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x15c5>
+  891783:	lea    esi,[esi+0x0]
+  891789:	lea    edi,[edi+eiz*1+0x0]
+  891790:	sub    esp,0x8
+  891793:	sub    esp,0x2
+  891796:	pushw  0x1
+  891799:	mov    eax,DWORD PTR [ebp+0xc]
+  89179c:	push   eax
+  89179d:	call   fa9c60 <setHardLockIsActive__15CPnlLockProtectb>
+  8917a2:	add    esp,0x10
+  8917a5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8917aa:	lea    esi,[esi+0x0]
+  8917b0:	sub    esp,0xc
+  8917b3:	lea    eax,[ebp-0x64]
+  8917b6:	push   eax
+  8917b7:	call   14cf240 <strlen>
+  8917bc:	add    esp,0x10
+  8917bf:	mov    eax,eax
+  8917c1:	cmp    eax,0x1
+  8917c4:	jne    891805 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1625>
+  8917c6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8917ca:	jne    8917f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1610>
+  8917cc:	sub    esp,0x8
+  8917cf:	sub    esp,0x2
+  8917d2:	pushw  0x0
+  8917d5:	mov    eax,DWORD PTR [ebp+0xc]
+  8917d8:	push   eax
+  8917d9:	call   fa9bc0 <setProtectIsActive__15CPnlLockProtectb>
+  8917de:	add    esp,0x10
+  8917e1:	jmp    891805 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1625>
+  8917e3:	lea    esi,[esi+0x0]
+  8917e9:	lea    edi,[edi+eiz*1+0x0]
+  8917f0:	sub    esp,0x8
+  8917f3:	sub    esp,0x2
+  8917f6:	pushw  0x1
+  8917f9:	mov    eax,DWORD PTR [ebp+0xc]
+  8917fc:	push   eax
+  8917fd:	call   fa9bc0 <setProtectIsActive__15CPnlLockProtectb>
+  891802:	add    esp,0x10
+  891805:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89180a:	lea    esi,[esi+0x0]
+  891810:	sub    esp,0xc
+  891813:	lea    eax,[ebp-0x64]
+  891816:	push   eax
+  891817:	call   14cf240 <strlen>
+  89181c:	add    esp,0x10
+  89181f:	mov    eax,eax
+  891821:	cmp    eax,0x1
+  891824:	jne    891865 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1685>
+  891826:	cmp    BYTE PTR [ebp-0x64],0x30
+  89182a:	jne    891850 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1670>
+  89182c:	sub    esp,0x8
+  89182f:	sub    esp,0x2
+  891832:	pushw  0x0
+  891835:	mov    eax,DWORD PTR [ebp+0xc]
+  891838:	push   eax
+  891839:	call   f95c50 <setForceUnlockIsActive__12CForceUnlockb>
+  89183e:	add    esp,0x10
+  891841:	jmp    891865 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1685>
+  891843:	lea    esi,[esi+0x0]
+  891849:	lea    edi,[edi+eiz*1+0x0]
+  891850:	sub    esp,0x8
+  891853:	sub    esp,0x2
+  891856:	pushw  0x1
+  891859:	mov    eax,DWORD PTR [ebp+0xc]
+  89185c:	push   eax
+  89185d:	call   f95c50 <setForceUnlockIsActive__12CForceUnlockb>
+  891862:	add    esp,0x10
+  891865:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89186a:	lea    esi,[esi+0x0]
+  891870:	sub    esp,0xc
+  891873:	lea    eax,[ebp-0x64]
+  891876:	push   eax
+  891877:	call   14cf240 <strlen>
+  89187c:	add    esp,0x10
+  89187f:	mov    eax,eax
+  891881:	cmp    eax,0x1
+  891884:	jne    8918c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x16e5>
+  891886:	cmp    BYTE PTR [ebp-0x64],0x30
+  89188a:	jne    8918b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x16d0>
+  89188c:	sub    esp,0x8
+  89188f:	sub    esp,0x2
+  891892:	pushw  0x0
+  891895:	mov    eax,DWORD PTR [ebp+0xc]
+  891898:	push   eax
+  891899:	call   f9a920 <setLockProtectOverrideIsActive__13CLockOverrideb>
+  89189e:	add    esp,0x10
+  8918a1:	jmp    8918c5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x16e5>
+  8918a3:	lea    esi,[esi+0x0]
+  8918a9:	lea    edi,[edi+eiz*1+0x0]
+  8918b0:	sub    esp,0x8
+  8918b3:	sub    esp,0x2
+  8918b6:	pushw  0x1
+  8918b9:	mov    eax,DWORD PTR [ebp+0xc]
+  8918bc:	push   eax
+  8918bd:	call   f9a920 <setLockProtectOverrideIsActive__13CLockOverrideb>
+  8918c2:	add    esp,0x10
+  8918c5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8918ca:	lea    esi,[esi+0x0]
+  8918d0:	sub    esp,0xc
+  8918d3:	lea    eax,[ebp-0x64]
+  8918d6:	push   eax
+  8918d7:	call   14cf240 <strlen>
+  8918dc:	add    esp,0x10
+  8918df:	mov    eax,eax
+  8918e1:	test   eax,eax
+  8918e3:	jne    8918f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1710>
+  8918e5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8918ea:	lea    esi,[esi+0x0]
+  8918f0:	sub    esp,0x4
+  8918f3:	lea    eax,[ebp-0x7c]
+  8918f6:	push   eax
+  8918f7:	push   0x88e574
+  8918fc:	lea    eax,[ebp-0x64]
+  8918ff:	push   eax
+  891900:	call   14d3eb0 <sscanf>
+  891905:	add    esp,0x10
+  891908:	sub    esp,0x8
+  89190b:	mov    eax,DWORD PTR [ebp-0x7c]
+  89190e:	push   eax
+  89190f:	lea    eax,[ebp-0xa0]
+  891915:	push   eax
+  891916:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  89191b:	add    esp,0x10
+  89191e:	sub    esp,0x8
+  891921:	lea    eax,[ebp-0xa0]
+  891927:	push   eax
+  891928:	lea    eax,[ebp-0x150]
+  89192e:	push   eax
+  89192f:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891934:	add    esp,0x10
+  891937:	sub    esp,0x4
+  89193a:	lea    eax,[ebp-0x150]
+  891940:	push   eax
+  891941:	push   0x0
+  891943:	mov    eax,DWORD PTR [ebp+0xc]
+  891946:	push   eax
+  891947:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  89194c:	add    esp,0x10
+  89194f:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891954:	lea    esi,[esi+0x0]
+  89195a:	lea    edi,[edi+0x0]
+  891960:	sub    esp,0xc
+  891963:	lea    eax,[ebp-0x64]
+  891966:	push   eax
+  891967:	call   14cf240 <strlen>
+  89196c:	add    esp,0x10
+  89196f:	mov    eax,eax
+  891971:	test   eax,eax
+  891973:	jne    891980 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x17a0>
+  891975:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89197a:	lea    esi,[esi+0x0]
+  891980:	sub    esp,0x4
+  891983:	lea    eax,[ebp-0x7c]
+  891986:	push   eax
+  891987:	push   0x88e574
+  89198c:	lea    eax,[ebp-0x64]
+  89198f:	push   eax
+  891990:	call   14d3eb0 <sscanf>
+  891995:	add    esp,0x10
+  891998:	sub    esp,0x8
+  89199b:	mov    eax,DWORD PTR [ebp-0x7c]
+  89199e:	push   eax
+  89199f:	lea    eax,[ebp-0xa0]
+  8919a5:	push   eax
+  8919a6:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  8919ab:	add    esp,0x10
+  8919ae:	sub    esp,0x8
+  8919b1:	lea    eax,[ebp-0xa0]
+  8919b7:	push   eax
+  8919b8:	lea    eax,[ebp-0x150]
+  8919be:	push   eax
+  8919bf:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  8919c4:	add    esp,0x10
+  8919c7:	sub    esp,0x4
+  8919ca:	lea    eax,[ebp-0x150]
+  8919d0:	push   eax
+  8919d1:	push   0x1
+  8919d3:	mov    eax,DWORD PTR [ebp+0xc]
+  8919d6:	push   eax
+  8919d7:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  8919dc:	add    esp,0x10
+  8919df:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8919e4:	lea    esi,[esi+0x0]
+  8919ea:	lea    edi,[edi+0x0]
+  8919f0:	sub    esp,0xc
+  8919f3:	lea    eax,[ebp-0x64]
+  8919f6:	push   eax
+  8919f7:	call   14cf240 <strlen>
+  8919fc:	add    esp,0x10
+  8919ff:	mov    eax,eax
+  891a01:	test   eax,eax
+  891a03:	jne    891a10 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1830>
+  891a05:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891a0a:	lea    esi,[esi+0x0]
+  891a10:	sub    esp,0x4
+  891a13:	lea    eax,[ebp-0x7c]
+  891a16:	push   eax
+  891a17:	push   0x88e574
+  891a1c:	lea    eax,[ebp-0x64]
+  891a1f:	push   eax
+  891a20:	call   14d3eb0 <sscanf>
+  891a25:	add    esp,0x10
+  891a28:	sub    esp,0x8
+  891a2b:	mov    eax,DWORD PTR [ebp-0x7c]
+  891a2e:	push   eax
+  891a2f:	lea    eax,[ebp-0xa0]
+  891a35:	push   eax
+  891a36:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891a3b:	add    esp,0x10
+  891a3e:	sub    esp,0x8
+  891a41:	lea    eax,[ebp-0xa0]
+  891a47:	push   eax
+  891a48:	lea    eax,[ebp-0x150]
+  891a4e:	push   eax
+  891a4f:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891a54:	add    esp,0x10
+  891a57:	sub    esp,0x4
+  891a5a:	lea    eax,[ebp-0x150]
+  891a60:	push   eax
+  891a61:	push   0x2
+  891a63:	mov    eax,DWORD PTR [ebp+0xc]
+  891a66:	push   eax
+  891a67:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891a6c:	add    esp,0x10
+  891a6f:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891a74:	lea    esi,[esi+0x0]
+  891a7a:	lea    edi,[edi+0x0]
+  891a80:	sub    esp,0xc
+  891a83:	lea    eax,[ebp-0x64]
+  891a86:	push   eax
+  891a87:	call   14cf240 <strlen>
+  891a8c:	add    esp,0x10
+  891a8f:	mov    eax,eax
+  891a91:	test   eax,eax
+  891a93:	jne    891aa0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x18c0>
+  891a95:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891a9a:	lea    esi,[esi+0x0]
+  891aa0:	sub    esp,0x4
+  891aa3:	lea    eax,[ebp-0x7c]
+  891aa6:	push   eax
+  891aa7:	push   0x88e574
+  891aac:	lea    eax,[ebp-0x64]
+  891aaf:	push   eax
+  891ab0:	call   14d3eb0 <sscanf>
+  891ab5:	add    esp,0x10
+  891ab8:	sub    esp,0x8
+  891abb:	mov    eax,DWORD PTR [ebp-0x7c]
+  891abe:	push   eax
+  891abf:	lea    eax,[ebp-0xa0]
+  891ac5:	push   eax
+  891ac6:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891acb:	add    esp,0x10
+  891ace:	sub    esp,0x8
+  891ad1:	lea    eax,[ebp-0xa0]
+  891ad7:	push   eax
+  891ad8:	lea    eax,[ebp-0x150]
+  891ade:	push   eax
+  891adf:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891ae4:	add    esp,0x10
+  891ae7:	sub    esp,0x4
+  891aea:	lea    eax,[ebp-0x150]
+  891af0:	push   eax
+  891af1:	push   0x3
+  891af3:	mov    eax,DWORD PTR [ebp+0xc]
+  891af6:	push   eax
+  891af7:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891afc:	add    esp,0x10
+  891aff:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891b04:	lea    esi,[esi+0x0]
+  891b0a:	lea    edi,[edi+0x0]
+  891b10:	sub    esp,0xc
+  891b13:	lea    eax,[ebp-0x64]
+  891b16:	push   eax
+  891b17:	call   14cf240 <strlen>
+  891b1c:	add    esp,0x10
+  891b1f:	mov    eax,eax
+  891b21:	test   eax,eax
+  891b23:	jne    891b30 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1950>
+  891b25:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891b2a:	lea    esi,[esi+0x0]
+  891b30:	sub    esp,0x4
+  891b33:	lea    eax,[ebp-0x7c]
+  891b36:	push   eax
+  891b37:	push   0x88e574
+  891b3c:	lea    eax,[ebp-0x64]
+  891b3f:	push   eax
+  891b40:	call   14d3eb0 <sscanf>
+  891b45:	add    esp,0x10
+  891b48:	sub    esp,0x8
+  891b4b:	mov    eax,DWORD PTR [ebp-0x7c]
+  891b4e:	push   eax
+  891b4f:	lea    eax,[ebp-0xa0]
+  891b55:	push   eax
+  891b56:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891b5b:	add    esp,0x10
+  891b5e:	sub    esp,0x8
+  891b61:	lea    eax,[ebp-0xa0]
+  891b67:	push   eax
+  891b68:	lea    eax,[ebp-0x150]
+  891b6e:	push   eax
+  891b6f:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891b74:	add    esp,0x10
+  891b77:	sub    esp,0x4
+  891b7a:	lea    eax,[ebp-0x150]
+  891b80:	push   eax
+  891b81:	push   0x4
+  891b83:	mov    eax,DWORD PTR [ebp+0xc]
+  891b86:	push   eax
+  891b87:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891b8c:	add    esp,0x10
+  891b8f:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891b94:	lea    esi,[esi+0x0]
+  891b9a:	lea    edi,[edi+0x0]
+  891ba0:	sub    esp,0xc
+  891ba3:	lea    eax,[ebp-0x64]
+  891ba6:	push   eax
+  891ba7:	call   14cf240 <strlen>
+  891bac:	add    esp,0x10
+  891baf:	mov    eax,eax
+  891bb1:	test   eax,eax
+  891bb3:	jne    891bc0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x19e0>
+  891bb5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891bba:	lea    esi,[esi+0x0]
+  891bc0:	sub    esp,0x4
+  891bc3:	lea    eax,[ebp-0x7c]
+  891bc6:	push   eax
+  891bc7:	push   0x88e574
+  891bcc:	lea    eax,[ebp-0x64]
+  891bcf:	push   eax
+  891bd0:	call   14d3eb0 <sscanf>
+  891bd5:	add    esp,0x10
+  891bd8:	sub    esp,0x8
+  891bdb:	mov    eax,DWORD PTR [ebp-0x7c]
+  891bde:	push   eax
+  891bdf:	lea    eax,[ebp-0xa0]
+  891be5:	push   eax
+  891be6:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891beb:	add    esp,0x10
+  891bee:	sub    esp,0x8
+  891bf1:	lea    eax,[ebp-0xa0]
+  891bf7:	push   eax
+  891bf8:	lea    eax,[ebp-0x150]
+  891bfe:	push   eax
+  891bff:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891c04:	add    esp,0x10
+  891c07:	sub    esp,0x4
+  891c0a:	lea    eax,[ebp-0x150]
+  891c10:	push   eax
+  891c11:	push   0x5
+  891c13:	mov    eax,DWORD PTR [ebp+0xc]
+  891c16:	push   eax
+  891c17:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891c1c:	add    esp,0x10
+  891c1f:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891c24:	lea    esi,[esi+0x0]
+  891c2a:	lea    edi,[edi+0x0]
+  891c30:	sub    esp,0xc
+  891c33:	lea    eax,[ebp-0x64]
+  891c36:	push   eax
+  891c37:	call   14cf240 <strlen>
+  891c3c:	add    esp,0x10
+  891c3f:	mov    eax,eax
+  891c41:	test   eax,eax
+  891c43:	jne    891c50 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1a70>
+  891c45:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891c4a:	lea    esi,[esi+0x0]
+  891c50:	sub    esp,0x4
+  891c53:	lea    eax,[ebp-0x7c]
+  891c56:	push   eax
+  891c57:	push   0x88e574
+  891c5c:	lea    eax,[ebp-0x64]
+  891c5f:	push   eax
+  891c60:	call   14d3eb0 <sscanf>
+  891c65:	add    esp,0x10
+  891c68:	sub    esp,0x8
+  891c6b:	mov    eax,DWORD PTR [ebp-0x7c]
+  891c6e:	push   eax
+  891c6f:	lea    eax,[ebp-0xa0]
+  891c75:	push   eax
+  891c76:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891c7b:	add    esp,0x10
+  891c7e:	sub    esp,0x8
+  891c81:	lea    eax,[ebp-0xa0]
+  891c87:	push   eax
+  891c88:	lea    eax,[ebp-0x150]
+  891c8e:	push   eax
+  891c8f:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891c94:	add    esp,0x10
+  891c97:	sub    esp,0x4
+  891c9a:	lea    eax,[ebp-0x150]
+  891ca0:	push   eax
+  891ca1:	push   0x6
+  891ca3:	mov    eax,DWORD PTR [ebp+0xc]
+  891ca6:	push   eax
+  891ca7:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891cac:	add    esp,0x10
+  891caf:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891cb4:	lea    esi,[esi+0x0]
+  891cba:	lea    edi,[edi+0x0]
+  891cc0:	sub    esp,0xc
+  891cc3:	lea    eax,[ebp-0x64]
+  891cc6:	push   eax
+  891cc7:	call   14cf240 <strlen>
+  891ccc:	add    esp,0x10
+  891ccf:	mov    eax,eax
+  891cd1:	test   eax,eax
+  891cd3:	jne    891ce0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1b00>
+  891cd5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891cda:	lea    esi,[esi+0x0]
+  891ce0:	sub    esp,0x4
+  891ce3:	lea    eax,[ebp-0x7c]
+  891ce6:	push   eax
+  891ce7:	push   0x88e574
+  891cec:	lea    eax,[ebp-0x64]
+  891cef:	push   eax
+  891cf0:	call   14d3eb0 <sscanf>
+  891cf5:	add    esp,0x10
+  891cf8:	sub    esp,0x8
+  891cfb:	mov    eax,DWORD PTR [ebp-0x7c]
+  891cfe:	push   eax
+  891cff:	lea    eax,[ebp-0xa0]
+  891d05:	push   eax
+  891d06:	call   fe8ec0 <setGlobalIndex__10CIndexBaseUl>
+  891d0b:	add    esp,0x10
+  891d0e:	sub    esp,0x8
+  891d11:	lea    eax,[ebp-0xa0]
+  891d17:	push   eax
+  891d18:	lea    eax,[ebp-0x150]
+  891d1e:	push   eax
+  891d1f:	call   fe9a30 <__10CIndexDestRC10CIndexDest>
+  891d24:	add    esp,0x10
+  891d27:	sub    esp,0x4
+  891d2a:	lea    eax,[ebp-0x150]
+  891d30:	push   eax
+  891d31:	push   0x7
+  891d33:	mov    eax,DWORD PTR [ebp+0xc]
+  891d36:	push   eax
+  891d37:	call   fabe60 <setDstMonitor__16CPnlMonitorCntrlUsG10CIndexDest>
+  891d3c:	add    esp,0x10
+  891d3f:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891d44:	lea    esi,[esi+0x0]
+  891d4a:	lea    edi,[edi+0x0]
+  891d50:	sub    esp,0xc
+  891d53:	lea    eax,[ebp-0x64]
+  891d56:	push   eax
+  891d57:	call   14cf240 <strlen>
+  891d5c:	add    esp,0x10
+  891d5f:	mov    eax,eax
+  891d61:	cmp    eax,0x1
+  891d64:	jne    891da5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1bc5>
+  891d66:	cmp    BYTE PTR [ebp-0x64],0x30
+  891d6a:	jne    891d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1bb0>
+  891d6c:	sub    esp,0x8
+  891d6f:	sub    esp,0x2
+  891d72:	pushw  0x0
+  891d75:	mov    eax,DWORD PTR [ebp+0xc]
+  891d78:	push   eax
+  891d79:	call   f97c60 <setKeypadLocalSourceIsActive__11CKeypadSet1b>
+  891d7e:	add    esp,0x10
+  891d81:	jmp    891da5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1bc5>
+  891d83:	lea    esi,[esi+0x0]
+  891d89:	lea    edi,[edi+eiz*1+0x0]
+  891d90:	sub    esp,0x8
+  891d93:	sub    esp,0x2
+  891d96:	pushw  0x1
+  891d99:	mov    eax,DWORD PTR [ebp+0xc]
+  891d9c:	push   eax
+  891d9d:	call   f97c60 <setKeypadLocalSourceIsActive__11CKeypadSet1b>
+  891da2:	add    esp,0x10
+  891da5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891daa:	lea    esi,[esi+0x0]
+  891db0:	sub    esp,0xc
+  891db3:	lea    eax,[ebp-0x64]
+  891db6:	push   eax
+  891db7:	call   14cf240 <strlen>
+  891dbc:	add    esp,0x10
+  891dbf:	mov    eax,eax
+  891dc1:	test   eax,eax
+  891dc3:	jne    891dd0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1bf0>
+  891dc5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891dca:	lea    esi,[esi+0x0]
+  891dd0:	sub    esp,0x4
+  891dd3:	lea    eax,[ebp-0x70]
+  891dd6:	push   eax
+  891dd7:	push   0x88e56b
+  891ddc:	lea    eax,[ebp-0x64]
+  891ddf:	push   eax
+  891de0:	call   14d3eb0 <sscanf>
+  891de5:	add    esp,0x10
+  891de8:	sub    esp,0x8
+  891deb:	mov    eax,DWORD PTR [ebp-0x70]
+  891dee:	push   eax
+  891def:	lea    eax,[ebp-0xc0]
+  891df5:	push   eax
+  891df6:	call   105e070 <__9Bitset_32Ul>
+  891dfb:	add    esp,0x10
+  891dfe:	mov    eax,eax
+  891e00:	sub    esp,0x8
+  891e03:	lea    eax,[ebp-0xc0]
+  891e09:	push   eax
+  891e0a:	lea    eax,[ebp-0xb4]
+  891e10:	push   eax
+  891e11:	call   105df50 <__9Bitset_32RC9Bitset_32>
+  891e16:	add    esp,0x10
+  891e19:	sub    esp,0x8
+  891e1c:	lea    eax,[ebp-0xb4]
+  891e22:	push   eax
+  891e23:	mov    eax,DWORD PTR [ebp+0xc]
+  891e26:	push   eax
+  891e27:	call   f97dd0 <setKeypadAreas__11CKeypadSet1G9Bitset_32>
+  891e2c:	add    esp,0x10
+  891e2f:	sub    esp,0x8
+  891e32:	push   0x2
+  891e34:	lea    eax,[ebp-0xc0]
+  891e3a:	push   eax
+  891e3b:	call   105df10 <_$_9Bitset_32>
+  891e40:	add    esp,0x10
+  891e43:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891e48:	nop
+  891e49:	lea    esi,[esi+eiz*1+0x0]
+  891e50:	sub    esp,0xc
+  891e53:	lea    eax,[ebp-0x64]
+  891e56:	push   eax
+  891e57:	call   14cf240 <strlen>
+  891e5c:	add    esp,0x10
+  891e5f:	mov    eax,eax
+  891e61:	cmp    eax,0x1
+  891e64:	jne    891ea5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1cc5>
+  891e66:	cmp    BYTE PTR [ebp-0x64],0x30
+  891e6a:	jne    891e90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1cb0>
+  891e6c:	sub    esp,0x8
+  891e6f:	sub    esp,0x2
+  891e72:	pushw  0x0
+  891e75:	mov    eax,DWORD PTR [ebp+0xc]
+  891e78:	push   eax
+  891e79:	call   ec4510 <setAlphaSortRCENamesIsActive__18CAlphaSortRCENamesb>
+  891e7e:	add    esp,0x10
+  891e81:	jmp    891ea5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1cc5>
+  891e83:	lea    esi,[esi+0x0]
+  891e89:	lea    edi,[edi+eiz*1+0x0]
+  891e90:	sub    esp,0x8
+  891e93:	sub    esp,0x2
+  891e96:	pushw  0x1
+  891e99:	mov    eax,DWORD PTR [ebp+0xc]
+  891e9c:	push   eax
+  891e9d:	call   ec4510 <setAlphaSortRCENamesIsActive__18CAlphaSortRCENamesb>
+  891ea2:	add    esp,0x10
+  891ea5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891eaa:	lea    esi,[esi+0x0]
+  891eb0:	sub    esp,0xc
+  891eb3:	lea    eax,[ebp-0x64]
+  891eb6:	push   eax
+  891eb7:	call   14cf240 <strlen>
+  891ebc:	add    esp,0x10
+  891ebf:	mov    eax,eax
+  891ec1:	cmp    eax,0x1
+  891ec4:	jne    891f05 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d25>
+  891ec6:	cmp    BYTE PTR [ebp-0x64],0x30
+  891eca:	jne    891ef0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d10>
+  891ecc:	sub    esp,0x8
+  891ecf:	sub    esp,0x2
+  891ed2:	pushw  0x0
+  891ed5:	mov    eax,DWORD PTR [ebp+0xc]
+  891ed8:	push   eax
+  891ed9:	call   f97ee0 <setKeypadSearchFilterIsActive__11CKeypadSet1b>
+  891ede:	add    esp,0x10
+  891ee1:	jmp    891f05 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d25>
+  891ee3:	lea    esi,[esi+0x0]
+  891ee9:	lea    edi,[edi+eiz*1+0x0]
+  891ef0:	sub    esp,0x8
+  891ef3:	sub    esp,0x2
+  891ef6:	pushw  0x1
+  891ef9:	mov    eax,DWORD PTR [ebp+0xc]
+  891efc:	push   eax
+  891efd:	call   f97ee0 <setKeypadSearchFilterIsActive__11CKeypadSet1b>
+  891f02:	add    esp,0x10
+  891f05:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891f0a:	lea    esi,[esi+0x0]
+  891f10:	sub    esp,0xc
+  891f13:	lea    eax,[ebp-0x64]
+  891f16:	push   eax
+  891f17:	call   14cf240 <strlen>
+  891f1c:	add    esp,0x10
+  891f1f:	mov    eax,eax
+  891f21:	cmp    eax,0x1
+  891f24:	jne    891f65 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d85>
+  891f26:	cmp    BYTE PTR [ebp-0x64],0x30
+  891f2a:	jne    891f50 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d70>
+  891f2c:	sub    esp,0x8
+  891f2f:	sub    esp,0x2
+  891f32:	pushw  0x0
+  891f35:	mov    eax,DWORD PTR [ebp+0xc]
+  891f38:	push   eax
+  891f39:	call   f95620 <setFlashingLEDIndicationIsActive__12CFlashingLEDb>
+  891f3e:	add    esp,0x10
+  891f41:	jmp    891f65 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1d85>
+  891f43:	lea    esi,[esi+0x0]
+  891f49:	lea    edi,[edi+eiz*1+0x0]
+  891f50:	sub    esp,0x8
+  891f53:	sub    esp,0x2
+  891f56:	pushw  0x1
+  891f59:	mov    eax,DWORD PTR [ebp+0xc]
+  891f5c:	push   eax
+  891f5d:	call   f95620 <setFlashingLEDIndicationIsActive__12CFlashingLEDb>
+  891f62:	add    esp,0x10
+  891f65:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891f6a:	lea    esi,[esi+0x0]
+  891f70:	sub    esp,0xc
+  891f73:	lea    eax,[ebp-0x64]
+  891f76:	push   eax
+  891f77:	call   14cf240 <strlen>
+  891f7c:	add    esp,0x10
+  891f7f:	mov    eax,eax
+  891f81:	cmp    eax,0x1
+  891f84:	jne    891fc5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1de5>
+  891f86:	cmp    BYTE PTR [ebp-0x64],0x30
+  891f8a:	jne    891fb0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1dd0>
+  891f8c:	sub    esp,0x8
+  891f8f:	sub    esp,0x2
+  891f92:	pushw  0x0
+  891f95:	mov    eax,DWORD PTR [ebp+0xc]
+  891f98:	push   eax
+  891f99:	call   fbdc70 <setShiftIsLatching__14CShiftFunctionb>
+  891f9e:	add    esp,0x10
+  891fa1:	jmp    891fc5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1de5>
+  891fa3:	lea    esi,[esi+0x0]
+  891fa9:	lea    edi,[edi+eiz*1+0x0]
+  891fb0:	sub    esp,0x8
+  891fb3:	sub    esp,0x2
+  891fb6:	pushw  0x1
+  891fb9:	mov    eax,DWORD PTR [ebp+0xc]
+  891fbc:	push   eax
+  891fbd:	call   fbdc70 <setShiftIsLatching__14CShiftFunctionb>
+  891fc2:	add    esp,0x10
+  891fc5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  891fca:	lea    esi,[esi+0x0]
+  891fd0:	sub    esp,0xc
+  891fd3:	lea    eax,[ebp-0x64]
+  891fd6:	push   eax
+  891fd7:	call   14cf240 <strlen>
+  891fdc:	add    esp,0x10
+  891fdf:	mov    eax,eax
+  891fe1:	cmp    eax,0x1
+  891fe4:	jne    892025 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1e45>
+  891fe6:	cmp    BYTE PTR [ebp-0x64],0x30
+  891fea:	jne    892010 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1e30>
+  891fec:	sub    esp,0x8
+  891fef:	sub    esp,0x2
+  891ff2:	pushw  0x0
+  891ff5:	mov    eax,DWORD PTR [ebp+0xc]
+  891ff8:	push   eax
+  891ff9:	call   f98a50 <setKeypadIsDstMode__11CKeypadSet2b>
+  891ffe:	add    esp,0x10
+  892001:	jmp    892025 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1e45>
+  892003:	lea    esi,[esi+0x0]
+  892009:	lea    edi,[edi+eiz*1+0x0]
+  892010:	sub    esp,0x8
+  892013:	sub    esp,0x2
+  892016:	pushw  0x1
+  892019:	mov    eax,DWORD PTR [ebp+0xc]
+  89201c:	push   eax
+  89201d:	call   f98a50 <setKeypadIsDstMode__11CKeypadSet2b>
+  892022:	add    esp,0x10
+  892025:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89202a:	lea    esi,[esi+0x0]
+  892030:	sub    esp,0xc
+  892033:	lea    eax,[ebp-0x64]
+  892036:	push   eax
+  892037:	call   14cf240 <strlen>
+  89203c:	add    esp,0x10
+  89203f:	mov    eax,eax
+  892041:	test   eax,eax
+  892043:	jne    892050 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1e70>
+  892045:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89204a:	lea    esi,[esi+0x0]
+  892050:	sub    esp,0x4
+  892053:	lea    eax,[ebp-0x74]
+  892056:	push   eax
+  892057:	push   0x88e55c
+  89205c:	lea    eax,[ebp-0x64]
+  89205f:	push   eax
+  892060:	call   14d3eb0 <sscanf>
+  892065:	add    esp,0x10
+  892068:	sub    esp,0x8
+  89206b:	mov    eax,DWORD PTR [ebp-0x74]
+  89206e:	push   eax
+  89206f:	mov    eax,DWORD PTR [ebp+0xc]
+  892072:	push   eax
+  892073:	call   fac6c0 <setQCDestination__16CPnlMonitorCntrlUl>
+  892078:	add    esp,0x10
+  89207b:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892080:	sub    esp,0xc
+  892083:	lea    eax,[ebp-0x64]
+  892086:	push   eax
+  892087:	call   14cf240 <strlen>
+  89208c:	add    esp,0x10
+  89208f:	mov    eax,eax
+  892091:	test   eax,eax
+  892093:	jne    8920a0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1ec0>
+  892095:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89209a:	lea    esi,[esi+0x0]
+  8920a0:	sub    esp,0x4
+  8920a3:	lea    eax,[ebp-0x74]
+  8920a6:	push   eax
+  8920a7:	push   0x88e55c
+  8920ac:	lea    eax,[ebp-0x64]
+  8920af:	push   eax
+  8920b0:	call   14d3eb0 <sscanf>
+  8920b5:	add    esp,0x10
+  8920b8:	sub    esp,0x8
+  8920bb:	mov    dx,WORD PTR [ebp-0x74]
+  8920bf:	mov    eax,edx
+  8920c1:	and    eax,0xffff
+  8920c6:	push   eax
+  8920c7:	mov    eax,DWORD PTR [ebp+0xc]
+  8920ca:	push   eax
+  8920cb:	call   f955d0 <setButtonBlinkRate__12CFlashingLEDUs>
+  8920d0:	add    esp,0x10
+  8920d3:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8920d8:	nop
+  8920d9:	lea    esi,[esi+eiz*1+0x0]
+  8920e0:	sub    esp,0xc
+  8920e3:	lea    eax,[ebp-0x64]
+  8920e6:	push   eax
+  8920e7:	call   14cf240 <strlen>
+  8920ec:	add    esp,0x10
+  8920ef:	mov    eax,eax
+  8920f1:	cmp    eax,0x1
+  8920f4:	jne    892135 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1f55>
+  8920f6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8920fa:	jne    892120 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1f40>
+  8920fc:	sub    esp,0x8
+  8920ff:	sub    esp,0x2
+  892102:	pushw  0x0
+  892105:	mov    eax,DWORD PTR [ebp+0xc]
+  892108:	push   eax
+  892109:	call   fbf510 <setLevelPresetIsLatching__12CStickLevelsb>
+  89210e:	add    esp,0x10
+  892111:	jmp    892135 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1f55>
+  892113:	lea    esi,[esi+0x0]
+  892119:	lea    edi,[edi+eiz*1+0x0]
+  892120:	sub    esp,0x8
+  892123:	sub    esp,0x2
+  892126:	pushw  0x1
+  892129:	mov    eax,DWORD PTR [ebp+0xc]
+  89212c:	push   eax
+  89212d:	call   fbf510 <setLevelPresetIsLatching__12CStickLevelsb>
+  892132:	add    esp,0x10
+  892135:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89213a:	lea    esi,[esi+0x0]
+  892140:	sub    esp,0xc
+  892143:	lea    eax,[ebp-0x64]
+  892146:	push   eax
+  892147:	call   14cf240 <strlen>
+  89214c:	add    esp,0x10
+  89214f:	mov    eax,eax
+  892151:	cmp    eax,0x1
+  892154:	jne    892195 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1fb5>
+  892156:	cmp    BYTE PTR [ebp-0x64],0x30
+  89215a:	jne    892180 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1fa0>
+  89215c:	sub    esp,0x8
+  89215f:	sub    esp,0x2
+  892162:	pushw  0x0
+  892165:	mov    eax,DWORD PTR [ebp+0xc]
+  892168:	push   eax
+  892169:	call   fb5cd0 <setPresetSwapIsActive__11CPresetSwapb>
+  89216e:	add    esp,0x10
+  892171:	jmp    892195 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1fb5>
+  892173:	lea    esi,[esi+0x0]
+  892179:	lea    edi,[edi+eiz*1+0x0]
+  892180:	sub    esp,0x8
+  892183:	sub    esp,0x2
+  892186:	pushw  0x1
+  892189:	mov    eax,DWORD PTR [ebp+0xc]
+  89218c:	push   eax
+  89218d:	call   fb5cd0 <setPresetSwapIsActive__11CPresetSwapb>
+  892192:	add    esp,0x10
+  892195:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89219a:	lea    esi,[esi+0x0]
+  8921a0:	sub    esp,0xc
+  8921a3:	lea    eax,[ebp-0x64]
+  8921a6:	push   eax
+  8921a7:	call   14cf240 <strlen>
+  8921ac:	add    esp,0x10
+  8921af:	mov    eax,eax
+  8921b1:	test   eax,eax
+  8921b3:	jne    8921c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x1fe0>
+  8921b5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8921ba:	lea    esi,[esi+0x0]
+  8921c0:	sub    esp,0x8
+  8921c3:	lea    eax,[ebp-0x64]
+  8921c6:	push   eax
+  8921c7:	lea    eax,[ebp-0xa8]
+  8921cd:	push   eax
+  8921ce:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8921d3:	add    esp,0x10
+  8921d6:	sub    esp,0x8
+  8921d9:	lea    eax,[ebp-0xa8]
+  8921df:	push   eax
+  8921e0:	mov    eax,DWORD PTR [ebp+0xc]
+  8921e3:	push   eax
+  8921e4:	call   fa1a90 <setPanelGroupName__14CPanelGroupingGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8921e9:	add    esp,0x10
+  8921ec:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8921f1:	jmp    892200 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2020>
+  8921f3:	nop
+  8921f4:	nop
+  8921f5:	nop
+  8921f6:	nop
+  8921f7:	nop
+  8921f8:	nop
+  8921f9:	nop
+  8921fa:	nop
+  8921fb:	nop
+  8921fc:	nop
+  8921fd:	nop
+  8921fe:	nop
+  8921ff:	nop
+  892200:	mov    WORD PTR [ebp-0x68],0x1
+  892206:	lea    esi,[esi+0x0]
+  892209:	lea    edi,[edi+eiz*1+0x0]
+  892210:	mov    ax,WORD PTR [ebp-0x68]
+  892214:	cmp    ax,WORD PTR [ebp-0x6c]
+  892218:	jbe    892220 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2040>
+  89221a:	jmp    892480 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x22a0>
+  89221f:	nop
+  892220:	mov    WORD PTR [ebp-0x6a],0x0
+  892226:	lea    esi,[esi+0x0]
+  892229:	lea    edi,[edi+eiz*1+0x0]
+  892230:	cmp    WORD PTR [ebp-0x6a],0x2
+  892235:	jbe    892240 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2060>
+  892237:	jmp    892470 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2290>
+  89223c:	lea    esi,[esi+eiz*1+0x0]
+  892240:	cmp    WORD PTR [ebp-0x6a],0x0
+  892245:	jne    8922e0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2100>
+  89224b:	sub    esp,0xc
+  89224e:	lea    eax,[ebp-0x64]
+  892251:	push   eax
+  892252:	call   14cf240 <strlen>
+  892257:	add    esp,0x10
+  89225a:	mov    eax,eax
+  89225c:	test   eax,eax
+  89225e:	je     8922b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x20d0>
+  892260:	sub    esp,0x4
+  892263:	lea    eax,[ebp-0x7c]
+  892266:	push   eax
+  892267:	push   0x88e574
+  89226c:	lea    eax,[ebp-0x64]
+  89226f:	push   eax
+  892270:	call   14d3eb0 <sscanf>
+  892275:	add    esp,0x10
+  892278:	sub    esp,0x4
+  89227b:	mov    dx,WORD PTR [ebp-0x7c]
+  89227f:	mov    eax,edx
+  892281:	and    eax,0xffff
+  892286:	push   eax
+  892287:	mov    dx,WORD PTR [ebp-0x68]
+  89228b:	mov    eax,edx
+  89228d:	and    eax,0xffff
+  892292:	push   eax
+  892293:	mov    eax,DWORD PTR [ebp+0xc]
+  892296:	push   eax
+  892297:	call   ec6d50 <setButtonBus__16CConfigBaseClassUsUs>
+  89229c:	add    esp,0x10
+  89229f:	jmp    8922cd <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x20ed>
+  8922a1:	jmp    8922b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x20d0>
+  8922a3:	nop
+  8922a4:	nop
+  8922a5:	nop
+  8922a6:	nop
+  8922a7:	nop
+  8922a8:	nop
+  8922a9:	nop
+  8922aa:	nop
+  8922ab:	nop
+  8922ac:	nop
+  8922ad:	nop
+  8922ae:	nop
+  8922af:	nop
+  8922b0:	sub    esp,0x4
+  8922b3:	push   0x0
+  8922b5:	mov    dx,WORD PTR [ebp-0x68]
+  8922b9:	mov    eax,edx
+  8922bb:	and    eax,0xffff
+  8922c0:	push   eax
+  8922c1:	mov    eax,DWORD PTR [ebp+0xc]
+  8922c4:	push   eax
+  8922c5:	call   ec6d50 <setButtonBus__16CConfigBaseClassUsUs>
+  8922ca:	add    esp,0x10
+  8922cd:	jmp    89236f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x218f>
+  8922d2:	lea    esi,[esi+eiz*1+0x0]
+  8922d9:	lea    edi,[edi+eiz*1+0x0]
+  8922e0:	cmp    WORD PTR [ebp-0x6a],0x1
+  8922e5:	jne    892330 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2150>
+  8922e7:	sub    esp,0x8
+  8922ea:	lea    eax,[ebp-0x64]
+  8922ed:	push   eax
+  8922ee:	lea    eax,[ebp-0xa8]
+  8922f4:	push   eax
+  8922f5:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8922fa:	add    esp,0x10
+  8922fd:	sub    esp,0x4
+  892300:	lea    eax,[ebp-0xa8]
+  892306:	push   eax
+  892307:	mov    dx,WORD PTR [ebp-0x68]
+  89230b:	mov    eax,edx
+  89230d:	and    eax,0xffff
+  892312:	push   eax
+  892313:	mov    eax,DWORD PTR [ebp+0xc]
+  892316:	push   eax
+  892317:	call   ec7880 <setButtonPrefix__16CConfigBaseClassUsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  89231c:	add    esp,0x10
+  89231f:	jmp    89236f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x218f>
+  892321:	jmp    892330 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2150>
+  892323:	nop
+  892324:	nop
+  892325:	nop
+  892326:	nop
+  892327:	nop
+  892328:	nop
+  892329:	nop
+  89232a:	nop
+  89232b:	nop
+  89232c:	nop
+  89232d:	nop
+  89232e:	nop
+  89232f:	nop
+  892330:	cmp    WORD PTR [ebp-0x6a],0x2
+  892335:	jne    89236f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x218f>
+  892337:	sub    esp,0x8
+  89233a:	lea    eax,[ebp-0x64]
+  89233d:	push   eax
+  89233e:	lea    eax,[ebp-0xa8]
+  892344:	push   eax
+  892345:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  89234a:	add    esp,0x10
+  89234d:	sub    esp,0x4
+  892350:	lea    eax,[ebp-0xa8]
+  892356:	push   eax
+  892357:	mov    dx,WORD PTR [ebp-0x68]
+  89235b:	mov    eax,edx
+  89235d:	and    eax,0xffff
+  892362:	push   eax
+  892363:	mov    eax,DWORD PTR [ebp+0xc]
+  892366:	push   eax
+  892367:	call   ec7a40 <setButtonSuffix__16CConfigBaseClassUsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  89236c:	add    esp,0x10
+  89236f:	mov    ax,WORD PTR [ebp-0x68]
+  892373:	cmp    ax,WORD PTR [ebp-0x6c]
+  892377:	jb     892390 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x21b0>
+  892379:	cmp    WORD PTR [ebp-0x6a],0x1
+  89237e:	jbe    892390 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x21b0>
+  892380:	jmp    892460 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2280>
+  892385:	lea    esi,[esi+eiz*1+0x0]
+  892389:	lea    edi,[edi+eiz*1+0x0]
+  892390:	sub    esp,0x4
+  892393:	mov    eax,DWORD PTR [ebp-0x88]
+  892399:	push   eax
+  89239a:	push   0x88e55f
+  89239f:	lea    eax,[ebp-0xa4]
+  8923a5:	push   eax
+  8923a6:	call   893660 <find__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCcUl>
+  8923ab:	add    esp,0x10
+  8923ae:	mov    DWORD PTR [ebp-0x84],eax
+  8923b4:	mov    eax,DWORD PTR [ebp-0x84]
+  8923ba:	mov    DWORD PTR [ebp-0x84],eax
+  8923c0:	cmp    eax,0xffffffff
+  8923c3:	je     892430 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2250>
+  8923c5:	mov    eax,DWORD PTR [ebp-0x88]
+  8923cb:	push   eax
+  8923cc:	mov    eax,DWORD PTR [ebp-0x88]
+  8923d2:	mov    edx,DWORD PTR [ebp-0x84]
+  8923d8:	mov    ecx,edx
+  8923da:	sub    ecx,eax
+  8923dc:	mov    eax,ecx
+  8923de:	push   eax
+  8923df:	lea    eax,[ebp-0x64]
+  8923e2:	push   eax
+  8923e3:	lea    eax,[ebp-0xa4]
+  8923e9:	push   eax
+  8923ea:	call   893160 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl>
+  8923ef:	add    esp,0x10
+  8923f2:	mov    eax,DWORD PTR [ebp-0x88]
+  8923f8:	mov    edx,DWORD PTR [ebp-0x84]
+  8923fe:	mov    ecx,edx
+  892400:	sub    ecx,eax
+  892402:	mov    eax,ecx
+  892404:	lea    ecx,[ebp-0x64]
+  892407:	mov    edx,ecx
+  892409:	mov    BYTE PTR [eax+edx*1],0x0
+  89240d:	lea    eax,[ebp-0x84]
+  892413:	inc    DWORD PTR [eax]
+  892415:	mov    eax,DWORD PTR [ebp-0x84]
+  89241b:	mov    DWORD PTR [ebp-0x88],eax
+  892421:	jmp    892460 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2280>
+  892423:	lea    esi,[esi+0x0]
+  892429:	lea    edi,[edi+eiz*1+0x0]
+  892430:	sub    esp,0x8
+  892433:	push   0x2
+  892435:	lea    eax,[ebp-0xa4]
+  89243b:	push   eax
+  89243c:	call   893350 <_$_t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  892441:	add    esp,0x10
+  892444:	sub    esp,0x8
+  892447:	push   0x2
+  892449:	lea    eax,[ebp-0xa0]
+  89244f:	push   eax
+  892450:	call   fe9a00 <_$_10CIndexDest>
+  892455:	add    esp,0x10
+  892458:	mov    al,0x0
+  89245a:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  89245f:	nop
+  892460:	lea    eax,[ebp-0x6a]
+  892463:	inc    WORD PTR [eax]
+  892466:	jmp    892230 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2050>
+  89246b:	nop
+  89246c:	lea    esi,[esi+eiz*1+0x0]
+  892470:	lea    eax,[ebp-0x68]
+  892473:	inc    WORD PTR [eax]
+  892476:	jmp    892210 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2030>
+  89247b:	nop
+  89247c:	lea    esi,[esi+eiz*1+0x0]
+  892480:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892485:	lea    esi,[esi+eiz*1+0x0]
+  892489:	lea    edi,[edi+eiz*1+0x0]
+  892490:	mov    WORD PTR [ebp-0x68],0x1
+  892496:	lea    esi,[esi+0x0]
+  892499:	lea    edi,[edi+eiz*1+0x0]
+  8924a0:	mov    ax,WORD PTR [ebp-0x68]
+  8924a4:	cmp    ax,WORD PTR [ebp-0x6c]
+  8924a8:	jbe    8924b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x22d0>
+  8924aa:	jmp    8928b0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x26d0>
+  8924af:	nop
+  8924b0:	mov    WORD PTR [ebp-0x6a],0x0
+  8924b6:	lea    esi,[esi+0x0]
+  8924b9:	lea    edi,[edi+eiz*1+0x0]
+  8924c0:	cmp    WORD PTR [ebp-0x6a],0x5
+  8924c5:	jbe    8924d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x22f0>
+  8924c7:	jmp    8928a0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x26c0>
+  8924cc:	lea    esi,[esi+eiz*1+0x0]
+  8924d0:	cmp    WORD PTR [ebp-0x6a],0x0
+  8924d5:	jne    892560 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2380>
+  8924db:	sub    esp,0xc
+  8924de:	lea    eax,[ebp-0x64]
+  8924e1:	push   eax
+  8924e2:	call   14cf240 <strlen>
+  8924e7:	add    esp,0x10
+  8924ea:	mov    eax,eax
+  8924ec:	test   eax,eax
+  8924ee:	je     892530 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2350>
+  8924f0:	sub    esp,0x4
+  8924f3:	lea    eax,[ebp-0x7c]
+  8924f6:	push   eax
+  8924f7:	push   0x88e574
+  8924fc:	lea    eax,[ebp-0x64]
+  8924ff:	push   eax
+  892500:	call   14d3eb0 <sscanf>
+  892505:	add    esp,0x10
+  892508:	sub    esp,0x4
+  89250b:	mov    eax,DWORD PTR [ebp-0x7c]
+  89250e:	push   eax
+  89250f:	mov    dx,WORD PTR [ebp-0x68]
+  892513:	mov    eax,edx
+  892515:	and    eax,0xffff
+  89251a:	push   eax
+  89251b:	mov    eax,DWORD PTR [ebp+0xc]
+  89251e:	push   eax
+  89251f:	call   fb95d0 <setSecondaryButtonType__25CSecondaryFunctionButtonsUsl>
+  892524:	add    esp,0x10
+  892527:	jmp    89254d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x236d>
+  892529:	lea    esi,[esi+eiz*1+0x0]
+  892530:	sub    esp,0x4
+  892533:	push   0x0
+  892535:	mov    dx,WORD PTR [ebp-0x68]
+  892539:	mov    eax,edx
+  89253b:	and    eax,0xffff
+  892540:	push   eax
+  892541:	mov    eax,DWORD PTR [ebp+0xc]
+  892544:	push   eax
+  892545:	call   fb95d0 <setSecondaryButtonType__25CSecondaryFunctionButtonsUsl>
+  89254a:	add    esp,0x10
+  89254d:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  892552:	lea    esi,[esi+eiz*1+0x0]
+  892559:	lea    edi,[edi+eiz*1+0x0]
+  892560:	cmp    WORD PTR [ebp-0x6a],0x1
+  892565:	jne    8925f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2410>
+  89256b:	sub    esp,0xc
+  89256e:	lea    eax,[ebp-0x64]
+  892571:	push   eax
+  892572:	call   14cf240 <strlen>
+  892577:	add    esp,0x10
+  89257a:	mov    eax,eax
+  89257c:	test   eax,eax
+  89257e:	je     8925c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x23e0>
+  892580:	sub    esp,0x4
+  892583:	lea    eax,[ebp-0x7c]
+  892586:	push   eax
+  892587:	push   0x88e574
+  89258c:	lea    eax,[ebp-0x64]
+  89258f:	push   eax
+  892590:	call   14d3eb0 <sscanf>
+  892595:	add    esp,0x10
+  892598:	sub    esp,0x4
+  89259b:	mov    eax,DWORD PTR [ebp-0x7c]
+  89259e:	push   eax
+  89259f:	mov    dx,WORD PTR [ebp-0x68]
+  8925a3:	mov    eax,edx
+  8925a5:	and    eax,0xffff
+  8925aa:	push   eax
+  8925ab:	mov    eax,DWORD PTR [ebp+0xc]
+  8925ae:	push   eax
+  8925af:	call   fb9bd0 <setSecondaryButtonIndex__25CSecondaryFunctionButtonsUsl>
+  8925b4:	add    esp,0x10
+  8925b7:	jmp    8925dd <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x23fd>
+  8925b9:	lea    esi,[esi+eiz*1+0x0]
+  8925c0:	sub    esp,0x4
+  8925c3:	push   0x0
+  8925c5:	mov    dx,WORD PTR [ebp-0x68]
+  8925c9:	mov    eax,edx
+  8925cb:	and    eax,0xffff
+  8925d0:	push   eax
+  8925d1:	mov    eax,DWORD PTR [ebp+0xc]
+  8925d4:	push   eax
+  8925d5:	call   fb9bd0 <setSecondaryButtonIndex__25CSecondaryFunctionButtonsUsl>
+  8925da:	add    esp,0x10
+  8925dd:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  8925e2:	lea    esi,[esi+eiz*1+0x0]
+  8925e9:	lea    edi,[edi+eiz*1+0x0]
+  8925f0:	cmp    WORD PTR [ebp-0x6a],0x2
+  8925f5:	jne    892680 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x24a0>
+  8925fb:	sub    esp,0xc
+  8925fe:	lea    eax,[ebp-0x64]
+  892601:	push   eax
+  892602:	call   14cf240 <strlen>
+  892607:	add    esp,0x10
+  89260a:	mov    eax,eax
+  89260c:	test   eax,eax
+  89260e:	je     892650 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2470>
+  892610:	sub    esp,0x4
+  892613:	lea    eax,[ebp-0x7c]
+  892616:	push   eax
+  892617:	push   0x88e574
+  89261c:	lea    eax,[ebp-0x64]
+  89261f:	push   eax
+  892620:	call   14d3eb0 <sscanf>
+  892625:	add    esp,0x10
+  892628:	sub    esp,0x4
+  89262b:	mov    eax,DWORD PTR [ebp-0x7c]
+  89262e:	push   eax
+  89262f:	mov    dx,WORD PTR [ebp-0x68]
+  892633:	mov    eax,edx
+  892635:	and    eax,0xffff
+  89263a:	push   eax
+  89263b:	mov    eax,DWORD PTR [ebp+0xc]
+  89263e:	push   eax
+  89263f:	call   fba0f0 <setSecondaryButtonArea__25CSecondaryFunctionButtonsUsl>
+  892644:	add    esp,0x10
+  892647:	jmp    89266d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x248d>
+  892649:	lea    esi,[esi+eiz*1+0x0]
+  892650:	sub    esp,0x4
+  892653:	push   0x0
+  892655:	mov    dx,WORD PTR [ebp-0x68]
+  892659:	mov    eax,edx
+  89265b:	and    eax,0xffff
+  892660:	push   eax
+  892661:	mov    eax,DWORD PTR [ebp+0xc]
+  892664:	push   eax
+  892665:	call   fba0f0 <setSecondaryButtonArea__25CSecondaryFunctionButtonsUsl>
+  89266a:	add    esp,0x10
+  89266d:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  892672:	lea    esi,[esi+eiz*1+0x0]
+  892679:	lea    edi,[edi+eiz*1+0x0]
+  892680:	cmp    WORD PTR [ebp-0x6a],0x3
+  892685:	jne    8926d0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x24f0>
+  892687:	sub    esp,0x8
+  89268a:	lea    eax,[ebp-0x64]
+  89268d:	push   eax
+  89268e:	lea    eax,[ebp-0xa8]
+  892694:	push   eax
+  892695:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  89269a:	add    esp,0x10
+  89269d:	sub    esp,0x4
+  8926a0:	lea    eax,[ebp-0xa8]
+  8926a6:	push   eax
+  8926a7:	mov    dx,WORD PTR [ebp-0x68]
+  8926ab:	mov    eax,edx
+  8926ad:	and    eax,0xffff
+  8926b2:	push   eax
+  8926b3:	mov    eax,DWORD PTR [ebp+0xc]
+  8926b6:	push   eax
+  8926b7:	call   fba9d0 <setSecondaryButtonPrefix__25CSecondaryFunctionButtonsUsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  8926bc:	add    esp,0x10
+  8926bf:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  8926c4:	lea    esi,[esi+0x0]
+  8926ca:	lea    edi,[edi+0x0]
+  8926d0:	cmp    WORD PTR [ebp-0x6a],0x4
+  8926d5:	jne    892720 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2540>
+  8926d7:	sub    esp,0x8
+  8926da:	lea    eax,[ebp-0x64]
+  8926dd:	push   eax
+  8926de:	lea    eax,[ebp-0xa8]
+  8926e4:	push   eax
+  8926e5:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8926ea:	add    esp,0x10
+  8926ed:	sub    esp,0x4
+  8926f0:	lea    eax,[ebp-0xa8]
+  8926f6:	push   eax
+  8926f7:	mov    dx,WORD PTR [ebp-0x68]
+  8926fb:	mov    eax,edx
+  8926fd:	and    eax,0xffff
+  892702:	push   eax
+  892703:	mov    eax,DWORD PTR [ebp+0xc]
+  892706:	push   eax
+  892707:	call   fba810 <setSecondaryButtonSuffix__25CSecondaryFunctionButtonsUsGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  89270c:	add    esp,0x10
+  89270f:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  892714:	lea    esi,[esi+0x0]
+  89271a:	lea    edi,[edi+0x0]
+  892720:	cmp    WORD PTR [ebp-0x6a],0x5
+  892725:	jne    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  892727:	sub    esp,0xc
+  89272a:	lea    eax,[ebp-0x64]
+  89272d:	push   eax
+  89272e:	call   14cf240 <strlen>
+  892733:	add    esp,0x10
+  892736:	mov    eax,eax
+  892738:	test   eax,eax
+  89273a:	je     892780 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25a0>
+  89273c:	sub    esp,0x4
+  89273f:	lea    eax,[ebp-0x7c]
+  892742:	push   eax
+  892743:	push   0x88e574
+  892748:	lea    eax,[ebp-0x64]
+  89274b:	push   eax
+  89274c:	call   14d3eb0 <sscanf>
+  892751:	add    esp,0x10
+  892754:	sub    esp,0x4
+  892757:	mov    dx,WORD PTR [ebp-0x7c]
+  89275b:	mov    eax,edx
+  89275d:	and    eax,0xffff
+  892762:	push   eax
+  892763:	mov    dx,WORD PTR [ebp-0x68]
+  892767:	mov    eax,edx
+  892769:	and    eax,0xffff
+  89276e:	push   eax
+  89276f:	mov    eax,DWORD PTR [ebp+0xc]
+  892772:	push   eax
+  892773:	call   fbac60 <setSecondaryButtonBus__25CSecondaryFunctionButtonsUsUs>
+  892778:	add    esp,0x10
+  89277b:	jmp    89279d <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25bd>
+  89277d:	lea    esi,[esi+0x0]
+  892780:	sub    esp,0x4
+  892783:	push   0x0
+  892785:	mov    dx,WORD PTR [ebp-0x68]
+  892789:	mov    eax,edx
+  89278b:	and    eax,0xffff
+  892790:	push   eax
+  892791:	mov    eax,DWORD PTR [ebp+0xc]
+  892794:	push   eax
+  892795:	call   fba0f0 <setSecondaryButtonArea__25CSecondaryFunctionButtonsUsl>
+  89279a:	add    esp,0x10
+  89279d:	mov    ax,WORD PTR [ebp-0x68]
+  8927a1:	cmp    ax,WORD PTR [ebp-0x6c]
+  8927a5:	jb     8927c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25e0>
+  8927a7:	cmp    WORD PTR [ebp-0x6a],0x4
+  8927ac:	jbe    8927c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x25e0>
+  8927ae:	jmp    892890 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x26b0>
+  8927b3:	lea    esi,[esi+0x0]
+  8927b9:	lea    edi,[edi+eiz*1+0x0]
+  8927c0:	sub    esp,0x4
+  8927c3:	mov    eax,DWORD PTR [ebp-0x88]
+  8927c9:	push   eax
+  8927ca:	push   0x88e55f
+  8927cf:	lea    eax,[ebp-0xa4]
+  8927d5:	push   eax
+  8927d6:	call   893660 <find__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCcUl>
+  8927db:	add    esp,0x10
+  8927de:	mov    DWORD PTR [ebp-0x84],eax
+  8927e4:	mov    eax,DWORD PTR [ebp-0x84]
+  8927ea:	mov    DWORD PTR [ebp-0x84],eax
+  8927f0:	cmp    eax,0xffffffff
+  8927f3:	je     892860 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2680>
+  8927f5:	mov    eax,DWORD PTR [ebp-0x88]
+  8927fb:	push   eax
+  8927fc:	mov    eax,DWORD PTR [ebp-0x88]
+  892802:	mov    edx,DWORD PTR [ebp-0x84]
+  892808:	mov    ecx,edx
+  89280a:	sub    ecx,eax
+  89280c:	mov    eax,ecx
+  89280e:	push   eax
+  89280f:	lea    eax,[ebp-0x64]
+  892812:	push   eax
+  892813:	lea    eax,[ebp-0xa4]
+  892819:	push   eax
+  89281a:	call   893160 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl>
+  89281f:	add    esp,0x10
+  892822:	mov    eax,DWORD PTR [ebp-0x88]
+  892828:	mov    edx,DWORD PTR [ebp-0x84]
+  89282e:	mov    ecx,edx
+  892830:	sub    ecx,eax
+  892832:	mov    eax,ecx
+  892834:	lea    ecx,[ebp-0x64]
+  892837:	mov    edx,ecx
+  892839:	mov    BYTE PTR [eax+edx*1],0x0
+  89283d:	lea    eax,[ebp-0x84]
+  892843:	inc    DWORD PTR [eax]
+  892845:	mov    eax,DWORD PTR [ebp-0x84]
+  89284b:	mov    DWORD PTR [ebp-0x88],eax
+  892851:	jmp    892890 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x26b0>
+  892853:	lea    esi,[esi+0x0]
+  892859:	lea    edi,[edi+eiz*1+0x0]
+  892860:	sub    esp,0x8
+  892863:	push   0x2
+  892865:	lea    eax,[ebp-0xa4]
+  89286b:	push   eax
+  89286c:	call   893350 <_$_t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  892871:	add    esp,0x10
+  892874:	sub    esp,0x8
+  892877:	push   0x2
+  892879:	lea    eax,[ebp-0xa0]
+  89287f:	push   eax
+  892880:	call   fe9a00 <_$_10CIndexDest>
+  892885:	add    esp,0x10
+  892888:	mov    al,0x0
+  89288a:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  89288f:	nop
+  892890:	lea    eax,[ebp-0x6a]
+  892893:	inc    WORD PTR [eax]
+  892896:	jmp    8924c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x22e0>
+  89289b:	nop
+  89289c:	lea    esi,[esi+eiz*1+0x0]
+  8928a0:	lea    eax,[ebp-0x68]
+  8928a3:	inc    WORD PTR [eax]
+  8928a6:	jmp    8924a0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x22c0>
+  8928ab:	nop
+  8928ac:	lea    esi,[esi+eiz*1+0x0]
+  8928b0:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8928b5:	lea    esi,[esi+eiz*1+0x0]
+  8928b9:	lea    edi,[edi+eiz*1+0x0]
+  8928c0:	sub    esp,0xc
+  8928c3:	lea    eax,[ebp-0x64]
+  8928c6:	push   eax
+  8928c7:	call   14cf240 <strlen>
+  8928cc:	add    esp,0x10
+  8928cf:	mov    eax,eax
+  8928d1:	test   eax,eax
+  8928d3:	jne    8928e0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2700>
+  8928d5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8928da:	lea    esi,[esi+0x0]
+  8928e0:	sub    esp,0x8
+  8928e3:	lea    eax,[ebp-0x64]
+  8928e6:	push   eax
+  8928e7:	lea    eax,[ebp-0xa8]
+  8928ed:	push   eax
+  8928ee:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  8928f3:	add    esp,0x10
+  8928f6:	sub    esp,0x8
+  8928f9:	lea    eax,[ebp-0xa8]
+  8928ff:	push   eax
+  892900:	mov    eax,DWORD PTR [ebp+0xc]
+  892903:	push   eax
+  892904:	call   fb1da0 <setSrcCategorySetName__18CPnlSrcCategorySetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  892909:	add    esp,0x10
+  89290c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892911:	jmp    892920 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2740>
+  892913:	nop
+  892914:	nop
+  892915:	nop
+  892916:	nop
+  892917:	nop
+  892918:	nop
+  892919:	nop
+  89291a:	nop
+  89291b:	nop
+  89291c:	nop
+  89291d:	nop
+  89291e:	nop
+  89291f:	nop
+  892920:	sub    esp,0xc
+  892923:	lea    eax,[ebp-0x64]
+  892926:	push   eax
+  892927:	call   14cf240 <strlen>
+  89292c:	add    esp,0x10
+  89292f:	mov    eax,eax
+  892931:	test   eax,eax
+  892933:	jne    892940 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2760>
+  892935:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  89293a:	lea    esi,[esi+0x0]
+  892940:	sub    esp,0x8
+  892943:	lea    eax,[ebp-0x64]
+  892946:	push   eax
+  892947:	lea    eax,[ebp-0xa8]
+  89294d:	push   eax
+  89294e:	call   893420 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  892953:	add    esp,0x10
+  892956:	sub    esp,0x8
+  892959:	lea    eax,[ebp-0xa8]
+  89295f:	push   eax
+  892960:	mov    eax,DWORD PTR [ebp+0xc]
+  892963:	push   eax
+  892964:	call   fb25e0 <setDefaultSrcCategoryName__18CPnlSrcCategorySetGt12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  892969:	add    esp,0x10
+  89296c:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892971:	jmp    892980 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x27a0>
+  892973:	nop
+  892974:	nop
+  892975:	nop
+  892976:	nop
+  892977:	nop
+  892978:	nop
+  892979:	nop
+  89297a:	nop
+  89297b:	nop
+  89297c:	nop
+  89297d:	nop
+  89297e:	nop
+  89297f:	nop
+  892980:	sub    esp,0xc
+  892983:	lea    eax,[ebp-0x64]
+  892986:	push   eax
+  892987:	call   14cf240 <strlen>
+  89298c:	add    esp,0x10
+  89298f:	mov    eax,eax
+  892991:	cmp    eax,0x1
+  892994:	jne    8929d5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x27f5>
+  892996:	cmp    BYTE PTR [ebp-0x64],0x30
+  89299a:	jne    8929c0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x27e0>
+  89299c:	sub    esp,0x8
+  89299f:	sub    esp,0x2
+  8929a2:	pushw  0x0
+  8929a5:	mov    eax,DWORD PTR [ebp+0xc]
+  8929a8:	push   eax
+  8929a9:	call   f98fb0 <setDisplayLastSalvo__10CLastSalvob>
+  8929ae:	add    esp,0x10
+  8929b1:	jmp    8929d5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x27f5>
+  8929b3:	lea    esi,[esi+0x0]
+  8929b9:	lea    edi,[edi+eiz*1+0x0]
+  8929c0:	sub    esp,0x8
+  8929c3:	sub    esp,0x2
+  8929c6:	pushw  0x1
+  8929c9:	mov    eax,DWORD PTR [ebp+0xc]
+  8929cc:	push   eax
+  8929cd:	call   f98fb0 <setDisplayLastSalvo__10CLastSalvob>
+  8929d2:	add    esp,0x10
+  8929d5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  8929da:	lea    esi,[esi+0x0]
+  8929e0:	sub    esp,0xc
+  8929e3:	lea    eax,[ebp-0x64]
+  8929e6:	push   eax
+  8929e7:	call   14cf240 <strlen>
+  8929ec:	add    esp,0x10
+  8929ef:	mov    eax,eax
+  8929f1:	cmp    eax,0x1
+  8929f4:	jne    892a35 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2855>
+  8929f6:	cmp    BYTE PTR [ebp-0x64],0x30
+  8929fa:	jne    892a20 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2840>
+  8929fc:	sub    esp,0x8
+  8929ff:	sub    esp,0x2
+  892a02:	pushw  0x0
+  892a05:	mov    eax,DWORD PTR [ebp+0xc]
+  892a08:	push   eax
+  892a09:	call   fbfa50 <setStoreOperatorChangesIsEnabled__21CStoreOperatorChangesb>
+  892a0e:	add    esp,0x10
+  892a11:	jmp    892a35 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2855>
+  892a13:	lea    esi,[esi+0x0]
+  892a19:	lea    edi,[edi+eiz*1+0x0]
+  892a20:	sub    esp,0x8
+  892a23:	sub    esp,0x2
+  892a26:	pushw  0x1
+  892a29:	mov    eax,DWORD PTR [ebp+0xc]
+  892a2c:	push   eax
+  892a2d:	call   fbfa50 <setStoreOperatorChangesIsEnabled__21CStoreOperatorChangesb>
+  892a32:	add    esp,0x10
+  892a35:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892a3a:	lea    esi,[esi+0x0]
+  892a40:	sub    esp,0xc
+  892a43:	lea    eax,[ebp-0x64]
+  892a46:	push   eax
+  892a47:	call   14cf240 <strlen>
+  892a4c:	add    esp,0x10
+  892a4f:	mov    eax,eax
+  892a51:	cmp    eax,0x1
+  892a54:	jne    892a95 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x28b5>
+  892a56:	cmp    BYTE PTR [ebp-0x64],0x30
+  892a5a:	jne    892a80 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x28a0>
+  892a5c:	sub    esp,0x8
+  892a5f:	sub    esp,0x2
+  892a62:	pushw  0x0
+  892a65:	mov    eax,DWORD PTR [ebp+0xc]
+  892a68:	push   eax
+  892a69:	call   fbe280 <setDisplayDstAreaNameIsEnabled__13CSrcIDRoutineb>
+  892a6e:	add    esp,0x10
+  892a71:	jmp    892a95 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x28b5>
+  892a73:	lea    esi,[esi+0x0]
+  892a79:	lea    edi,[edi+eiz*1+0x0]
+  892a80:	sub    esp,0x8
+  892a83:	sub    esp,0x2
+  892a86:	pushw  0x1
+  892a89:	mov    eax,DWORD PTR [ebp+0xc]
+  892a8c:	push   eax
+  892a8d:	call   fbe280 <setDisplayDstAreaNameIsEnabled__13CSrcIDRoutineb>
+  892a92:	add    esp,0x10
+  892a95:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892a9a:	lea    esi,[esi+0x0]
+  892aa0:	sub    esp,0xc
+  892aa3:	lea    eax,[ebp-0x64]
+  892aa6:	push   eax
+  892aa7:	call   14cf240 <strlen>
+  892aac:	add    esp,0x10
+  892aaf:	mov    eax,eax
+  892ab1:	cmp    eax,0x1
+  892ab4:	jne    892af5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2915>
+  892ab6:	cmp    BYTE PTR [ebp-0x64],0x30
+  892aba:	jne    892ae0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2900>
+  892abc:	sub    esp,0x8
+  892abf:	sub    esp,0x2
+  892ac2:	pushw  0x0
+  892ac5:	mov    eax,DWORD PTR [ebp+0xc]
+  892ac8:	push   eax
+  892ac9:	call   fbe2e0 <setDisplayDstNameIsEnabled__13CSrcIDRoutineb>
+  892ace:	add    esp,0x10
+  892ad1:	jmp    892af5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2915>
+  892ad3:	lea    esi,[esi+0x0]
+  892ad9:	lea    edi,[edi+eiz*1+0x0]
+  892ae0:	sub    esp,0x8
+  892ae3:	sub    esp,0x2
+  892ae6:	pushw  0x1
+  892ae9:	mov    eax,DWORD PTR [ebp+0xc]
+  892aec:	push   eax
+  892aed:	call   fbe2e0 <setDisplayDstNameIsEnabled__13CSrcIDRoutineb>
+  892af2:	add    esp,0x10
+  892af5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892afa:	lea    esi,[esi+0x0]
+  892b00:	sub    esp,0xc
+  892b03:	lea    eax,[ebp-0x64]
+  892b06:	push   eax
+  892b07:	call   14cf240 <strlen>
+  892b0c:	add    esp,0x10
+  892b0f:	mov    eax,eax
+  892b11:	cmp    eax,0x1
+  892b14:	jne    892b55 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2975>
+  892b16:	cmp    BYTE PTR [ebp-0x64],0x30
+  892b1a:	jne    892b40 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2960>
+  892b1c:	sub    esp,0x8
+  892b1f:	sub    esp,0x2
+  892b22:	pushw  0x0
+  892b25:	mov    eax,DWORD PTR [ebp+0xc]
+  892b28:	push   eax
+  892b29:	call   fbe340 <setDisplaySrcAreaNameIsEnabled__13CSrcIDRoutineb>
+  892b2e:	add    esp,0x10
+  892b31:	jmp    892b55 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2975>
+  892b33:	lea    esi,[esi+0x0]
+  892b39:	lea    edi,[edi+eiz*1+0x0]
+  892b40:	sub    esp,0x8
+  892b43:	sub    esp,0x2
+  892b46:	pushw  0x1
+  892b49:	mov    eax,DWORD PTR [ebp+0xc]
+  892b4c:	push   eax
+  892b4d:	call   fbe340 <setDisplaySrcAreaNameIsEnabled__13CSrcIDRoutineb>
+  892b52:	add    esp,0x10
+  892b55:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892b5a:	lea    esi,[esi+0x0]
+  892b60:	sub    esp,0xc
+  892b63:	lea    eax,[ebp-0x64]
+  892b66:	push   eax
+  892b67:	call   14cf240 <strlen>
+  892b6c:	add    esp,0x10
+  892b6f:	mov    eax,eax
+  892b71:	cmp    eax,0x1
+  892b74:	jne    892bb5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x29d5>
+  892b76:	cmp    BYTE PTR [ebp-0x64],0x30
+  892b7a:	jne    892ba0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x29c0>
+  892b7c:	sub    esp,0x8
+  892b7f:	sub    esp,0x2
+  892b82:	pushw  0x0
+  892b85:	mov    eax,DWORD PTR [ebp+0xc]
+  892b88:	push   eax
+  892b89:	call   fbe3a0 <setDisplaySrcNameIsEnabled__13CSrcIDRoutineb>
+  892b8e:	add    esp,0x10
+  892b91:	jmp    892bb5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x29d5>
+  892b93:	lea    esi,[esi+0x0]
+  892b99:	lea    edi,[edi+eiz*1+0x0]
+  892ba0:	sub    esp,0x8
+  892ba3:	sub    esp,0x2
+  892ba6:	pushw  0x1
+  892ba9:	mov    eax,DWORD PTR [ebp+0xc]
+  892bac:	push   eax
+  892bad:	call   fbe3a0 <setDisplaySrcNameIsEnabled__13CSrcIDRoutineb>
+  892bb2:	add    esp,0x10
+  892bb5:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892bba:	lea    esi,[esi+0x0]
+  892bc0:	sub    esp,0xc
+  892bc3:	lea    eax,[ebp-0x64]
+  892bc6:	push   eax
+  892bc7:	call   14cf240 <strlen>
+  892bcc:	add    esp,0x10
+  892bcf:	mov    eax,eax
+  892bd1:	cmp    eax,0x1
+  892bd4:	jne    892c15 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a35>
+  892bd6:	cmp    BYTE PTR [ebp-0x64],0x30
+  892bda:	jne    892c00 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a20>
+  892bdc:	sub    esp,0x8
+  892bdf:	sub    esp,0x2
+  892be2:	pushw  0x0
+  892be5:	mov    eax,DWORD PTR [ebp+0xc]
+  892be8:	push   eax
+  892be9:	call   fbe400 <setDisplayTallyLevelNameIsEnabled__13CSrcIDRoutineb>
+  892bee:	add    esp,0x10
+  892bf1:	jmp    892c15 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a35>
+  892bf3:	lea    esi,[esi+0x0]
+  892bf9:	lea    edi,[edi+eiz*1+0x0]
+  892c00:	sub    esp,0x8
+  892c03:	sub    esp,0x2
+  892c06:	pushw  0x1
+  892c09:	mov    eax,DWORD PTR [ebp+0xc]
+  892c0c:	push   eax
+  892c0d:	call   fbe400 <setDisplayTallyLevelNameIsEnabled__13CSrcIDRoutineb>
+  892c12:	add    esp,0x10
+  892c15:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892c17:	mov    esi,esi
+  892c19:	lea    edi,[edi+eiz*1+0x0]
+  892c20:	sub    esp,0xc
+  892c23:	lea    eax,[ebp-0x64]
+  892c26:	push   eax
+  892c27:	call   14cf240 <strlen>
+  892c2c:	add    esp,0x10
+  892c2f:	mov    eax,eax
+  892c31:	cmp    eax,0x1
+  892c34:	jne    892c75 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a95>
+  892c36:	cmp    BYTE PTR [ebp-0x64],0x30
+  892c3a:	jne    892c60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a80>
+  892c3c:	sub    esp,0x8
+  892c3f:	sub    esp,0x2
+  892c42:	pushw  0x0
+  892c45:	mov    eax,DWORD PTR [ebp+0xc]
+  892c48:	push   eax
+  892c49:	call   fbe460 <setDisplayTielinePathIsEnabled__13CSrcIDRoutineb>
+  892c4e:	add    esp,0x10
+  892c51:	jmp    892c75 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2a95>
+  892c53:	lea    esi,[esi+0x0]
+  892c59:	lea    edi,[edi+eiz*1+0x0]
+  892c60:	sub    esp,0x8
+  892c63:	sub    esp,0x2
+  892c66:	pushw  0x1
+  892c69:	mov    eax,DWORD PTR [ebp+0xc]
+  892c6c:	push   eax
+  892c6d:	call   fbe460 <setDisplayTielinePathIsEnabled__13CSrcIDRoutineb>
+  892c72:	add    esp,0x10
+  892c75:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892c77:	mov    esi,esi
+  892c79:	lea    edi,[edi+eiz*1+0x0]
+  892c80:	jmp    892c90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ab0>
+  892c82:	lea    esi,[esi+eiz*1+0x0]
+  892c89:	lea    edi,[edi+eiz*1+0x0]
+  892c90:	lea    eax,[ebp-0x76]
+  892c93:	inc    WORD PTR [eax]
+  892c96:	sub    esp,0x4
+  892c99:	mov    eax,DWORD PTR [ebp-0x88]
+  892c9f:	push   eax
+  892ca0:	push   0x88e55f
+  892ca5:	lea    eax,[ebp-0xa4]
+  892cab:	push   eax
+  892cac:	call   893660 <find__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCcUl>
+  892cb1:	add    esp,0x10
+  892cb4:	mov    DWORD PTR [ebp-0x84],eax
+  892cba:	mov    eax,DWORD PTR [ebp-0x84]
+  892cc0:	mov    DWORD PTR [ebp-0x84],eax
+  892cc6:	cmp    eax,0xffffffff
+  892cc9:	je     892d30 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b50>
+  892ccb:	mov    eax,DWORD PTR [ebp-0x88]
+  892cd1:	push   eax
+  892cd2:	mov    eax,DWORD PTR [ebp-0x88]
+  892cd8:	mov    edx,DWORD PTR [ebp-0x84]
+  892cde:	mov    ecx,edx
+  892ce0:	sub    ecx,eax
+  892ce2:	mov    eax,ecx
+  892ce4:	push   eax
+  892ce5:	lea    eax,[ebp-0x64]
+  892ce8:	push   eax
+  892ce9:	lea    eax,[ebp-0xa4]
+  892cef:	push   eax
+  892cf0:	call   893160 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl>
+  892cf5:	add    esp,0x10
+  892cf8:	mov    eax,DWORD PTR [ebp-0x88]
+  892cfe:	mov    edx,DWORD PTR [ebp-0x84]
+  892d04:	mov    ecx,edx
+  892d06:	sub    ecx,eax
+  892d08:	mov    eax,ecx
+  892d0a:	lea    ecx,[ebp-0x64]
+  892d0d:	mov    edx,ecx
+  892d0f:	mov    BYTE PTR [eax+edx*1],0x0
+  892d13:	lea    eax,[ebp-0x84]
+  892d19:	inc    DWORD PTR [eax]
+  892d1b:	mov    eax,DWORD PTR [ebp-0x84]
+  892d21:	mov    DWORD PTR [ebp-0x88],eax
+  892d27:	jmp    892d40 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b60>
+  892d29:	lea    esi,[esi+eiz*1+0x0]
+  892d30:	jmp    892d60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b80>
+  892d32:	lea    esi,[esi+eiz*1+0x0]
+  892d39:	lea    edi,[edi+eiz*1+0x0]
+  892d40:	lea    eax,[ebp-0x64]
+  892d43:	test   eax,eax
+  892d45:	jne    892d50 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b70>
+  892d47:	jmp    892d60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2b80>
+  892d49:	lea    esi,[esi+eiz*1+0x0]
+  892d50:	jmp    8903f0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x210>
+  892d55:	lea    esi,[esi+eiz*1+0x0]
+  892d59:	lea    edi,[edi+eiz*1+0x0]
+  892d60:	sub    esp,0x8
+  892d63:	push   0x2
+  892d65:	lea    eax,[ebp-0xa4]
+  892d6b:	push   eax
+  892d6c:	call   893350 <_$_t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0>
+  892d71:	add    esp,0x10
+  892d74:	sub    esp,0x8
+  892d77:	push   0x2
+  892d79:	lea    eax,[ebp-0xa0]
+  892d7f:	push   eax
+  892d80:	call   fe9a00 <_$_10CIndexDest>
+  892d85:	add    esp,0x10
+  892d88:	mov    al,0x1
+  892d8a:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  892d8c:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  892d8e:	jmp    892d90 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bb0>
+  892d90:	mov    esp,ebp
+  892d92:	pop    ebp
+  892d93:	ret
+  892d94:	lea    esi,[esi+0x0]
+  892d9a:	lea    edi,[edi+0x0]
+  892da0:	inc    ecx
+  892da1:	jae    892e16 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c36>
+  892da3:	gs jb  892e1a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c3a>
+  892da6:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  892dad:	ins    BYTE PTR es:[edi],dx
+  892dae:	gs cmp ah,BYTE PTR fs:[eax]
+  892db2:	and    DWORD PTR [eax],ebp
+  892db4:	jo     892e25 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c45>
+  892db6:	jae    892dd8 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2bf8>
+  892db8:	and    BYTE PTR ds:[ebp+eiz*2+0x6e],ch
+  892dbd:	sub    DWORD PTR [eax+eiz*1],ebp
+  892dc0:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  892dc7:	das
+  892dc8:	push   eax
+  892dc9:	jb     892e3a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c5a>
+  892dcb:	addr16 jb 892e2f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c4f>
+  892dce:	ins    DWORD PTR es:[edi],dx
+  892dcf:	jae    892e00 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c20>
+  892dd1:	push   esp
+  892dd2:	outs   dx,DWORD PTR ds:[esi]
+  892dd3:	jb     892e43 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c63>
+  892dd5:	popa
+  892dd6:	outs   dx,DWORD PTR fs:[esi]
+  892dd8:	xor    ch,BYTE PTR [edi]
+  892dda:	push   0x2f74736f
+  892ddf:	js     892e19 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c39>
+  892de1:	ss sub eax,0x336e6957
+  892de7:	xor    ch,BYTE PTR [edi]
+  892de9:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  892df0:	das
+  892df1:	sub    ebp,DWORD PTR [bp+di]
+  892df4:	sub    eax,0x74732f33
+  892df9:	fs das
+  892dfb:	bound  esp,QWORD PTR [ecx+0x73]
+  892dfe:	je     892e72 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2c92>
+  892e00:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  892e07:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  892e0b:	and    BYTE PTR gs:[ecx],dh
+  892e0e:	cmp    DWORD PTR [edx],esi
+  892e10:	or     al,BYTE PTR [eax]
+  892e12:	lea    esi,[esi+eiz*1+0x0]
+  892e19:	lea    edi,[edi+eiz*1+0x0]
+  892e20:	inc    ecx
+  892e21:	jae    892e96 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cb6>
+  892e23:	gs jb  892e9a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cba>
+  892e26:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  892e2d:	ins    BYTE PTR es:[edi],dx
+  892e2e:	gs cmp ah,BYTE PTR fs:[eax]
+  892e32:	and    DWORD PTR [eax],ebp
+  892e34:	ins    BYTE PTR es:[edi],dx
+  892e35:	outs   dx,BYTE PTR gs:[esi]
+  892e37:	and    BYTE PTR ds:0x20316e20,ch
+  892e3d:	and    BYTE PTR ds:[ebp+0x61],ch
+  892e41:	js     892ea2 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cc2>
+  892e43:	jae    892eae <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cce>
+  892e45:	jp     892eac <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ccc>
+  892e47:	and    BYTE PTR [eax],ch
+  892e49:	sub    DWORD PTR [eax],esp
+  892e4b:	sub    eax,0x29326e20
+  892e50:	sub    al,0x20
+  892e52:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  892e59:	das
+  892e5a:	push   eax
+  892e5b:	jb     892ecc <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cec>
+  892e5d:	addr16 jb 892ec1 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ce1>
+  892e60:	ins    DWORD PTR es:[edi],dx
+  892e61:	jae    892e92 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cb2>
+  892e63:	push   esp
+  892e64:	outs   dx,DWORD PTR ds:[esi]
+  892e65:	jb     892ed5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2cf5>
+  892e67:	popa
+  892e68:	outs   dx,DWORD PTR fs:[esi]
+  892e6a:	xor    ch,BYTE PTR [edi]
+  892e6c:	push   0x2f74736f
+  892e71:	js     892eab <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ccb>
+  892e73:	ss sub eax,0x336e6957
+  892e79:	xor    ch,BYTE PTR [edi]
+  892e7b:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  892e82:	das
+  892e83:	sub    ebp,DWORD PTR [bp+di]
+  892e86:	sub    eax,0x74732f33
+  892e8b:	fs das
+  892e8d:	bound  esp,QWORD PTR [ecx+0x73]
+  892e90:	je     892f04 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d24>
+  892e92:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  892e99:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  892e9d:	and    BYTE PTR gs:[ecx],dh
+  892ea0:	cmp    DWORD PTR ds:0x9090000a,esi
+  892ea6:	nop
+  892ea7:	nop
+  892ea8:	nop
+  892ea9:	nop
+  892eaa:	nop
+  892eab:	nop
+  892eac:	nop
+  892ead:	nop
+  892eae:	nop
+  892eaf:	nop
+  892eb0:	nop
+  892eb1:	nop
+  892eb2:	nop
+  892eb3:	nop
+  892eb4:	nop
+  892eb5:	nop
+  892eb6:	nop
+  892eb7:	nop
+  892eb8:	nop
+  892eb9:	nop
+  892eba:	nop
+  892ebb:	nop
+  892ebc:	nop
+  892ebd:	nop
+  892ebe:	nop
+  892ebf:	nop
+  892ec0:	inc    ecx
+  892ec1:	jae    892f36 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d56>
+  892ec3:	gs jb  892f3a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d5a>
+  892ec6:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  892ecd:	ins    BYTE PTR es:[edi],dx
+  892ece:	gs cmp ah,BYTE PTR fs:[eax]
+  892ed2:	and    DWORD PTR [eax],ebp
+  892ed4:	outs   dx,BYTE PTR ds:[esi]
+  892ed5:	and    BYTE PTR [esi],bh
+  892ed7:	and    BYTE PTR [ebp+0x61],ch
+  892eda:	js     892f3b <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d5b>
+  892edc:	jae    892f47 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d67>
+  892ede:	jp     892f45 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d65>
+  892ee0:	and    BYTE PTR [eax],ch
+  892ee2:	sub    DWORD PTR [ecx],ebp
+  892ee4:	sub    al,0x20
+  892ee6:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  892eed:	das
+  892eee:	push   eax
+  892eef:	jb     892f60 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d80>
+  892ef1:	addr16 jb 892f55 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d75>
+  892ef4:	ins    DWORD PTR es:[edi],dx
+  892ef5:	jae    892f26 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d46>
+  892ef7:	push   esp
+  892ef8:	outs   dx,DWORD PTR ds:[esi]
+  892ef9:	jb     892f69 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d89>
+  892efb:	popa
+  892efc:	outs   dx,DWORD PTR fs:[esi]
+  892efe:	xor    ch,BYTE PTR [edi]
+  892f00:	push   0x2f74736f
+  892f05:	js     892f3f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d5f>
+  892f07:	ss sub eax,0x336e6957
+  892f0d:	xor    ch,BYTE PTR [edi]
+  892f0f:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  892f16:	das
+  892f17:	sub    ebp,DWORD PTR [bp+di]
+  892f1a:	sub    eax,0x74732f33
+  892f1f:	fs das
+  892f21:	bound  esp,QWORD PTR [ecx+0x73]
+  892f24:	je     892f98 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2db8>
+  892f26:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  892f2d:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  892f31:	and    BYTE PTR gs:[edx],dh
+  892f34:	xor    dh,BYTE PTR [eax]
+  892f36:	or     al,BYTE PTR [eax]
+  892f38:	nop
+  892f39:	lea    esi,[esi+eiz*1+0x0]
+  892f40:	inc    ecx
+  892f41:	jae    892fb6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2dd6>
+  892f43:	gs jb  892fba <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2dda>
+  892f46:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  892f4d:	ins    BYTE PTR es:[edi],dx
+  892f4e:	gs cmp ah,BYTE PTR fs:[eax]
+  892f52:	and    DWORD PTR [eax],ebp
+  892f54:	jo     892fc5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2de5>
+  892f56:	jae    892f78 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2d98>
+  892f58:	and    BYTE PTR ds:[ebp+eiz*2+0x6e],ch
+  892f5d:	sub    DWORD PTR [eax+eiz*1],ebp
+  892f60:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  892f67:	das
+  892f68:	push   eax
+  892f69:	jb     892fda <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2dfa>
+  892f6b:	addr16 jb 892fcf <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2def>
+  892f6e:	ins    DWORD PTR es:[edi],dx
+  892f6f:	jae    892fa0 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2dc0>
+  892f71:	push   esp
+  892f72:	outs   dx,DWORD PTR ds:[esi]
+  892f73:	jb     892fe3 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e03>
+  892f75:	popa
+  892f76:	outs   dx,DWORD PTR fs:[esi]
+  892f78:	xor    ch,BYTE PTR [edi]
+  892f7a:	push   0x2f74736f
+  892f7f:	js     892fb9 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2dd9>
+  892f81:	ss sub eax,0x336e6957
+  892f87:	xor    ch,BYTE PTR [edi]
+  892f89:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  892f90:	das
+  892f91:	sub    ebp,DWORD PTR [bp+di]
+  892f94:	sub    eax,0x74732f33
+  892f99:	fs das
+  892f9b:	bound  esp,QWORD PTR [ecx+0x73]
+  892f9e:	je     893012 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e32>
+  892fa0:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  892fa7:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  892fab:	and    BYTE PTR gs:[ecx],dh
+  892fae:	xor    eax,0x8d000a36
+  892fb3:	mov    ah,0x26
+  892fb5:	add    BYTE PTR [eax],al
+  892fb7:	add    BYTE PTR [eax],al
+  892fb9:	lea    edi,[edi+eiz*1+0x0]
+  892fc0:	inc    ecx
+  892fc1:	jae    893036 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e56>
+  892fc3:	gs jb  89303a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e5a>
+  892fc6:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  892fcd:	ins    BYTE PTR es:[edi],dx
+  892fce:	gs cmp ah,BYTE PTR fs:[eax]
+  892fd2:	and    DWORD PTR [eax],ebp
+  892fd4:	ins    BYTE PTR es:[edi],dx
+  892fd5:	outs   dx,BYTE PTR gs:[esi]
+  892fd7:	and    BYTE PTR ds:0x20316e20,ch
+  892fdd:	and    BYTE PTR ds:[ebp+0x61],ch
+  892fe1:	js     893042 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e62>
+  892fe3:	jae    89304e <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e6e>
+  892fe5:	jp     89304c <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e6c>
+  892fe7:	and    BYTE PTR [eax],ch
+  892fe9:	sub    DWORD PTR [eax],esp
+  892feb:	sub    eax,0x29326e20
+  892ff0:	sub    al,0x20
+  892ff2:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  892ff9:	das
+  892ffa:	push   eax
+  892ffb:	jb     89306c <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e8c>
+  892ffd:	addr16 jb 893061 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e81>
+  893000:	ins    DWORD PTR es:[edi],dx
+  893001:	jae    893032 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e52>
+  893003:	push   esp
+  893004:	outs   dx,DWORD PTR ds:[esi]
+  893005:	jb     893075 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e95>
+  893007:	popa
+  893008:	outs   dx,DWORD PTR fs:[esi]
+  89300a:	xor    ch,BYTE PTR [edi]
+  89300c:	push   0x2f74736f
+  893011:	js     89304b <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2e6b>
+  893013:	ss sub eax,0x336e6957
+  893019:	xor    ch,BYTE PTR [edi]
+  89301b:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  893022:	das
+  893023:	sub    ebp,DWORD PTR [bp+di]
+  893026:	sub    eax,0x74732f33
+  89302b:	fs das
+  89302d:	bound  esp,QWORD PTR [ecx+0x73]
+  893030:	je     8930a4 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ec4>
+  893032:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  893039:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  89303d:	and    BYTE PTR gs:[ecx],dh
+  893040:	xor    eax,0x90000a39
+  893045:	nop
+  893046:	nop
+  893047:	nop
+  893048:	nop
+  893049:	nop
+  89304a:	nop
+  89304b:	nop
+  89304c:	nop
+  89304d:	nop
+  89304e:	nop
+  89304f:	nop
+  893050:	nop
+  893051:	nop
+  893052:	nop
+  893053:	nop
+  893054:	nop
+  893055:	nop
+  893056:	nop
+  893057:	nop
+  893058:	nop
+  893059:	nop
+  89305a:	nop
+  89305b:	nop
+  89305c:	nop
+  89305d:	nop
+  89305e:	nop
+  89305f:	nop
+  893060:	inc    ecx
+  893061:	jae    8930d6 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ef6>
+  893063:	gs jb  8930da <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2efa>
+  893066:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  89306d:	ins    BYTE PTR es:[edi],dx
+  89306e:	gs cmp ah,BYTE PTR fs:[eax]
+  893072:	and    DWORD PTR [eax],ebp
+  893074:	jo     8930e5 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f05>
+  893076:	jae    8930aa <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2eca>
+  893078:	and    BYTE PTR [esi],bh
+  89307a:	and    BYTE PTR [ebp+eiz*2+0x6e],ch
+  89307e:	xor    ch,BYTE PTR [ecx]
+  893080:	sub    al,0x20
+  893082:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  893089:	das
+  89308a:	push   eax
+  89308b:	jb     8930fc <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f1c>
+  89308d:	addr16 jb 8930f1 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f11>
+  893090:	ins    DWORD PTR es:[edi],dx
+  893091:	jae    8930c2 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2ee2>
+  893093:	push   esp
+  893094:	outs   dx,DWORD PTR ds:[esi]
+  893095:	jb     893105 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f25>
+  893097:	popa
+  893098:	outs   dx,DWORD PTR fs:[esi]
+  89309a:	xor    ch,BYTE PTR [edi]
+  89309c:	push   0x2f74736f
+  8930a1:	js     8930db <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2efb>
+  8930a3:	ss sub eax,0x336e6957
+  8930a9:	xor    ch,BYTE PTR [edi]
+  8930ab:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  8930b2:	das
+  8930b3:	sub    ebp,DWORD PTR [bp+di]
+  8930b6:	sub    eax,0x74732f33
+  8930bb:	fs das
+  8930bd:	bound  esp,QWORD PTR [ecx+0x73]
+  8930c0:	je     893134 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f54>
+  8930c2:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  8930c9:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  8930cd:	and    BYTE PTR gs:[ecx],dh
+  8930d0:	xor    dh,BYTE PTR [esi]
+  8930d2:	or     al,BYTE PTR [eax]
+  8930d4:	lea    esi,[esi+0x0]
+  8930da:	lea    edi,[edi+0x0]
+  8930e0:	inc    ecx
+  8930e1:	jae    893156 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f76>
+  8930e3:	gs jb  89315a <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f7a>
+  8930e6:	imul   ebp,DWORD PTR [edi+0x6e],0x69616620
+  8930ed:	ins    BYTE PTR es:[edi],dx
+  8930ee:	gs cmp ah,BYTE PTR fs:[eax]
+  8930f2:	and    DWORD PTR [eax],ebp
+  8930f4:	jo     893165 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x5>
+  8930f6:	jae    893118 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f38>
+  8930f8:	and    BYTE PTR ds:[ebp+eiz*2+0x6e],ch
+  8930fd:	addr16 je 893168 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x8>
+  893100:	and    BYTE PTR [eax],ch
+  893102:	sub    DWORD PTR [ecx],ebp
+  893104:	sub    al,0x20
+  893106:	imul   bp,WORD PTR [ebp+eiz*2+0x20],0x3a64
+  89310d:	das
+  89310e:	push   eax
+  89310f:	jb     893180 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x20>
+  893111:	addr16 jb 893175 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x15>
+  893114:	ins    DWORD PTR es:[edi],dx
+  893115:	jae    893146 <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f66>
+  893117:	push   esp
+  893118:	outs   dx,DWORD PTR ds:[esi]
+  893119:	jb     893189 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x29>
+  89311b:	popa
+  89311c:	outs   dx,DWORD PTR fs:[esi]
+  89311e:	xor    ch,BYTE PTR [edi]
+  893120:	push   0x2f74736f
+  893125:	js     89315f <readConfig__18CRPMBBufferHandlerP9CFileInfoP26CConfigurationTemplateRPMB+0x2f7f>
+  893127:	ss sub eax,0x336e6957
+  89312d:	xor    ch,BYTE PTR [edi]
+  89312f:	imul   ebp,DWORD PTR [esi+0x63],0x6564756c
+  893136:	das
+  893137:	sub    ebp,DWORD PTR [bp+di]
+  89313a:	sub    eax,0x74732f33
+  89313f:	fs das
+  893141:	bound  esp,QWORD PTR [ecx+0x73]
+  893144:	je     8931b8 <copy__Ct12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PcUlUl+0x58>
+  893146:	imul   ebp,DWORD PTR [esi+0x67],0x2c63632e
+  89314d:	and    BYTE PTR [ecx+ebp*2+0x6e],ch
+  893151:	and    BYTE PTR gs:[edx],dh
+  893154:	xor    esi,DWORD PTR [ebx]
+  893156:	or     al,BYTE PTR [eax]
+  893158:	nop
+  893159:	lea    esi,[esi+eiz*1+0x0]

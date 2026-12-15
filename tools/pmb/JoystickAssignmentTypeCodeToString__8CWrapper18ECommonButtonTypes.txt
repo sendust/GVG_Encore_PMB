@@ -1,0 +1,161 @@
+00aa5970 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes>:
+  aa5970:	push   ebp
+  aa5971:	mov    ebp,esp
+  aa5973:	sub    esp,0x14
+  aa5976:	push   ebx
+  aa5977:	mov    ebx,DWORD PTR [ebp+0x8]
+  aa597a:	cmp    DWORD PTR [ebp+0xc],0x3a
+  aa597e:	jne    aa59a0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x30>
+  aa5980:	sub    esp,0x8
+  aa5983:	push   0xa8f22a
+  aa5988:	push   ebx
+  aa5989:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa598e:	add    esp,0x10
+  aa5991:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5996:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa599b:	nop
+  aa599c:	lea    esi,[esi+eiz*1+0x0]
+  aa59a0:	cmp    DWORD PTR [ebp+0xc],0x3b
+  aa59a4:	jne    aa59d0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x60>
+  aa59a6:	sub    esp,0x8
+  aa59a9:	push   0xa957e3
+  aa59ae:	push   ebx
+  aa59af:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa59b4:	add    esp,0x10
+  aa59b7:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa59bc:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa59c1:	jmp    aa59d0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x60>
+  aa59c3:	nop
+  aa59c4:	nop
+  aa59c5:	nop
+  aa59c6:	nop
+  aa59c7:	nop
+  aa59c8:	nop
+  aa59c9:	nop
+  aa59ca:	nop
+  aa59cb:	nop
+  aa59cc:	nop
+  aa59cd:	nop
+  aa59ce:	nop
+  aa59cf:	nop
+  aa59d0:	cmp    DWORD PTR [ebp+0xc],0x3d
+  aa59d4:	jne    aa5a00 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x90>
+  aa59d6:	sub    esp,0x8
+  aa59d9:	push   0xa8f245
+  aa59de:	push   ebx
+  aa59df:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa59e4:	add    esp,0x10
+  aa59e7:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa59ec:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa59f1:	jmp    aa5a00 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x90>
+  aa59f3:	nop
+  aa59f4:	nop
+  aa59f5:	nop
+  aa59f6:	nop
+  aa59f7:	nop
+  aa59f8:	nop
+  aa59f9:	nop
+  aa59fa:	nop
+  aa59fb:	nop
+  aa59fc:	nop
+  aa59fd:	nop
+  aa59fe:	nop
+  aa59ff:	nop
+  aa5a00:	cmp    DWORD PTR [ebp+0xc],0x47
+  aa5a04:	jne    aa5a30 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0xc0>
+  aa5a06:	sub    esp,0x8
+  aa5a09:	push   0xaa58e0
+  aa5a0e:	push   ebx
+  aa5a0f:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5a14:	add    esp,0x10
+  aa5a17:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5a1c:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa5a21:	jmp    aa5a30 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0xc0>
+  aa5a23:	nop
+  aa5a24:	nop
+  aa5a25:	nop
+  aa5a26:	nop
+  aa5a27:	nop
+  aa5a28:	nop
+  aa5a29:	nop
+  aa5a2a:	nop
+  aa5a2b:	nop
+  aa5a2c:	nop
+  aa5a2d:	nop
+  aa5a2e:	nop
+  aa5a2f:	nop
+  aa5a30:	cmp    DWORD PTR [ebp+0xc],0x48
+  aa5a34:	jne    aa5a60 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0xf0>
+  aa5a36:	sub    esp,0x8
+  aa5a39:	push   0xaa5920
+  aa5a3e:	push   ebx
+  aa5a3f:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5a44:	add    esp,0x10
+  aa5a47:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5a4c:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa5a51:	jmp    aa5a60 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0xf0>
+  aa5a53:	nop
+  aa5a54:	nop
+  aa5a55:	nop
+  aa5a56:	nop
+  aa5a57:	nop
+  aa5a58:	nop
+  aa5a59:	nop
+  aa5a5a:	nop
+  aa5a5b:	nop
+  aa5a5c:	nop
+  aa5a5d:	nop
+  aa5a5e:	nop
+  aa5a5f:	nop
+  aa5a60:	cmp    DWORD PTR [ebp+0xc],0x45
+  aa5a64:	jne    aa5a80 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x110>
+  aa5a66:	sub    esp,0x8
+  aa5a69:	push   0xa8f28b
+  aa5a6e:	push   ebx
+  aa5a6f:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5a74:	add    esp,0x10
+  aa5a77:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5a79:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa5a7b:	nop
+  aa5a7c:	lea    esi,[esi+eiz*1+0x0]
+  aa5a80:	cmp    DWORD PTR [ebp+0xc],0x46
+  aa5a84:	jne    aa5aa0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x130>
+  aa5a86:	sub    esp,0x8
+  aa5a89:	push   0xaa5954
+  aa5a8e:	push   ebx
+  aa5a8f:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5a94:	add    esp,0x10
+  aa5a97:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5a99:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa5a9b:	nop
+  aa5a9c:	lea    esi,[esi+eiz*1+0x0]
+  aa5aa0:	cmp    DWORD PTR [ebp+0xc],0x6a
+  aa5aa4:	jne    aa5ac0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x150>
+  aa5aa6:	sub    esp,0x8
+  aa5aa9:	push   0xa8f471
+  aa5aae:	push   ebx
+  aa5aaf:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5ab4:	add    esp,0x10
+  aa5ab7:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5ab9:	jmp    aa5ae0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x170>
+  aa5abb:	nop
+  aa5abc:	lea    esi,[esi+eiz*1+0x0]
+  aa5ac0:	sub    esp,0x8
+  aa5ac3:	push   0xa8d58d
+  aa5ac8:	push   ebx
+  aa5ac9:	call   aba1d0 <__t12basic_string3ZcZt18string_char_traits1ZcZt24__default_alloc_template2b1i0PCc>
+  aa5ace:	add    esp,0x10
+  aa5ad1:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5ad3:	lea    esi,[esi+0x0]
+  aa5ad9:	lea    edi,[edi+eiz*1+0x0]
+  aa5ae0:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5ae2:	jmp    aa5af0 <JoystickAssignmentTypeCodeToString__8CWrapper18ECommonButtonTypes+0x180>
+  aa5ae4:	lea    esi,[esi+0x0]
+  aa5aea:	lea    edi,[edi+0x0]
+  aa5af0:	mov    eax,ebx
+  aa5af2:	mov    ebx,DWORD PTR [ebp-0x18]
+  aa5af5:	mov    esp,ebp
+  aa5af7:	pop    ebp
+  aa5af8:	ret    0x4
+  aa5afb:	nop
+  aa5afc:	lea    esi,[esi+eiz*1+0x0]
